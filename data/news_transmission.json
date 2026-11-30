@@ -1,8 +1,8 @@
 {
- "ts": "2026-11-30T12:13:26+08:00",
+ "ts": "2026-11-30T17:37:17+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
- "n_input": 367,
- "n_transmissions": 1,
+ "n_input": 365,
+ "n_transmissions": 2,
  "n_rules": 16,
  "rules": [
   {
@@ -79,10 +79,10 @@
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
  "transmissions": [
   {
-   "title": "沙特官员：如果胡塞愿意坐到谈判桌前，也门战争“明天”就能结束",
-   "source": "华尔街见闻",
-   "time": "2026-11-30T11:45:44+08:00",
-   "url": "https://wallstreetcn.com/livenews/3207591",
+   "title": "54.3%赞成！瑞士举行全民公投，允许向美国、日本出口战争物资",
+   "source": "凤凰网",
+   "time": "2026-11-30T17:17:23+08:00",
+   "url": "https://news.ifeng.com/c/8yTc89o1gzh",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
    "direct_bear": [],
@@ -90,7 +90,7 @@
     {
      "sector": "军工",
      "stocks": [
-      "688636"
+      "688629"
      ]
     }
    ],
@@ -115,6 +115,42 @@
      "sector": "旅游",
      "stocks": [
       "603402"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-11-27",
+    "event_date": "2026-11-30",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "旧金山联储：美国长期通胀预期趋稳 美联储或无需急于加息应对油价上涨",
+   "source": "cls",
+   "time": "2026-11-30T17:17:05+08:00",
+   "url": "https://www.cls.cn/detail/2548397",
+   "transmission_id": "oil_up",
+   "label": "油价上涨",
+   "direct_bear": [],
+   "direct_bull": [],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空机场",
+     "stocks": [
+      "600004",
+      "600009",
+      "600515",
+      "000089",
+      "600897",
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945"
      ]
     }
    ],
