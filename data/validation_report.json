@@ -1,10 +1,10 @@
 {
-  "ts": "2026-11-30T07:08:28+08:00",
+  "ts": "2026-11-30T12:15:17+08:00",
   "engine": "numeric_validator v1",
   "n_files": 181,
-  "n_issues": 340,
+  "n_issues": 349,
   "by_severity": {
-    "critical": 259,
+    "critical": 268,
     "warning": 80,
     "info": 1
   },
@@ -17,27 +17,81 @@
     },
     {
       "file": "all_sources.json",
-      "field": "data.sector[107].chg_pct",
+      "field": "data.quote[492].detail[16].price",
       "severity": "critical",
-      "msg": "日涨跌幅越界 71.0428125 不在 [-35, 35]"
+      "msg": "越界 209740.0 不在 [0.0001, 100000]"
     },
     {
       "file": "all_sources.json",
-      "field": "data.sector[117].chg_pct",
+      "field": "data.quote[492].detail[31].price",
       "severity": "critical",
-      "msg": "日涨跌幅越界 66.850128205128 不在 [-35, 35]"
+      "msg": "越界 137780.0 不在 [0.0001, 100000]"
     },
     {
       "file": "all_sources.json",
-      "field": "data.sector[121].chg_pct",
+      "field": "data.quote[492].detail[63].price",
       "severity": "critical",
-      "msg": "日涨跌幅越界 41.428 不在 [-35, 35]"
+      "msg": "越界 109870.0 不在 [0.0001, 100000]"
     },
     {
       "file": "all_sources.json",
-      "field": "data.fund[174].field_sources.price",
+      "field": "data.quote[492].detail[68].price",
       "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_cb_adjust'"
+      "msg": "越界 104210.0 不在 [0.0001, 100000]"
+    },
+    {
+      "file": "all_sources.json",
+      "field": "data.quote[492].detail[75].price",
+      "severity": "critical",
+      "msg": "越界 120530.0 不在 [0.0001, 100000]"
+    },
+    {
+      "file": "all_sources.json",
+      "field": "data.quote[492].detail[76].price",
+      "severity": "critical",
+      "msg": "越界 105970.0 不在 [0.0001, 100000]"
+    },
+    {
+      "file": "all_sources.json",
+      "field": "data.quote[492].detail[117].price",
+      "severity": "critical",
+      "msg": "越界 232890.0 不在 [0.0001, 100000]"
+    },
+    {
+      "file": "all_sources.json",
+      "field": "data.quote[492].detail[130].price",
+      "severity": "critical",
+      "msg": "越界 243580.0 不在 [0.0001, 100000]"
+    },
+    {
+      "file": "all_sources.json",
+      "field": "data.quote[492].detail[149].price",
+      "severity": "critical",
+      "msg": "越界 122810.0 不在 [0.0001, 100000]"
+    },
+    {
+      "file": "all_sources.json",
+      "field": "data.quote[492].detail[156].price",
+      "severity": "critical",
+      "msg": "越界 190770.0 不在 [0.0001, 100000]"
+    },
+    {
+      "file": "all_sources.json",
+      "field": "data.sector[47].chg_pct",
+      "severity": "critical",
+      "msg": "日涨跌幅越界 70.7746875 不在 [-35, 35]"
+    },
+    {
+      "file": "all_sources.json",
+      "field": "data.sector[57].chg_pct",
+      "severity": "critical",
+      "msg": "日涨跌幅越界 70.238322580645 不在 [-35, 35]"
+    },
+    {
+      "file": "all_sources.json",
+      "field": "data.sector[61].chg_pct",
+      "severity": "critical",
+      "msg": "日涨跌幅越界 44.022 不在 [-35, 35]"
     },
     {
       "file": "engine_spec.json",
@@ -833,9 +887,9 @@
     },
     {
       "file": "shard_a.json",
-      "field": "data.fund[211].field_sources.price",
+      "field": "data.fund[294].field_sources.price",
       "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_cb_list_new'"
+      "msg": "非数值类型 str: 'jisilu_cb_adjust'"
     },
     {
       "file": "shard_b.json",
@@ -1754,60 +1808,6 @@
       "field": "data.quote[255].chg_pct",
       "severity": "critical",
       "msg": "日涨跌幅越界 76.0 不在 [-35, 35]"
-    },
-    {
-      "file": "shard_b.json",
-      "field": "data.quote[256].chg_pct",
-      "severity": "critical",
-      "msg": "日涨跌幅越界 -378.0 不在 [-35, 35]"
-    },
-    {
-      "file": "shard_b.json",
-      "field": "data.quote[257].chg_pct",
-      "severity": "critical",
-      "msg": "日涨跌幅越界 365.0 不在 [-35, 35]"
-    },
-    {
-      "file": "shard_b.json",
-      "field": "data.quote[258].chg_pct",
-      "severity": "critical",
-      "msg": "日涨跌幅越界 1006.0 不在 [-35, 35]"
-    },
-    {
-      "file": "shard_b.json",
-      "field": "data.quote[259].chg_pct",
-      "severity": "critical",
-      "msg": "日涨跌幅越界 688.0 不在 [-35, 35]"
-    },
-    {
-      "file": "shard_b.json",
-      "field": "data.quote[260].pe",
-      "severity": "warning",
-      "msg": "越界 133938.0 不在 [-10000, 100000]"
-    },
-    {
-      "file": "shard_b.json",
-      "field": "data.quote[260].chg_pct",
-      "severity": "critical",
-      "msg": "日涨跌幅越界 498.0 不在 [-35, 35]"
-    },
-    {
-      "file": "shard_b.json",
-      "field": "data.quote[261].pe",
-      "severity": "warning",
-      "msg": "越界 127932.0 不在 [-10000, 100000]"
-    },
-    {
-      "file": "shard_b.json",
-      "field": "data.quote[261].chg_pct",
-      "severity": "critical",
-      "msg": "日涨跌幅越界 -563.0 不在 [-35, 35]"
-    },
-    {
-      "file": "shard_b.json",
-      "field": "data.quote[262].chg_pct",
-      "severity": "critical",
-      "msg": "日涨跌幅越界 2001.0 不在 [-35, 35]"
     }
   ],
   "rules": {
