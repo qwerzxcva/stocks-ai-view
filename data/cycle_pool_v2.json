@@ -1,31 +1,31 @@
 {
   "meta": {
     "source": "腾讯证券 kline/kline 指数全史 + 东财 push2his clist 板块",
-    "ts": "2026-11-30T07:06:46+08:00",
+    "ts": "2026-11-30T11:58:07+08:00",
     "index": "sh000001",
     "index_name": "上证指数",
-    "n_days": 8600,
+    "n_days": 8601,
     "span": [
       "1990-12-19",
-      "2026-11-27"
+      "2026-11-30"
     ],
     "version": "v2",
     "dims": "yearly_kline/annual_rotation/cycle_law/demand_shift/five_dim",
-    "rebuilt_at": "2026-11-30T07:06:46+08:00"
+    "rebuilt_at": "2026-11-30T11:58:07+08:00"
   },
   "status": {
-    "date": "2026-11-27",
-    "close": 3606.49,
-    "ma5": 3529.43,
-    "ma20": 3605.01,
-    "ma60": 3755.86,
+    "date": "2026-11-30",
+    "close": 3655.31,
+    "ma5": 3552.7,
+    "ma20": 3605.88,
+    "ma60": 3750.91,
     "ma_bull": false,
-    "macd_hist": -1.14,
-    "macd_bull": false,
-    "rsi": 43.0,
-    "momentum_20d_pct": -0.87,
+    "macd_hist": 16.62,
+    "macd_bull": true,
+    "rsi": 49.0,
+    "momentum_20d_pct": 1.31,
     "phase": "range",
-    "volume_ratio": 1.24
+    "volume_ratio": 0.81
   },
   "yearly_kline": {
     "1991": {
@@ -659,22 +659,22 @@
       "last_date": "2025-12-31"
     },
     "2026": {
-      "n_days": 218,
+      "n_days": 219,
       "open": 3986.97,
-      "close": 3606.49,
+      "close": 3655.31,
       "high": 4258.86,
       "low": 3455.04,
-      "chg_pct": -9.13,
+      "chg_pct": -7.9,
       "amplitude_pct": 23.27,
-      "turnover_yi": 1295.9,
+      "turnover_yi": 1299.9,
       "candles": {
-        "yang": 122,
+        "yang": 123,
         "yin": 96,
         "cross": 0
       },
       "max_drawdown_pct": -18.87,
       "first_date": "2026-01-05",
-      "last_date": "2026-11-27"
+      "last_date": "2026-11-30"
     }
   },
   "annual_rotation": {
@@ -1286,7 +1286,7 @@
         "Q1": -2.71,
         "Q2": 1.74,
         "Q3": -2.0,
-        "Q4": -3.06
+        "Q4": -2.38
       },
       "months_covered": 10
     }
@@ -1345,17 +1345,17 @@
         "2023",
         "1998",
         "2013",
-        "2005",
-        "2026"
+        "2026",
+        "2005"
       ],
-      "avg_chg": -0.79,
+      "avg_chg": -0.67,
       "best": [
         "2015",
         9.41
       ],
       "worst": [
-        "2026",
-        -9.13
+        "2005",
+        -8.33
       ]
     },
     "bear_lt-10": {
@@ -1388,7 +1388,7 @@
   "cycle_law": {
     "kitchin_inventory_40m": {
       "window_months": 40,
-      "chg_pct": 12.84,
+      "chg_pct": 12.94,
       "position": "库存周期中性",
       "note": "基钦周期≈40个月, 用近820个交易日累计收益近似"
     },
@@ -1447,586 +1447,442 @@
     "sample_span_years": 36
   },
   "demand_shift": {
-    "source_ts": "2026-11-30T07:06:43+08:00",
+    "source_ts": "2026-11-30T11:58:04+08:00",
     "source": "eastmoney_push2his_clist",
     "industry_top": [
       {
+        "name": "其他数字媒体",
+        "chg_pct": 13.19,
+        "up_n": 2,
+        "down_n": 0,
+        "leader": "凡拓数创",
+        "main_net_inflow_yi": 2.77,
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-11-30T11:58:04+08:00"
+      },
+      {
+        "name": "机床工具",
+        "chg_pct": 9.56,
+        "up_n": 20,
+        "down_n": 0,
+        "leader": "钶锐锶",
+        "main_net_inflow_yi": 2.7,
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-11-30T11:58:04+08:00"
+      },
+      {
+        "name": "机器人",
+        "chg_pct": 9.46,
+        "up_n": 21,
+        "down_n": 1,
+        "leader": "拓斯达",
+        "main_net_inflow_yi": 8.24,
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-11-30T11:58:04+08:00"
+      },
+      {
         "name": "半导体设备",
-        "chg_pct": 17.6,
+        "chg_pct": 8.54,
         "up_n": 25,
         "down_n": 0,
         "leader": "三佳科技",
-        "main_net_inflow_yi": 35.54,
+        "main_net_inflow_yi": 17.21,
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
+        "source_ts": "2026-11-30T11:58:04+08:00"
+      },
+      {
+        "name": "视频媒体",
+        "chg_pct": 8.39,
+        "up_n": 1,
+        "down_n": 0,
+        "leader": "芒果超媒",
+        "main_net_inflow_yi": 0.78,
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-11-30T11:58:04+08:00"
       },
       {
         "name": "半导体材料",
-        "chg_pct": 16.57,
+        "chg_pct": 7.63,
         "up_n": 32,
         "down_n": 0,
-        "leader": "康强电子",
-        "main_net_inflow_yi": 25.63,
+        "leader": "华海诚科",
+        "main_net_inflow_yi": 8.96,
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
-      },
-      {
-        "name": "集成电路制造",
-        "chg_pct": 16.49,
-        "up_n": 8,
-        "down_n": 0,
-        "leader": "华虹宏力",
-        "main_net_inflow_yi": 24.28,
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
-      },
-      {
-        "name": "半导体",
-        "chg_pct": 15.0,
-        "up_n": 188,
-        "down_n": 0,
-        "leader": "三佳科技",
-        "main_net_inflow_yi": 238.24,
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
-      },
-      {
-        "name": "电子化学品Ⅲ",
-        "chg_pct": 14.74,
-        "up_n": 37,
-        "down_n": 0,
-        "leader": "菲沃泰",
-        "main_net_inflow_yi": 11.42,
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
-      },
-      {
-        "name": "电子化学品Ⅱ",
-        "chg_pct": 14.74,
-        "up_n": 37,
-        "down_n": 0,
-        "leader": "菲沃泰",
-        "main_net_inflow_yi": 11.42,
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
+        "source_ts": "2026-11-30T11:58:04+08:00"
       },
       {
         "name": "集成电路封测",
-        "chg_pct": 14.55,
+        "chg_pct": 7.3,
         "up_n": 13,
         "down_n": 0,
         "leader": "长电科技",
-        "main_net_inflow_yi": 32.68,
+        "main_net_inflow_yi": 1.5,
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
+        "source_ts": "2026-11-30T11:58:04+08:00"
       },
       {
-        "name": "数字芯片设计",
-        "chg_pct": 14.32,
-        "up_n": 56,
-        "down_n": 0,
-        "leader": "灿芯股份",
-        "main_net_inflow_yi": 103.49,
+        "name": "自动化设备",
+        "chg_pct": 6.87,
+        "up_n": 95,
+        "down_n": 2,
+        "leader": "拓斯达",
+        "main_net_inflow_yi": 12.81,
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
+        "source_ts": "2026-11-30T11:58:04+08:00"
+      },
+      {
+        "name": "院线",
+        "chg_pct": 6.83,
+        "up_n": 4,
+        "down_n": 0,
+        "leader": "金逸影视",
+        "main_net_inflow_yi": 0.59,
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-11-30T11:58:04+08:00"
+      },
+      {
+        "name": "影视院线",
+        "chg_pct": 6.73,
+        "up_n": 18,
+        "down_n": 0,
+        "leader": "上海电影",
+        "main_net_inflow_yi": 5.34,
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-11-30T11:58:04+08:00"
+      },
+      {
+        "name": "影视动漫制作",
+        "chg_pct": 6.7,
+        "up_n": 14,
+        "down_n": 0,
+        "leader": "上海电影",
+        "main_net_inflow_yi": 4.75,
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-11-30T11:58:04+08:00"
       },
       {
         "name": "光学元件",
-        "chg_pct": 14.13,
+        "chg_pct": 6.63,
         "up_n": 27,
         "down_n": 0,
-        "leader": "腾景科技",
-        "main_net_inflow_yi": 11.87,
+        "leader": "永新光学",
+        "main_net_inflow_yi": 5.79,
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
-      },
-      {
-        "name": "分立器件",
-        "chg_pct": 13.72,
-        "up_n": 18,
-        "down_n": 0,
-        "leader": "燕东微",
-        "main_net_inflow_yi": 13.42,
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
-      },
-      {
-        "name": "通信网络设备及器件",
-        "chg_pct": 13.48,
-        "up_n": 38,
-        "down_n": 0,
-        "leader": "鼎信通讯",
-        "main_net_inflow_yi": 121.91,
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
-      },
-      {
-        "name": "模拟芯片设计",
-        "chg_pct": 13.34,
-        "up_n": 36,
-        "down_n": 0,
-        "leader": "杰华特",
-        "main_net_inflow_yi": 3.2,
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
-      },
-      {
-        "name": "激光设备",
-        "chg_pct": 12.88,
-        "up_n": 12,
-        "down_n": 0,
-        "leader": "华工科技",
-        "main_net_inflow_yi": 17.19,
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
-      },
-      {
-        "name": "电子",
-        "chg_pct": 12.48,
-        "up_n": 521,
-        "down_n": 1,
-        "leader": "三佳科技",
-        "main_net_inflow_yi": 461.9,
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
+        "source_ts": "2026-11-30T11:58:04+08:00"
       },
       {
         "name": "其他自动化设备",
-        "chg_pct": 12.09,
+        "chg_pct": 6.5,
         "up_n": 31,
         "down_n": 0,
-        "leader": "田中精机",
-        "main_net_inflow_yi": 4.84,
+        "leader": "博众精工",
+        "main_net_inflow_yi": 1.85,
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
+        "source_ts": "2026-11-30T11:58:04+08:00"
       },
       {
-        "name": "垂直应用软件",
-        "chg_pct": 11.65,
-        "up_n": 101,
+        "name": "燃料电池",
+        "chg_pct": 6.49,
+        "up_n": 1,
         "down_n": 0,
-        "leader": "天源迪科",
-        "main_net_inflow_yi": 32.0,
+        "leader": "亿华通-U",
+        "main_net_inflow_yi": 0.01,
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
+        "source_ts": "2026-11-30T11:58:04+08:00"
       },
       {
-        "name": "印制电路板",
-        "chg_pct": 11.65,
-        "up_n": 48,
-        "down_n": 0,
-        "leader": "骏亚科技",
-        "main_net_inflow_yi": 117.87,
+        "name": "半导体",
+        "chg_pct": 6.34,
+        "up_n": 185,
+        "down_n": 3,
+        "leader": "三佳科技",
+        "main_net_inflow_yi": 66.24,
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
+        "source_ts": "2026-11-30T11:58:04+08:00"
       },
       {
-        "name": "通信线缆及配套",
-        "chg_pct": 11.58,
-        "up_n": 14,
+        "name": "分立器件",
+        "chg_pct": 6.3,
+        "up_n": 18,
         "down_n": 0,
-        "leader": "长盈通",
-        "main_net_inflow_yi": 27.1,
+        "leader": "燕东微",
+        "main_net_inflow_yi": 5.8,
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
+        "source_ts": "2026-11-30T11:58:04+08:00"
       },
       {
-        "name": "软件开发",
-        "chg_pct": 11.46,
-        "up_n": 135,
+        "name": "金属制品",
+        "chg_pct": 6.29,
+        "up_n": 82,
         "down_n": 0,
-        "leader": "天源迪科",
-        "main_net_inflow_yi": 36.17,
+        "leader": "中南文化",
+        "main_net_inflow_yi": 10.6,
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
+        "source_ts": "2026-11-30T11:58:04+08:00"
       },
       {
-        "name": "通信设备",
-        "chg_pct": 11.35,
-        "up_n": 94,
+        "name": "激光设备",
+        "chg_pct": 6.05,
+        "up_n": 12,
         "down_n": 0,
-        "leader": "楚天龙",
-        "main_net_inflow_yi": 161.64,
+        "leader": "大族激光",
+        "main_net_inflow_yi": 1.19,
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
+        "source_ts": "2026-11-30T11:58:04+08:00"
+      },
+      {
+        "name": "电子化学品Ⅲ",
+        "chg_pct": 5.92,
+        "up_n": 37,
+        "down_n": 0,
+        "leader": "天通股份",
+        "main_net_inflow_yi": 8.4,
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-11-30T11:58:04+08:00"
+      },
+      {
+        "name": "电子化学品Ⅱ",
+        "chg_pct": 5.92,
+        "up_n": 37,
+        "down_n": 0,
+        "leader": "天通股份",
+        "main_net_inflow_yi": 8.4,
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-11-30T11:58:04+08:00"
       }
     ],
     "industry_n": 20,
     "concept_top": [
       {
         "name": "高带宽内存",
-        "chg_pct": 15.44,
+        "chg_pct": 8.79,
         "up_n": 28,
         "down_n": 0,
         "leader": "华海诚科",
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
+        "source_ts": "2026-11-30T11:58:04+08:00"
+      },
+      {
+        "name": "机器人执行器",
+        "chg_pct": 8.56,
+        "up_n": 42,
+        "down_n": 0,
+        "leader": "征和工业",
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-11-30T11:58:04+08:00"
       },
       {
         "name": "华为欧拉",
-        "chg_pct": 15.43,
+        "chg_pct": 8.13,
         "up_n": 20,
         "down_n": 0,
-        "leader": "天源迪科",
+        "leader": "拓维信息",
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
+        "source_ts": "2026-11-30T11:58:04+08:00"
+      },
+      {
+        "name": "东方财富热股",
+        "chg_pct": 8.12,
+        "up_n": 96,
+        "down_n": 4,
+        "leader": "常山北明",
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-11-30T11:58:04+08:00"
+      },
+      {
+        "name": "昨日首板",
+        "chg_pct": 8.09,
+        "up_n": 383,
+        "down_n": 3,
+        "leader": "海宁皮城",
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-11-30T11:58:04+08:00"
+      },
+      {
+        "name": "昨日涨停_含一字",
+        "chg_pct": 8.04,
+        "up_n": 421,
+        "down_n": 4,
+        "leader": "常山北明",
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-11-30T11:58:04+08:00"
+      },
+      {
+        "name": "昨日涨停",
+        "chg_pct": 8.02,
+        "up_n": 415,
+        "down_n": 4,
+        "leader": "中嘉博创",
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-11-30T11:58:04+08:00"
       },
       {
         "name": "光刻机",
-        "chg_pct": 14.76,
-        "up_n": 45,
-        "down_n": 0,
-        "leader": "海立股份",
+        "chg_pct": 7.77,
+        "up_n": 44,
+        "down_n": 1,
+        "leader": "永新光学",
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
+        "source_ts": "2026-11-30T11:58:04+08:00"
       },
       {
-        "name": "大基金持股",
-        "chg_pct": 14.44,
-        "up_n": 30,
-        "down_n": 0,
-        "leader": "北方华创",
+        "name": "最近多板",
+        "chg_pct": 7.45,
+        "up_n": 458,
+        "down_n": 15,
+        "leader": "常山北明",
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
-      },
-      {
-        "name": "中芯概念",
-        "chg_pct": 14.32,
-        "up_n": 66,
-        "down_n": 0,
-        "leader": "精测电子",
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
-      },
-      {
-        "name": "先进封装",
-        "chg_pct": 14.03,
-        "up_n": 114,
-        "down_n": 0,
-        "leader": "三佳科技",
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
-      },
-      {
-        "name": "百元股",
-        "chg_pct": 13.56,
-        "up_n": 117,
-        "down_n": 4,
-        "leader": "金海通",
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
-      },
-      {
-        "name": "存储芯片",
-        "chg_pct": 13.55,
-        "up_n": 144,
-        "down_n": 0,
-        "leader": "神州数码",
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
-      },
-      {
-        "name": "AI芯片",
-        "chg_pct": 13.21,
-        "up_n": 39,
-        "down_n": 0,
-        "leader": "艾布鲁",
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
+        "source_ts": "2026-11-30T11:58:04+08:00"
       },
       {
         "name": "华为昇腾",
-        "chg_pct": 12.7,
-        "up_n": 70,
-        "down_n": 0,
+        "chg_pct": 7.41,
+        "up_n": 68,
+        "down_n": 2,
         "leader": "常山北明",
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
+        "source_ts": "2026-11-30T11:58:04+08:00"
       },
       {
-        "name": "CPO概念",
-        "chg_pct": 12.68,
-        "up_n": 100,
-        "down_n": 0,
-        "leader": "中贝通信",
+        "name": "物理AI",
+        "chg_pct": 7.37,
+        "up_n": 85,
+        "down_n": 2,
+        "leader": "汉鑫科技",
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
+        "source_ts": "2026-11-30T11:58:04+08:00"
+      },
+      {
+        "name": "工业母机",
+        "chg_pct": 7.27,
+        "up_n": 89,
+        "down_n": 2,
+        "leader": "钶锐锶",
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-11-30T11:58:04+08:00"
+      },
+      {
+        "name": "减速器",
+        "chg_pct": 7.24,
+        "up_n": 92,
+        "down_n": 1,
+        "leader": "飞亚达",
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-11-30T11:58:04+08:00"
+      },
+      {
+        "name": "昨日连板_含一字",
+        "chg_pct": 7.22,
+        "up_n": 29,
+        "down_n": 1,
+        "leader": "常山北明",
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-11-30T11:58:04+08:00"
+      },
+      {
+        "name": "题材股",
+        "chg_pct": 7.21,
+        "up_n": 53,
+        "down_n": 1,
+        "leader": "常山北明",
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-11-30T11:58:04+08:00"
+      },
+      {
+        "name": "昨日连板",
+        "chg_pct": 7.2,
+        "up_n": 22,
+        "down_n": 0,
+        "leader": "中嘉博创",
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-11-30T11:58:04+08:00"
+      },
+      {
+        "name": "昨日打二板以上表现",
+        "chg_pct": 7.09,
+        "up_n": 7,
+        "down_n": 1,
+        "leader": "证通电子",
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-11-30T11:58:04+08:00"
       },
       {
         "name": "财税数字化",
-        "chg_pct": 12.58,
-        "up_n": 42,
-        "down_n": 0,
-        "leader": "天亿马",
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
-      },
-      {
-        "name": "光通信模块",
-        "chg_pct": 12.56,
-        "up_n": 125,
+        "chg_pct": 6.85,
+        "up_n": 40,
         "down_n": 1,
-        "leader": "华懋科技",
+        "leader": "天源迪科",
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
+        "source_ts": "2026-11-30T11:58:04+08:00"
       },
       {
-        "name": "华为海思",
-        "chg_pct": 12.51,
-        "up_n": 45,
+        "name": "噪声防治",
+        "chg_pct": 6.69,
+        "up_n": 9,
+        "down_n": 0,
+        "leader": "九州一轨",
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-11-30T11:58:04+08:00"
+      },
+      {
+        "name": "大基金持股",
+        "chg_pct": 6.62,
+        "up_n": 29,
         "down_n": 1,
-        "leader": "深圳华强",
+        "leader": "长电科技",
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
-      },
-      {
-        "name": "MCU芯片",
-        "chg_pct": 12.21,
-        "up_n": 64,
-        "down_n": 3,
-        "leader": "鼎信通讯",
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
-      },
-      {
-        "name": "科技风格",
-        "chg_pct": 12.15,
-        "up_n": 97,
-        "down_n": 3,
-        "leader": "兴森科技",
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
-      },
-      {
-        "name": "智谱AI概念",
-        "chg_pct": 12.09,
-        "up_n": 35,
-        "down_n": 0,
-        "leader": "常山北明",
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
-      },
-      {
-        "name": "第四代半导体",
-        "chg_pct": 12.04,
-        "up_n": 4,
-        "down_n": 0,
-        "leader": "南大光电",
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
-      },
-      {
-        "name": "半导体概念",
-        "chg_pct": 12.03,
-        "up_n": 554,
-        "down_n": 2,
-        "leader": "三佳科技",
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
-      },
-      {
-        "name": "汽车芯片",
-        "chg_pct": 11.97,
-        "up_n": 78,
-        "down_n": 0,
-        "leader": "杰华特",
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-11-30T07:06:43+08:00"
+        "source_ts": "2026-11-30T11:58:04+08:00"
       }
     ],
     "concept_n": 20,
     "concentration": {
-      "top5_avg_chg": 16.08,
-      "sample_avg_chg": 13.69,
-      "spread": 2.39,
+      "top5_avg_chg": 9.83,
+      "sample_avg_chg": 7.38,
+      "spread": 2.45,
       "interpretation": "主题集中行情 (头部板块显著强于平均)"
     }
   },
   "stocks": [
     {
-      "code": "600237",
-      "name": "铜峰电子",
-      "industry": "元件",
-      "chg_pct": 7.85,
-      "leader": "弘信电子",
-      "main_net_inflow_yi": null,
-      "source": "sector_pool+industry_map_em",
-      "source_ts": "2026-11-30",
-      "reason": "sector_pool 行业成分股回退候选",
+      "code": "002343",
+      "name": "慈文传媒",
+      "industry": "影视动漫制作",
+      "chg_pct": 4.35,
+      "leader": "上海电影",
+      "main_net_inflow_yi": 4.75,
+      "source": "eastmoney_push2his_clist",
+      "source_ts": "2026-11-30T11:58:04+08:00",
+      "reason": "当前周期需求迁移行业成分股",
       "algorithm": "cycle_pool_v2_industry_members",
-      "price": 7.14,
-      "turnover": 4.3,
-      "pe": 38.49,
-      "mktcap_yi": 44.6,
-      "pb": 2.24,
-      "quote_time": "20261127161456"
+      "price": 7.43,
+      "turnover": 18.4,
+      "pe": -92.4,
+      "mktcap_yi": 35.19,
+      "pb": 3.82,
+      "quote_time": "20261130115706"
     },
     {
-      "code": "002035",
-      "name": "华帝股份",
-      "industry": "厨卫电器",
-      "chg_pct": 3.81,
-      "leader": "亿田智能",
-      "main_net_inflow_yi": null,
-      "source": "sector_pool+industry_map_em",
-      "source_ts": "2026-11-30",
-      "reason": "sector_pool 行业成分股回退候选",
+      "code": "000802",
+      "name": "北京文化",
+      "industry": "影视动漫制作",
+      "chg_pct": 5.97,
+      "leader": "上海电影",
+      "main_net_inflow_yi": 4.75,
+      "source": "eastmoney_push2his_clist",
+      "source_ts": "2026-11-30T11:58:04+08:00",
+      "reason": "当前周期需求迁移行业成分股",
       "algorithm": "cycle_pool_v2_industry_members",
-      "price": 4.09,
-      "turnover": 4.32,
-      "pe": 21.59,
-      "mktcap_yi": 31.99,
-      "pb": 0.89,
-      "quote_time": "20261127161421"
-    },
-    {
-      "code": "002677",
-      "name": "浙江美大",
-      "industry": "厨卫电器",
-      "chg_pct": 4.74,
-      "leader": "亿田智能",
-      "main_net_inflow_yi": null,
-      "source": "sector_pool+industry_map_em",
-      "source_ts": "2026-11-30",
-      "reason": "sector_pool 行业成分股回退候选",
-      "algorithm": "cycle_pool_v2_industry_members",
-      "price": 4.86,
-      "turnover": 1.44,
-      "pe": -205.95,
-      "mktcap_yi": 26.53,
-      "pb": 2.17,
-      "quote_time": "20261127161430"
-    },
-    {
-      "code": "605336",
-      "name": "*ST帅电",
-      "industry": "厨卫电器",
-      "chg_pct": 4.67,
-      "leader": "亿田智能",
-      "main_net_inflow_yi": null,
-      "source": "sector_pool+industry_map_em",
-      "source_ts": "2026-11-30",
-      "reason": "sector_pool 行业成分股回退候选",
-      "algorithm": "cycle_pool_v2_industry_members",
-      "price": 7.85,
-      "turnover": 0.74,
-      "pe": -18.65,
-      "mktcap_yi": 14.4,
-      "pb": 0.8,
-      "quote_time": "20261127161500"
-    },
-    {
-      "code": "002508",
-      "name": "老板电器",
-      "industry": "厨卫电器",
-      "chg_pct": 1.83,
-      "leader": "亿田智能",
-      "main_net_inflow_yi": null,
-      "source": "sector_pool+industry_map_em",
-      "source_ts": "2026-11-30",
-      "reason": "sector_pool 行业成分股回退候选",
-      "algorithm": "cycle_pool_v2_industry_members",
-      "price": 15.0,
-      "turnover": 0.82,
-      "pe": 15.12,
-      "mktcap_yi": 140.05,
-      "pb": 1.24,
-      "quote_time": "20261127161427"
-    },
-    {
-      "code": "002728",
-      "name": "特一药业",
-      "industry": "中药Ⅱ",
-      "chg_pct": 0.12,
-      "leader": "恩威医药",
-      "main_net_inflow_yi": null,
-      "source": "sector_pool+industry_map_em",
-      "source_ts": "2026-11-30",
-      "reason": "sector_pool 行业成分股回退候选",
-      "algorithm": "cycle_pool_v2_industry_members",
-      "price": 8.65,
-      "turnover": 11.19,
-      "pe": 67.37,
-      "mktcap_yi": 43.36,
-      "pb": 2.47,
-      "quote_time": "20261127161430"
-    },
-    {
-      "code": "002349",
-      "name": "精华制药",
-      "industry": "中药Ⅱ",
-      "chg_pct": 2.88,
-      "leader": "恩威医药",
-      "main_net_inflow_yi": null,
-      "source": "sector_pool+industry_map_em",
-      "source_ts": "2026-11-30",
-      "reason": "sector_pool 行业成分股回退候选",
-      "algorithm": "cycle_pool_v2_industry_members",
-      "price": 6.43,
-      "turnover": 3.33,
-      "pe": 22.97,
-      "mktcap_yi": 52.35,
-      "pb": 1.85,
-      "quote_time": "20261127161433"
-    },
-    {
-      "code": "600671",
-      "name": "天目药业",
-      "industry": "中药Ⅱ",
-      "chg_pct": 6.75,
-      "leader": "恩威医药",
-      "main_net_inflow_yi": null,
-      "source": "sector_pool+industry_map_em",
-      "source_ts": "2026-11-30",
-      "reason": "sector_pool 行业成分股回退候选",
-      "algorithm": "cycle_pool_v2_industry_members",
-      "price": 13.76,
-      "turnover": 2.43,
-      "pe": 145.46,
-      "mktcap_yi": 16.76,
-      "pb": 21.45,
-      "quote_time": "20261127161457"
-    },
-    {
-      "code": "000989",
-      "name": "九芝堂",
-      "industry": "中药Ⅱ",
-      "chg_pct": 3.1,
-      "leader": "恩威医药",
-      "main_net_inflow_yi": null,
-      "source": "sector_pool+industry_map_em",
-      "source_ts": "2026-11-30",
-      "reason": "sector_pool 行业成分股回退候选",
-      "algorithm": "cycle_pool_v2_industry_members",
-      "price": 7.99,
-      "turnover": 1.5,
-      "pe": 18.26,
-      "mktcap_yi": 58.67,
-      "pb": 1.83,
-      "quote_time": "20261127161500"
-    },
-    {
-      "code": "002907",
-      "name": "华森制药",
-      "industry": "中药Ⅱ",
-      "chg_pct": 4.2,
-      "leader": "恩威医药",
-      "main_net_inflow_yi": null,
-      "source": "sector_pool+industry_map_em",
-      "source_ts": "2026-11-30",
-      "reason": "sector_pool 行业成分股回退候选",
-      "algorithm": "cycle_pool_v2_industry_members",
-      "price": 11.92,
-      "turnover": 1.95,
-      "pe": 53.05,
-      "mktcap_yi": 40.41,
-      "pb": 2.83,
-      "quote_time": "20261127161445"
+      "price": 3.55,
+      "turnover": 5.74,
+      "pe": -15.07,
+      "mktcap_yi": 25.4,
+      "pb": 4.5,
+      "quote_time": "20261130115736"
     }
   ],
   "stocks_meta": {
-    "n": 10,
-    "enriched": 10,
+    "n": 2,
+    "enriched": 2,
     "status": "ok",
     "reason": null
   }
