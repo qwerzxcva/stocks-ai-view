@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-02T22:27:40+08:00",
+ "ts": "2026-12-03T06:32:31+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
- "n_input": 368,
+ "n_input": 366,
  "n_transmissions": 1,
  "n_rules": 16,
  "rules": [
@@ -79,36 +79,43 @@
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
  "transmissions": [
   {
-   "title": "财联社12月2日电，国内商品期货夜盘开盘涨跌不一，沪锡涨超2%，纯苯涨1.91%，原油涨1.83%，纯碱涨1.71%，沪镍跌1.07%，烧碱跌0.38%，甲醇跌0.3%。",
+   "title": "德国拟斥资67亿欧元加强太空军事能力",
    "source": "财联社电报",
-   "time": "2026-12-02T22:03:50+08:00",
-   "url": "https://www.cls.cn/detail/2551161",
-   "transmission_id": "oil_up",
-   "label": "油价上涨",
+   "time": "2026-12-03T06:04:37+08:00",
+   "url": "https://www.cls.cn/detail/2551330",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
    "direct_bear": [],
    "direct_bull": [
     {
-     "sector": "油服工程",
+     "sector": "军工",
      "stocks": [
-      "300191"
+      "688636",
+      "300366"
      ]
     }
    ],
    "inverse_bull": [],
    "inverse_bear": [
     {
-     "sector": "航空机场",
+     "sector": "航空",
      "stocks": [
-      "600004",
-      "600009",
-      "600515",
-      "000089",
-      "600897",
       "601021",
       "000099",
       "600221",
       "601111",
-      "900945"
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "000561"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000978"
      ]
     }
    ],
@@ -117,7 +124,7 @@
     "status": "insufficient",
     "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
     "trade_date": "2026-12-01",
-    "event_date": "2026-12-02",
+    "event_date": "2026-12-03",
     "matched_codes": []
    }
   }
