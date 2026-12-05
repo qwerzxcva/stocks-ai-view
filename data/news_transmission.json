@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-05T17:00:57+08:00",
+ "ts": "2026-12-06T01:40:03+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
- "n_input": 322,
- "n_transmissions": 0,
+ "n_input": 365,
+ "n_transmissions": 4,
  "n_rules": 16,
  "rules": [
   {
@@ -77,5 +77,227 @@
   "n_dated_rows": 24
  },
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
- "transmissions": []
+ "transmissions": [
+  {
+   "title": "当心“流感”谣言换马甲",
+   "source": "抖音热点",
+   "time": "2026-12-06T01:39:54+08:00",
+   "url": "https://www.douyin.com/hot/2783231",
+   "transmission_id": "epidemic",
+   "label": "疫情",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "医药",
+     "stocks": [
+      "688137",
+      "688278",
+      "688806",
+      "300633",
+      "002030",
+      "688253",
+      "300760",
+      "920344",
+      "603087",
+      "600713"
+     ]
+    },
+    {
+     "sector": "医疗器械",
+     "stocks": [
+      "688656"
+     ]
+    },
+    {
+     "sector": "疫苗",
+     "stocks": [
+      "920575",
+      "301207",
+      "688276",
+      "300142",
+      "300841",
+      "300122",
+      "002007",
+      "300601",
+      "688739",
+      "688185"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "旅游",
+     "stocks": [
+      "603199"
+     ]
+    },
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "600004"
+     ]
+    },
+    {
+     "sector": "餐饮",
+     "stocks": [
+      "000721",
+      "002186",
+      "605108",
+      "002306",
+      "600258"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-04",
+    "event_date": "2026-12-06",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "沙特主导联军宣布对胡塞武装展开“坚决的军事行动”",
+   "source": "财联社电报",
+   "time": "2026-12-06T01:14:36+08:00",
+   "url": "https://www.cls.cn/detail/2553935",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "军工",
+     "stocks": [
+      "688081"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "600004"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "603199"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-04",
+    "event_date": "2026-12-06",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "伊朗外交部长阿拉格齐在多哈论坛发表讲话：军事手段或制裁手段都不是出路，只有通过谈判达成解决方案才能平息战争。通过谈判达成解决方案触手可及。",
+   "source": "华尔街见闻",
+   "time": "2026-12-06T01:11:52+08:00",
+   "url": "https://wallstreetcn.com/livenews/3211036",
+   "transmission_id": "export_control",
+   "label": "出口管制/制裁",
+   "direct_bear": [],
+   "direct_bull": [],
+   "inverse_bull": [
+    {
+     "sector": "半导体设备",
+     "stocks": [
+      "688709"
+     ]
+    },
+    {
+     "sector": "自主可控",
+     "stocks": [
+      "000333"
+     ]
+    }
+   ],
+   "inverse_bear": [],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-04",
+    "event_date": "2026-12-06",
+    "matched_codes": []
+   },
+   "note": "制裁对本土供应链是国产替代逻辑, 双向: 依赖进口的环节 bear"
+  },
+  {
+   "title": "沙特主导联军宣布对胡塞武装展开“坚决的军事行动”",
+   "source": "cls",
+   "time": "2026-12-05T23:25:08+08:00",
+   "url": "https://www.cls.cn/detail/2553935",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "军工",
+     "stocks": [
+      "688081"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "600004"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "603199"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-04",
+    "event_date": "2026-12-05",
+    "matched_codes": []
+   }
+  }
+ ]
 }
