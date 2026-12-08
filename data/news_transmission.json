@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-08T07:32:31+08:00",
+ "ts": "2026-12-08T13:32:58+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
- "n_input": 367,
- "n_transmissions": 1,
+ "n_input": 366,
+ "n_transmissions": 4,
  "n_rules": 16,
  "rules": [
   {
@@ -79,18 +79,24 @@
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
  "transmissions": [
   {
-   "title": "莫斯科再遭 484 架无人机大规模袭击，其中大部分在远距离被摧毁，将对战争局势造成哪些影响？",
-   "source": "知乎热榜",
-   "time": "2026-12-08T07:05:02+08:00",
-   "url": "https://www.zhihu.com/question/2113176677236990160",
+   "title": "如何合法购买航展上的军事装备",
+   "source": "B站热搜",
+   "time": "2026-12-08T13:16:00+08:00",
+   "url": "https://search.bilibili.com/all?keyword=%E5%A6%82%E4%BD%95%E5%90%88%E6%B3%95%E8%B4%AD%E4%B9%B0%E8%88%AA%E5%B1%95%E4%B8%8A%E7%9A%84%E5%86%9B%E4%BA%8B%E8%A3%85%E5%A4%87",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
    "direct_bear": [],
    "direct_bull": [
     {
+     "sector": "军工",
+     "stocks": [
+      "688636"
+     ]
+    },
+    {
      "sector": "黄金",
      "stocks": [
-      "600961"
+      "000017"
      ]
     }
    ],
@@ -108,14 +114,13 @@
       "603885",
       "600115",
       "002928",
-      "600009"
+      "300696"
      ]
     },
     {
      "sector": "旅游",
      "stocks": [
-      "000888",
-      "002244"
+      "600593"
      ]
     }
    ],
@@ -123,7 +128,7 @@
     {
      "sector": "黄金",
      "stocks": [
-      "600961"
+      "000017"
      ]
     }
    ],
@@ -134,6 +139,184 @@
     "event_date": "2026-12-08",
     "matched_codes": []
    }
+  },
+  {
+   "title": "打完疫苗反而得流感了？谣言",
+   "source": "今日头条",
+   "time": "2026-12-08T13:32:47+08:00",
+   "url": "https://www.toutiao.com/trending/7715840717733675071/",
+   "transmission_id": "epidemic",
+   "label": "疫情",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "医药",
+     "stocks": [
+      "688137",
+      "688278",
+      "688806",
+      "300633",
+      "002030",
+      "688253",
+      "300760",
+      "920344",
+      "603087",
+      "600713"
+     ]
+    },
+    {
+     "sector": "医疗器械",
+     "stocks": [
+      "688613"
+     ]
+    },
+    {
+     "sector": "疫苗",
+     "stocks": [
+      "920575",
+      "301207",
+      "688276",
+      "300142",
+      "300841",
+      "300122",
+      "002007",
+      "300601",
+      "688739",
+      "688185"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "旅游",
+     "stocks": [
+      "600593"
+     ]
+    },
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "300696"
+     ]
+    },
+    {
+     "sector": "餐饮",
+     "stocks": [
+      "000721",
+      "002186",
+      "605108",
+      "002306"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-07",
+    "event_date": "2026-12-08",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "伊朗外长喊话特朗普：结束这场非法战争",
+   "source": "凤凰网",
+   "time": "2026-12-08T13:16:01+08:00",
+   "url": "https://news.ifeng.com/c/8ygWXwz6iOG",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "军工",
+     "stocks": [
+      "688636"
+     ]
+    },
+    {
+     "sector": "黄金",
+     "stocks": [
+      "000017"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "300696"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "600593"
+     ]
+    }
+   ],
+   "hedge": [
+    {
+     "sector": "黄金",
+     "stocks": [
+      "000017"
+     ]
+    }
+   ],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-07",
+    "event_date": "2026-12-08",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "不能因为这场战争奖励俄罗斯！泽连斯基喊话：制裁不能停",
+   "source": "凤凰网",
+   "time": "2026-12-08T13:16:01+08:00",
+   "url": "https://original.ifeng.com/c/8ygX9zNu6QG",
+   "transmission_id": "export_control",
+   "label": "出口管制/制裁",
+   "direct_bear": [],
+   "direct_bull": [],
+   "inverse_bull": [
+    {
+     "sector": "半导体设备",
+     "stocks": [
+      "688286"
+     ]
+    }
+   ],
+   "inverse_bear": [],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-07",
+    "event_date": "2026-12-08",
+    "matched_codes": []
+   },
+   "note": "制裁对本土供应链是国产替代逻辑, 双向: 依赖进口的环节 bear"
   }
  ]
 }
