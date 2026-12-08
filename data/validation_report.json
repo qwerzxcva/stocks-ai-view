@@ -1,11 +1,11 @@
 {
-  "ts": "2026-12-08T13:43:05+08:00",
+  "ts": "2026-12-08T19:57:39+08:00",
   "engine": "numeric_validator v1",
   "n_files": 181,
-  "n_issues": 532,
+  "n_issues": 536,
   "by_severity": {
-    "critical": 458,
-    "warning": 72,
+    "critical": 460,
+    "warning": 74,
     "info": 2
   },
   "issues": [
@@ -17,33 +17,39 @@
     },
     {
       "file": "all_sources.json",
-      "field": "data.quote[58].field_sources.price",
-      "severity": "critical",
-      "msg": "非数值类型 str: 'em_push2his_etf_onsite'"
-    },
-    {
-      "file": "all_sources.json",
       "field": "data.sector[47].chg_pct",
       "severity": "critical",
-      "msg": "日涨跌幅越界 75.1228125 不在 [-35, 35]"
+      "msg": "日涨跌幅越界 74.443125 不在 [-35, 35]"
     },
     {
       "file": "all_sources.json",
       "field": "data.sector[57].chg_pct",
       "severity": "critical",
-      "msg": "日涨跌幅越界 65.692727272727 不在 [-35, 35]"
+      "msg": "日涨跌幅越界 66.388766233766 不在 [-35, 35]"
     },
     {
       "file": "all_sources.json",
       "field": "data.sector[61].chg_pct",
       "severity": "critical",
-      "msg": "日涨跌幅越界 43.5 不在 [-35, 35]"
+      "msg": "日涨跌幅越界 43.876 不在 [-35, 35]"
+    },
+    {
+      "file": "all_sources.json",
+      "field": "data.fund[172].field_sources.price",
+      "severity": "critical",
+      "msg": "非数值类型 str: 'jisilu_cb_list_new'"
     },
     {
       "file": "engine_spec.json",
       "field": "calibers.limit_up",
       "severity": "critical",
       "msg": "非数值类型 dict: {'impl': 'scripts/limit_caliber.py', 'tolerance_pct': 0.15, 'prefix_pct': {'688/689/30': 20.0, '43/83/87/88/"
+    },
+    {
+      "file": "enrich.json",
+      "field": "ths_strong[38].pe",
+      "severity": "warning",
+      "msg": "越界 -18093.2 不在 [-10000, 100000]"
     },
     {
       "file": "factor_composite.json",
@@ -346,10 +352,28 @@
       "msg": "越界 -0.89921 不在 [0, 10000000.0]"
     },
     {
+      "file": "latest.json",
+      "field": "ths_strong[38].pe",
+      "severity": "warning",
+      "msg": "越界 -18093.2 不在 [-10000, 100000]"
+    },
+    {
+      "file": "moneyflow.json",
+      "field": "top_inflow[1].chg_pct",
+      "severity": "critical",
+      "msg": "日涨跌幅越界 372.68 不在 [-35, 35]"
+    },
+    {
       "file": "morning_review.json",
       "field": "groups.limit_up",
       "severity": "critical",
       "msg": "非数值类型 dict: {'n': 17, 'n_up': 17, 'hit_rate_pct': 100.0, 'avg_ret_pct': 10.59, 'rows': [{'code': '300006', 'name': '莱美药业"
+    },
+    {
+      "file": "realtime_minute.json",
+      "field": "quotes[0].chg_pct",
+      "severity": "critical",
+      "msg": "日涨跌幅越界 372.675 不在 [-35, 35]"
     },
     {
       "file": "recent_mainlines.json",
@@ -785,195 +809,69 @@
     },
     {
       "file": "shard_a.json",
-      "field": "data.fund[190].field_sources.price",
+      "field": "data.fund[226].field_sources.price",
       "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_cb_list_new'"
-    },
-    {
-      "file": "shard_a.json",
-      "field": "data.fund[254].field_sources.price",
-      "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
-    },
-    {
-      "file": "shard_a.json",
-      "field": "data.fund[255].field_sources.price",
-      "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
-    },
-    {
-      "file": "shard_a.json",
-      "field": "data.fund[256].field_sources.price",
-      "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
-    },
-    {
-      "file": "shard_a.json",
-      "field": "data.fund[257].field_sources.price",
-      "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
-    },
-    {
-      "file": "shard_a.json",
-      "field": "data.fund[258].field_sources.price",
-      "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
-    },
-    {
-      "file": "shard_a.json",
-      "field": "data.fund[259].field_sources.price",
-      "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
-    },
-    {
-      "file": "shard_a.json",
-      "field": "data.fund[260].field_sources.price",
-      "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
-    },
-    {
-      "file": "shard_a.json",
-      "field": "data.fund[261].field_sources.price",
-      "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
-    },
-    {
-      "file": "shard_a.json",
-      "field": "data.fund[262].field_sources.price",
-      "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
+      "msg": "非数值类型 str: 'jisilu_cb_adjust'"
     },
     {
       "file": "shard_a.json",
       "field": "data.fund[263].field_sources.price",
       "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
-    },
-    {
-      "file": "shard_a.json",
-      "field": "data.fund[264].field_sources.price",
-      "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
-    },
-    {
-      "file": "shard_a.json",
-      "field": "data.fund[265].field_sources.price",
-      "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
-    },
-    {
-      "file": "shard_a.json",
-      "field": "data.fund[266].field_sources.price",
-      "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
-    },
-    {
-      "file": "shard_a.json",
-      "field": "data.fund[267].field_sources.price",
-      "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
-    },
-    {
-      "file": "shard_a.json",
-      "field": "data.fund[268].field_sources.price",
-      "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
-    },
-    {
-      "file": "shard_a.json",
-      "field": "data.fund[269].field_sources.price",
-      "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
-    },
-    {
-      "file": "shard_a.json",
-      "field": "data.fund[270].field_sources.price",
-      "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
-    },
-    {
-      "file": "shard_a.json",
-      "field": "data.fund[271].field_sources.price",
-      "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
-    },
-    {
-      "file": "shard_a.json",
-      "field": "data.fund[272].field_sources.price",
-      "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
-    },
-    {
-      "file": "shard_a.json",
-      "field": "data.fund[273].field_sources.price",
-      "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
-    },
-    {
-      "file": "shard_a.json",
-      "field": "data.fund[274].field_sources.price",
-      "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
+      "msg": "非数值类型 str: 'jisilu_cb_adjust'"
     },
     {
       "file": "shard_a.json",
       "field": "data.fund[275].field_sources.price",
       "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
+      "msg": "非数值类型 str: 'jisilu_cb_adjust'"
     },
     {
       "file": "shard_a.json",
-      "field": "data.fund[276].field_sources.price",
+      "field": "data.fund[314].field_sources.price",
       "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
+      "msg": "非数值类型 str: 'jisilu_cb_adjust'"
     },
     {
       "file": "shard_a.json",
-      "field": "data.fund[277].field_sources.price",
+      "field": "data.fund[360].field_sources.price",
       "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
+      "msg": "非数值类型 str: 'jisilu_cb_adjust'"
     },
     {
       "file": "shard_a.json",
-      "field": "data.fund[278].field_sources.price",
+      "field": "data.fund[368].field_sources.price",
       "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
+      "msg": "非数值类型 str: 'jisilu_cb_adjust'"
     },
     {
       "file": "shard_a.json",
-      "field": "data.fund[279].field_sources.price",
+      "field": "data.fund[372].field_sources.price",
       "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
+      "msg": "非数值类型 str: 'jisilu_cb_adjust'"
     },
     {
       "file": "shard_a.json",
-      "field": "data.fund[280].field_sources.price",
+      "field": "data.fund[392].field_sources.price",
       "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
+      "msg": "非数值类型 str: 'jisilu_cb_adjust'"
     },
     {
       "file": "shard_a.json",
-      "field": "data.fund[281].field_sources.price",
+      "field": "data.fund[423].field_sources.price",
       "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
+      "msg": "非数值类型 str: 'jisilu_cb_adjust'"
     },
     {
       "file": "shard_a.json",
-      "field": "data.fund[282].field_sources.price",
+      "field": "data.fund[425].field_sources.price",
       "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
+      "msg": "非数值类型 str: 'jisilu_cb_adjust'"
     },
     {
       "file": "shard_a.json",
-      "field": "data.fund[283].field_sources.price",
+      "field": "data.fund[441].field_sources.price",
       "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
-    },
-    {
-      "file": "shard_a.json",
-      "field": "data.fund[284].field_sources.price",
-      "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_new_stock_sub'"
+      "msg": "非数值类型 str: 'jisilu_cb_adjust'"
     },
     {
       "file": "shard_a.json",
@@ -1806,6 +1704,108 @@
     {
       "file": "shard_a.json",
       "field": "data.kline[138].field_sources.close",
+      "severity": "critical",
+      "msg": "非数值类型 str: 'tencent_kline'"
+    },
+    {
+      "file": "shard_a.json",
+      "field": "data.kline[139].field_sources.close",
+      "severity": "critical",
+      "msg": "非数值类型 str: 'tencent_kline'"
+    },
+    {
+      "file": "shard_a.json",
+      "field": "data.kline[140].field_sources.close",
+      "severity": "critical",
+      "msg": "非数值类型 str: 'tencent_kline'"
+    },
+    {
+      "file": "shard_a.json",
+      "field": "data.kline[141].field_sources.close",
+      "severity": "critical",
+      "msg": "非数值类型 str: 'tencent_kline'"
+    },
+    {
+      "file": "shard_a.json",
+      "field": "data.kline[142].field_sources.close",
+      "severity": "critical",
+      "msg": "非数值类型 str: 'tencent_kline'"
+    },
+    {
+      "file": "shard_a.json",
+      "field": "data.kline[143].field_sources.close",
+      "severity": "critical",
+      "msg": "非数值类型 str: 'tencent_kline'"
+    },
+    {
+      "file": "shard_a.json",
+      "field": "data.kline[144].field_sources.close",
+      "severity": "critical",
+      "msg": "非数值类型 str: 'tencent_kline'"
+    },
+    {
+      "file": "shard_a.json",
+      "field": "data.kline[145].field_sources.close",
+      "severity": "critical",
+      "msg": "非数值类型 str: 'tencent_kline'"
+    },
+    {
+      "file": "shard_a.json",
+      "field": "data.kline[146].field_sources.close",
+      "severity": "critical",
+      "msg": "非数值类型 str: 'tencent_kline'"
+    },
+    {
+      "file": "shard_a.json",
+      "field": "data.kline[147].field_sources.close",
+      "severity": "critical",
+      "msg": "非数值类型 str: 'tencent_kline'"
+    },
+    {
+      "file": "shard_a.json",
+      "field": "data.kline[148].field_sources.close",
+      "severity": "critical",
+      "msg": "非数值类型 str: 'tencent_kline'"
+    },
+    {
+      "file": "shard_a.json",
+      "field": "data.kline[149].field_sources.close",
+      "severity": "critical",
+      "msg": "非数值类型 str: 'tencent_kline'"
+    },
+    {
+      "file": "shard_a.json",
+      "field": "data.kline[150].field_sources.close",
+      "severity": "critical",
+      "msg": "非数值类型 str: 'tencent_kline'"
+    },
+    {
+      "file": "shard_a.json",
+      "field": "data.kline[151].field_sources.close",
+      "severity": "critical",
+      "msg": "非数值类型 str: 'tencent_kline'"
+    },
+    {
+      "file": "shard_a.json",
+      "field": "data.kline[152].field_sources.close",
+      "severity": "critical",
+      "msg": "非数值类型 str: 'tencent_kline'"
+    },
+    {
+      "file": "shard_a.json",
+      "field": "data.kline[153].field_sources.close",
+      "severity": "critical",
+      "msg": "非数值类型 str: 'tencent_kline'"
+    },
+    {
+      "file": "shard_a.json",
+      "field": "data.kline[154].field_sources.close",
+      "severity": "critical",
+      "msg": "非数值类型 str: 'tencent_kline'"
+    },
+    {
+      "file": "shard_a.json",
+      "field": "data.kline[155].field_sources.close",
       "severity": "critical",
       "msg": "非数值类型 str: 'tencent_kline'"
     }
