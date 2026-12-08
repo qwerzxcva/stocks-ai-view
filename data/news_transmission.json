@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-08T19:45:51+08:00",
+ "ts": "2026-12-08T20:02:12+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
  "n_input": 373,
- "n_transmissions": 4,
+ "n_transmissions": 2,
  "n_rules": 16,
  "rules": [
   {
@@ -72,122 +72,16 @@
  ],
  "flow_evidence": {
   "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-  "trade_date": "2026-12-07",
+  "trade_date": "2026-12-08",
   "status": "dated_rows_available",
   "n_dated_rows": 24
  },
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
  "transmissions": [
   {
-   "title": "俄副外长：北约军事基础设施部署应退至1997年水平",
-   "source": "华尔街见闻",
-   "time": "2026-12-08T19:29:02+08:00",
-   "url": "https://wallstreetcn.com/livenews/3212119",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "军工",
-     "stocks": [
-      "688636",
-      "688290"
-     ]
-    },
-    {
-     "sector": "黄金",
-     "stocks": [
-      "000017"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空",
-     "stocks": [
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945",
-      "600029",
-      "603885",
-      "600115",
-      "002928",
-      "300696"
-     ]
-    },
-    {
-     "sector": "旅游",
-     "stocks": [
-      "600593"
-     ]
-    }
-   ],
-   "hedge": [
-    {
-     "sector": "黄金",
-     "stocks": [
-      "000017"
-     ]
-    }
-   ],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-07",
-    "event_date": "2026-12-08",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "财联社12月8日电，布伦特原油期货涨幅扩大至1%，报90.833美元/桶。",
-   "source": "财联社电报",
-   "time": "2026-12-08T19:28:33+08:00",
-   "url": "https://www.cls.cn/detail/2556462",
-   "transmission_id": "oil_up",
-   "label": "油价上涨",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "油服工程",
-     "stocks": [
-      "002629"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空机场",
-     "stocks": [
-      "600004",
-      "600009",
-      "600515",
-      "000089",
-      "600897",
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-07",
-    "event_date": "2026-12-08",
-    "matched_codes": []
-   }
-  },
-  {
    "title": "不能因为这场战争奖励俄罗斯！泽连斯基喊话：制裁不能停",
    "source": "凤凰网",
-   "time": "2026-12-08T19:19:28+08:00",
+   "time": "2026-12-08T19:49:30+08:00",
    "url": "https://original.ifeng.com/c/8ygX9zNu6QG",
    "transmission_id": "export_control",
    "label": "出口管制/制裁",
@@ -206,7 +100,7 @@
    "flow_evidence": {
     "status": "insufficient",
     "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-07",
+    "trade_date": "2026-12-08",
     "event_date": "2026-12-08",
     "matched_codes": []
    },
@@ -215,7 +109,7 @@
   {
    "title": "国际刑事法院将与美谈判，力争解除制裁",
    "source": "凤凰网",
-   "time": "2026-12-08T19:19:28+08:00",
+   "time": "2026-12-08T19:49:30+08:00",
    "url": "https://news.ifeng.com/c/8ygxhd9EgB1",
    "transmission_id": "export_control",
    "label": "出口管制/制裁",
@@ -234,7 +128,7 @@
    "flow_evidence": {
     "status": "insufficient",
     "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-07",
+    "trade_date": "2026-12-08",
     "event_date": "2026-12-08",
     "matched_codes": []
    },
