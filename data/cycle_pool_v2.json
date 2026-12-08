@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "腾讯证券 kline/kline 指数全史 + 东财 push2his clist 板块",
-    "ts": "2026-12-08T13:41:34+08:00",
+    "ts": "2026-12-08T19:51:16+08:00",
     "index": "sh000001",
     "index_name": "上证指数",
     "n_days": 8607,
@@ -11,21 +11,21 @@
     ],
     "version": "v2",
     "dims": "yearly_kline/annual_rotation/cycle_law/demand_shift/five_dim",
-    "rebuilt_at": "2026-12-08T13:41:34+08:00"
+    "rebuilt_at": "2026-12-08T19:51:16+08:00"
   },
   "status": {
     "date": "2026-12-08",
-    "close": 3634.93,
-    "ma5": 3637.2,
-    "ma20": 3600.91,
-    "ma60": 3720.01,
+    "close": 3639.59,
+    "ma5": 3638.14,
+    "ma20": 3601.14,
+    "ma60": 3720.09,
     "ma_bull": false,
-    "macd_hist": 26.36,
+    "macd_hist": 26.95,
     "macd_bull": true,
-    "rsi": 54.9,
-    "momentum_20d_pct": -1.24,
+    "rsi": 55.4,
+    "momentum_20d_pct": -1.12,
     "phase": "range",
-    "volume_ratio": 0.78
+    "volume_ratio": 0.97
   },
   "yearly_kline": {
     "1991": {
@@ -661,12 +661,12 @@
     "2026": {
       "n_days": 225,
       "open": 3986.97,
-      "close": 3634.93,
+      "close": 3639.59,
       "high": 4258.86,
       "low": 3455.04,
-      "chg_pct": -8.41,
+      "chg_pct": -8.3,
       "amplitude_pct": 23.27,
-      "turnover_yi": 1330.5,
+      "turnover_yi": 1331.6,
       "candles": {
         "yang": 127,
         "yin": 98,
@@ -1286,7 +1286,7 @@
         "Q1": -2.71,
         "Q2": 1.74,
         "Q3": -2.0,
-        "Q4": -1.77
+        "Q4": -1.73
       },
       "months_covered": 11
     }
@@ -1345,17 +1345,17 @@
         "2023",
         "1998",
         "2013",
-        "2005",
-        "2026"
+        "2026",
+        "2005"
       ],
-      "avg_chg": -0.72,
+      "avg_chg": -0.71,
       "best": [
         "2015",
         9.41
       ],
       "worst": [
-        "2026",
-        -8.41
+        "2005",
+        -8.33
       ]
     },
     "bear_lt-10": {
@@ -1388,7 +1388,7 @@
   "cycle_law": {
     "kitchin_inventory_40m": {
       "window_months": 40,
-      "chg_pct": 14.75,
+      "chg_pct": 14.9,
       "position": "库存周期中性",
       "note": "基钦周期≈40个月, 用近820个交易日累计收益近似"
     },
@@ -1447,28 +1447,78 @@
     "sample_span_years": 36
   },
   "demand_shift": {
-    "source_ts": "2026-12-08T13:41:31+08:00",
+    "source_ts": "2026-12-08T19:51:13+08:00",
     "source": "eastmoney_push2his_clist",
     "industry_top": [
       {
         "name": "其他数字媒体",
-        "chg_pct": 8.47,
+        "chg_pct": 7.99,
         "up_n": 2,
         "down_n": 0,
         "leader": "风语筑",
-        "main_net_inflow_yi": 3.07,
+        "main_net_inflow_yi": 3.3,
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
+        "source_ts": "2026-12-08T19:51:13+08:00"
+      },
+      {
+        "name": "其他金属新材料",
+        "chg_pct": 7.61,
+        "up_n": 21,
+        "down_n": 0,
+        "leader": "鑫科材料",
+        "main_net_inflow_yi": 3.52,
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-12-08T19:51:13+08:00"
+      },
+      {
+        "name": "会展服务",
+        "chg_pct": 7.02,
+        "up_n": 3,
+        "down_n": 0,
+        "leader": "米奥会展",
+        "main_net_inflow_yi": -0.13,
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-12-08T19:51:13+08:00"
+      },
+      {
+        "name": "航天装备Ⅲ",
+        "chg_pct": 6.96,
+        "up_n": 9,
+        "down_n": 0,
+        "leader": "航天电子",
+        "main_net_inflow_yi": 4.49,
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-12-08T19:51:13+08:00"
+      },
+      {
+        "name": "航天装备Ⅱ",
+        "chg_pct": 6.96,
+        "up_n": 9,
+        "down_n": 0,
+        "leader": "航天电子",
+        "main_net_inflow_yi": 4.49,
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-12-08T19:51:13+08:00"
+      },
+      {
+        "name": "黄金",
+        "chg_pct": 6.92,
+        "up_n": 10,
+        "down_n": 0,
+        "leader": "四川黄金",
+        "main_net_inflow_yi": 11.99,
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-12-08T19:51:13+08:00"
       },
       {
         "name": "水产养殖",
-        "chg_pct": 6.73,
+        "chg_pct": 6.83,
         "up_n": 4,
         "down_n": 0,
         "leader": "好当家",
-        "main_net_inflow_yi": 4.2,
+        "main_net_inflow_yi": 4.29,
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
+        "source_ts": "2026-12-08T19:51:13+08:00"
       },
       {
         "name": "餐饮",
@@ -1478,367 +1528,317 @@
         "leader": "西安饮食",
         "main_net_inflow_yi": 0.37,
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
+        "source_ts": "2026-12-08T19:51:13+08:00"
       },
       {
-        "name": "其他金属新材料",
-        "chg_pct": 6.52,
-        "up_n": 21,
-        "down_n": 0,
-        "leader": "鑫科材料",
-        "main_net_inflow_yi": 2.75,
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
-      },
-      {
-        "name": "会展服务",
-        "chg_pct": 6.26,
-        "up_n": 3,
-        "down_n": 0,
-        "leader": "米奥会展",
-        "main_net_inflow_yi": 0.03,
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
-      },
-      {
-        "name": "黄金",
-        "chg_pct": 6.02,
-        "up_n": 10,
+        "name": "贵金属",
+        "chg_pct": 6.61,
+        "up_n": 13,
         "down_n": 0,
         "leader": "四川黄金",
-        "main_net_inflow_yi": 9.83,
+        "main_net_inflow_yi": 15.37,
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
+        "source_ts": "2026-12-08T19:51:13+08:00"
       },
       {
         "name": "其他饰品",
-        "chg_pct": 5.99,
+        "chg_pct": 6.33,
         "up_n": 2,
         "down_n": 0,
         "leader": "ST新华锦",
         "main_net_inflow_yi": 0.08,
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
-      },
-      {
-        "name": "贵金属",
-        "chg_pct": 5.66,
-        "up_n": 13,
-        "down_n": 0,
-        "leader": "四川黄金",
-        "main_net_inflow_yi": 12.22,
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
-      },
-      {
-        "name": "航天装备Ⅲ",
-        "chg_pct": 5.59,
-        "up_n": 9,
-        "down_n": 0,
-        "leader": "航天电子",
-        "main_net_inflow_yi": 2.81,
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
-      },
-      {
-        "name": "航天装备Ⅱ",
-        "chg_pct": 5.59,
-        "up_n": 9,
-        "down_n": 0,
-        "leader": "航天电子",
-        "main_net_inflow_yi": 2.81,
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
-      },
-      {
-        "name": "熟食",
-        "chg_pct": 5.52,
-        "up_n": 3,
-        "down_n": 0,
-        "leader": "紫燕食品",
-        "main_net_inflow_yi": 0.05,
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
-      },
-      {
-        "name": "品牌化妆品",
-        "chg_pct": 5.3,
-        "up_n": 8,
-        "down_n": 0,
-        "leader": "水羊股份",
-        "main_net_inflow_yi": 1.02,
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
-      },
-      {
-        "name": "渔业",
-        "chg_pct": 5.28,
-        "up_n": 7,
-        "down_n": 0,
-        "leader": "好当家",
-        "main_net_inflow_yi": 4.32,
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
-      },
-      {
-        "name": "航空装备Ⅲ",
-        "chg_pct": 5.21,
-        "up_n": 48,
-        "down_n": 1,
-        "leader": "航发科技",
-        "main_net_inflow_yi": 4.3,
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
-      },
-      {
-        "name": "航空装备Ⅱ",
-        "chg_pct": 5.21,
-        "up_n": 48,
-        "down_n": 1,
-        "leader": "航发科技",
-        "main_net_inflow_yi": 4.3,
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
+        "source_ts": "2026-12-08T19:51:13+08:00"
       },
       {
         "name": "机器人",
-        "chg_pct": 5.2,
+        "chg_pct": 6.26,
         "up_n": 22,
         "down_n": 0,
         "leader": "景业智能",
-        "main_net_inflow_yi": 6.57,
+        "main_net_inflow_yi": 7.45,
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
-      },
-      {
-        "name": "体育Ⅲ",
-        "chg_pct": 5.16,
-        "up_n": 3,
-        "down_n": 0,
-        "leader": "力盛体育",
-        "main_net_inflow_yi": 0.0,
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
-      },
-      {
-        "name": "体育Ⅱ",
-        "chg_pct": 5.16,
-        "up_n": 3,
-        "down_n": 0,
-        "leader": "力盛体育",
-        "main_net_inflow_yi": 0.0,
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
-      },
-      {
-        "name": "其他农产品加工",
-        "chg_pct": 5.15,
-        "up_n": 12,
-        "down_n": 1,
-        "leader": "东方海洋",
-        "main_net_inflow_yi": 4.14,
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
+        "source_ts": "2026-12-08T19:51:13+08:00"
       },
       {
         "name": "分立器件",
-        "chg_pct": 5.08,
+        "chg_pct": 6.23,
         "up_n": 18,
         "down_n": 0,
         "leader": "士兰微",
-        "main_net_inflow_yi": 11.09,
+        "main_net_inflow_yi": 13.96,
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
+        "source_ts": "2026-12-08T19:51:13+08:00"
+      },
+      {
+        "name": "熟食",
+        "chg_pct": 6.1,
+        "up_n": 3,
+        "down_n": 0,
+        "leader": "紫燕食品",
+        "main_net_inflow_yi": 0.13,
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-12-08T19:51:13+08:00"
+      },
+      {
+        "name": "金属新材料",
+        "chg_pct": 6.08,
+        "up_n": 36,
+        "down_n": 0,
+        "leader": "鑫科材料",
+        "main_net_inflow_yi": 4.36,
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-12-08T19:51:13+08:00"
+      },
+      {
+        "name": "航空装备Ⅲ",
+        "chg_pct": 5.91,
+        "up_n": 48,
+        "down_n": 1,
+        "leader": "航发科技",
+        "main_net_inflow_yi": 4.79,
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-12-08T19:51:13+08:00"
+      },
+      {
+        "name": "航空装备Ⅱ",
+        "chg_pct": 5.91,
+        "up_n": 48,
+        "down_n": 1,
+        "leader": "航发科技",
+        "main_net_inflow_yi": 4.79,
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-12-08T19:51:13+08:00"
+      },
+      {
+        "name": "机床工具",
+        "chg_pct": 5.8,
+        "up_n": 20,
+        "down_n": 0,
+        "leader": "华辰装备",
+        "main_net_inflow_yi": 1.2,
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-12-08T19:51:13+08:00"
+      },
+      {
+        "name": "运动服装",
+        "chg_pct": 5.67,
+        "up_n": 4,
+        "down_n": 0,
+        "leader": "探路者",
+        "main_net_inflow_yi": 0.18,
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-12-08T19:51:13+08:00"
+      },
+      {
+        "name": "钨",
+        "chg_pct": 5.66,
+        "up_n": 4,
+        "down_n": 0,
+        "leader": "中钨高新",
+        "main_net_inflow_yi": 3.18,
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-12-08T19:51:13+08:00"
+      },
+      {
+        "name": "白银",
+        "chg_pct": 5.59,
+        "up_n": 3,
+        "down_n": 0,
+        "leader": "盛达资源",
+        "main_net_inflow_yi": 3.38,
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-12-08T19:51:13+08:00"
       }
     ],
     "industry_n": 20,
     "concept_top": [
       {
-        "name": "轮毂电机",
-        "chg_pct": 5.75,
-        "up_n": 9,
-        "down_n": 0,
-        "leader": "圣龙股份",
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
-      },
-      {
         "name": "托育服务",
-        "chg_pct": 5.75,
+        "chg_pct": 6.32,
         "up_n": 6,
         "down_n": 0,
         "leader": "鸿合科技",
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
+        "source_ts": "2026-12-08T19:51:13+08:00"
+      },
+      {
+        "name": "轮毂电机",
+        "chg_pct": 6.26,
+        "up_n": 9,
+        "down_n": 0,
+        "leader": "圣龙股份",
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-12-08T19:51:13+08:00"
       },
       {
         "name": "纳米银",
-        "chg_pct": 5.27,
+        "chg_pct": 6.09,
         "up_n": 10,
         "down_n": 0,
         "leader": "欧菲光",
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
+        "source_ts": "2026-12-08T19:51:13+08:00"
       },
       {
         "name": "航天航空",
-        "chg_pct": 5.01,
-        "up_n": 64,
-        "down_n": 2,
+        "chg_pct": 5.85,
+        "up_n": 65,
+        "down_n": 1,
         "leader": "航发科技",
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
-      },
-      {
-        "name": "拼多多概念",
-        "chg_pct": 4.57,
-        "up_n": 29,
-        "down_n": 0,
-        "leader": "值得买",
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
+        "source_ts": "2026-12-08T19:51:13+08:00"
       },
       {
         "name": "大飞机",
-        "chg_pct": 4.48,
+        "chg_pct": 5.3,
         "up_n": 103,
         "down_n": 1,
         "leader": "航发科技",
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
-      },
-      {
-        "name": "Kimi概念",
-        "chg_pct": 4.47,
-        "up_n": 16,
-        "down_n": 1,
-        "leader": "米奥会展",
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
-      },
-      {
-        "name": "水产概念",
-        "chg_pct": 4.41,
-        "up_n": 17,
-        "down_n": 1,
-        "leader": "好当家",
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
-      },
-      {
-        "name": "微盘股",
-        "chg_pct": 4.35,
-        "up_n": 399,
-        "down_n": 1,
-        "leader": "荣丰控股",
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
-      },
-      {
-        "name": "空间站概念",
-        "chg_pct": 4.34,
-        "up_n": 22,
-        "down_n": 2,
-        "leader": "奥普光电",
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
-      },
-      {
-        "name": "航母概念",
-        "chg_pct": 4.33,
-        "up_n": 30,
-        "down_n": 2,
-        "leader": "航发科技",
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
-      },
-      {
-        "name": "可控核聚变",
-        "chg_pct": 4.22,
-        "up_n": 87,
-        "down_n": 5,
-        "leader": "兰石重装",
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
-      },
-      {
-        "name": "铜缆高速连接",
-        "chg_pct": 4.2,
-        "up_n": 40,
-        "down_n": 1,
-        "leader": "鑫科材料",
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
-      },
-      {
-        "name": "预制菜概念",
-        "chg_pct": 4.2,
-        "up_n": 65,
-        "down_n": 2,
-        "leader": "西安饮食",
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
-      },
-      {
-        "name": "社区团购",
-        "chg_pct": 4.19,
-        "up_n": 37,
-        "down_n": 2,
-        "leader": "西安饮食",
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
-      },
-      {
-        "name": "物理AI",
-        "chg_pct": 4.18,
-        "up_n": 81,
-        "down_n": 6,
-        "leader": "瑞芯微",
-        "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
+        "source_ts": "2026-12-08T19:51:13+08:00"
       },
       {
         "name": "机器人执行器",
-        "chg_pct": 4.15,
-        "up_n": 41,
-        "down_n": 1,
-        "leader": "长盈精密",
+        "chg_pct": 5.27,
+        "up_n": 42,
+        "down_n": 0,
+        "leader": "夏厦精密",
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
+        "source_ts": "2026-12-08T19:51:13+08:00"
+      },
+      {
+        "name": "空间站概念",
+        "chg_pct": 5.25,
+        "up_n": 23,
+        "down_n": 1,
+        "leader": "奥普光电",
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-12-08T19:51:13+08:00"
+      },
+      {
+        "name": "微盘股",
+        "chg_pct": 5.24,
+        "up_n": 399,
+        "down_n": 0,
+        "leader": "荣丰控股",
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-12-08T19:51:13+08:00"
+      },
+      {
+        "name": "拼多多概念",
+        "chg_pct": 5.22,
+        "up_n": 29,
+        "down_n": 0,
+        "leader": "值得买",
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-12-08T19:51:13+08:00"
+      },
+      {
+        "name": "昨日连板_含一字",
+        "chg_pct": 5.21,
+        "up_n": 9,
+        "down_n": 1,
+        "leader": "长虹美菱",
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-12-08T19:51:13+08:00"
+      },
+      {
+        "name": "昨日连板",
+        "chg_pct": 5.13,
+        "up_n": 4,
+        "down_n": 1,
+        "leader": "长虹美菱",
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-12-08T19:51:13+08:00"
       },
       {
         "name": "减速器",
-        "chg_pct": 4.14,
+        "chg_pct": 5.08,
         "up_n": 94,
         "down_n": 1,
         "leader": "襄阳轴承",
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
+        "source_ts": "2026-12-08T19:51:13+08:00"
+      },
+      {
+        "name": "铜缆高速连接",
+        "chg_pct": 4.97,
+        "up_n": 40,
+        "down_n": 1,
+        "leader": "鑫科材料",
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-12-08T19:51:13+08:00"
+      },
+      {
+        "name": "可控核聚变",
+        "chg_pct": 4.95,
+        "up_n": 88,
+        "down_n": 4,
+        "leader": "兰石重装",
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-12-08T19:51:13+08:00"
+      },
+      {
+        "name": "航母概念",
+        "chg_pct": 4.94,
+        "up_n": 31,
+        "down_n": 1,
+        "leader": "航发科技",
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-12-08T19:51:13+08:00"
+      },
+      {
+        "name": "人形机器人",
+        "chg_pct": 4.9,
+        "up_n": 340,
+        "down_n": 10,
+        "leader": "欧菲光",
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-12-08T19:51:13+08:00"
       },
       {
         "name": "3D打印",
-        "chg_pct": 4.07,
+        "chg_pct": 4.89,
         "up_n": 88,
         "down_n": 0,
         "leader": "爱乐达",
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
+        "source_ts": "2026-12-08T19:51:13+08:00"
       },
       {
-        "name": "人形机器人",
-        "chg_pct": 4.07,
-        "up_n": 339,
-        "down_n": 12,
-        "leader": "欧菲光",
+        "name": "物理AI",
+        "chg_pct": 4.87,
+        "up_n": 84,
+        "down_n": 2,
+        "leader": "瑞芯微",
         "source": "eastmoney_push2his_clist",
-        "source_ts": "2026-12-08T13:41:31+08:00"
+        "source_ts": "2026-12-08T19:51:13+08:00"
+      },
+      {
+        "name": "Kimi概念",
+        "chg_pct": 4.86,
+        "up_n": 16,
+        "down_n": 1,
+        "leader": "值得买",
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-12-08T19:51:13+08:00"
+      },
+      {
+        "name": "商业航天",
+        "chg_pct": 4.82,
+        "up_n": 322,
+        "down_n": 11,
+        "leader": "泰嘉股份",
+        "source": "eastmoney_push2his_clist",
+        "source_ts": "2026-12-08T19:51:13+08:00"
       }
     ],
     "concept_n": 20,
     "concentration": {
-      "top5_avg_chg": 6.93,
-      "sample_avg_chg": 5.79,
-      "spread": 1.14,
+      "top5_avg_chg": 7.31,
+      "sample_avg_chg": 6.46,
+      "spread": 0.85,
       "interpretation": "结构性分化"
     }
   },
@@ -1847,37 +1847,37 @@
       "code": "002186",
       "name": "全 聚 德",
       "industry": "餐饮",
-      "chg_pct": 6.12,
+      "chg_pct": 6.24,
       "leader": "西安饮食",
       "main_net_inflow_yi": 0.37,
       "source": "eastmoney_push2his_clist",
-      "source_ts": "2026-12-08T13:41:31+08:00",
+      "source_ts": "2026-12-08T19:51:13+08:00",
       "reason": "当前周期需求迁移行业成分股",
       "algorithm": "cycle_pool_v2_industry_members",
-      "price": 8.85,
-      "turnover": 3.51,
-      "pe": 260.75,
-      "mktcap_yi": 27.15,
-      "pb": 3.1,
-      "quote_time": "20261208134133"
+      "price": 8.86,
+      "turnover": 4.14,
+      "pe": 261.04,
+      "mktcap_yi": 27.18,
+      "pb": 3.11,
+      "quote_time": "20261208161500"
     },
     {
       "code": "605108",
       "name": "同庆楼",
       "industry": "餐饮",
-      "chg_pct": 4.58,
+      "chg_pct": 4.49,
       "leader": "西安饮食",
       "main_net_inflow_yi": 0.37,
       "source": "eastmoney_push2his_clist",
-      "source_ts": "2026-12-08T13:41:31+08:00",
+      "source_ts": "2026-12-08T19:51:13+08:00",
       "reason": "当前周期需求迁移行业成分股",
       "algorithm": "cycle_pool_v2_industry_members",
-      "price": 11.41,
-      "turnover": 1.85,
-      "pe": 52.27,
-      "mktcap_yi": 29.55,
+      "price": 11.4,
+      "turnover": 2.22,
+      "pe": 52.22,
+      "mktcap_yi": 29.53,
       "pb": 1.32,
-      "quote_time": "20261208134131"
+      "quote_time": "20261208161452"
     },
     {
       "code": "002306",
@@ -1887,15 +1887,15 @@
       "leader": "西安饮食",
       "main_net_inflow_yi": 0.37,
       "source": "eastmoney_push2his_clist",
-      "source_ts": "2026-12-08T13:41:31+08:00",
+      "source_ts": "2026-12-08T19:51:13+08:00",
       "reason": "当前周期需求迁移行业成分股",
       "algorithm": "cycle_pool_v2_industry_members",
       "price": 1.39,
-      "turnover": 0.97,
+      "turnover": 1.44,
       "pe": -19.75,
       "mktcap_yi": 11.3,
       "pb": 23.87,
-      "quote_time": "20261208134133"
+      "quote_time": "20261208161442"
     }
   ],
   "stocks_meta": {
