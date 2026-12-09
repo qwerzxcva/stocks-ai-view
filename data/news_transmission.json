@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-09T10:33:40+08:00",
+ "ts": "2026-12-09T20:29:16+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
- "n_input": 373,
- "n_transmissions": 2,
+ "n_input": 364,
+ "n_transmissions": 4,
  "n_rules": 16,
  "rules": [
   {
@@ -79,10 +79,99 @@
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
  "transmissions": [
   {
-   "title": "如何合法购买航展上的军事装备",
-   "source": "B站热搜",
-   "time": "2026-12-09T10:15:51+08:00",
-   "url": "https://search.bilibili.com/all?keyword=%E5%A6%82%E4%BD%95%E5%90%88%E6%B3%95%E8%B4%AD%E4%B9%B0%E8%88%AA%E5%B1%95%E4%B8%8A%E7%9A%84%E5%86%9B%E4%BA%8B%E8%A3%85%E5%A4%87",
+   "title": "印度南部疑现尼帕病毒病疫情 感染源可能为被污染棕榈酒",
+   "source": "华尔街见闻",
+   "time": "2026-12-09T20:07:19+08:00",
+   "url": "https://wallstreetcn.com/livenews/3212734",
+   "transmission_id": "epidemic",
+   "label": "疫情",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "医药",
+     "stocks": [
+      "688137",
+      "688278",
+      "688806",
+      "300633",
+      "002030",
+      "688253",
+      "300760",
+      "920344",
+      "603087",
+      "600713"
+     ]
+    },
+    {
+     "sector": "医疗器械",
+     "stocks": [
+      "603880"
+     ]
+    },
+    {
+     "sector": "疫苗",
+     "stocks": [
+      "920575",
+      "301207",
+      "688276",
+      "300142",
+      "300841",
+      "300122",
+      "002007",
+      "300601",
+      "688739",
+      "688185"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "旅游",
+     "stocks": [
+      "600749",
+      "000888"
+     ]
+    },
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "600897"
+     ]
+    },
+    {
+     "sector": "餐饮",
+     "stocks": [
+      "000721",
+      "002186",
+      "605108",
+      "002306"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-08",
+    "event_date": "2026-12-09",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "以官员称以黎将于10日举行新一轮军事层级会谈",
+   "source": "华尔街见闻",
+   "time": "2026-12-09T20:07:19+08:00",
+   "url": "https://wallstreetcn.com/livenews/3212748",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
    "direct_bear": [],
@@ -114,6 +203,7 @@
     {
      "sector": "旅游",
      "stocks": [
+      "600749",
       "000888"
      ]
     }
@@ -128,29 +218,36 @@
    }
   },
   {
-   "title": "新西兰联储会议纪要：委员们一致认为，如果通胀压力大致按预期演变，未来可能需要进一步加息。\n\n货币政策委员会达成共识，将官方现金利率（OCR）上调25个基点至3%。\n\n基准预测显示短",
+   "title": "摩根士丹利：预计布伦特原油2027年第一季度为每桶95美元，到2027年第四季度为每桶75美元。",
    "source": "华尔街见闻",
-   "time": "2026-12-09T10:04:16+08:00",
-   "url": "https://wallstreetcn.com/livenews/3212459",
-   "transmission_id": "rate_cut",
-   "label": "降息/宽松",
+   "time": "2026-12-09T20:07:19+08:00",
+   "url": "https://wallstreetcn.com/livenews/3212739",
+   "transmission_id": "oil_up",
+   "label": "油价上涨",
    "direct_bear": [],
-   "direct_bull": [],
+   "direct_bull": [
+    {
+     "sector": "油服工程",
+     "stocks": [
+      "600583"
+     ]
+    }
+   ],
    "inverse_bull": [],
    "inverse_bear": [
     {
-     "sector": "银行",
+     "sector": "航空机场",
      "stocks": [
-      "601328",
-      "601398",
-      "601288",
-      "601988",
-      "601939",
-      "601658",
-      "601166",
-      "601916",
-      "600036",
-      "600000"
+      "600004",
+      "600009",
+      "600515",
+      "000089",
+      "600897",
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945"
      ]
     }
    ],
@@ -162,6 +259,35 @@
     "event_date": "2026-12-09",
     "matched_codes": []
    }
+  },
+  {
+   "title": "美财长现场回怼记者：为什么要制裁中国？中国是很好的合作伙伴",
+   "source": "澎湃新闻",
+   "time": "2026-12-09T20:29:10+08:00",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34659154",
+   "transmission_id": "export_control",
+   "label": "出口管制/制裁",
+   "direct_bear": [],
+   "direct_bull": [],
+   "inverse_bull": [
+    {
+     "sector": "半导体设备",
+     "stocks": [
+      "603316",
+      "688502"
+     ]
+    }
+   ],
+   "inverse_bear": [],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-08",
+    "event_date": "2026-12-09",
+    "matched_codes": []
+   },
+   "note": "制裁对本土供应链是国产替代逻辑, 双向: 依赖进口的环节 bear"
   }
  ]
 }
