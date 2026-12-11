@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-11T03:05:33+08:00",
+ "ts": "2026-12-11T16:20:49+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
- "n_input": 361,
- "n_transmissions": 15,
+ "n_input": 365,
+ "n_transmissions": 7,
  "n_rules": 16,
  "rules": [
   {
@@ -79,319 +79,82 @@
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
  "transmissions": [
   {
-   "title": "汽油价格大跌拉低美国11月整体CPI 核心通胀却持续升温 明年加息预期再起",
-   "source": "财联社热门",
-   "time": "2026-12-11T02:52:17+08:00",
-   "url": "https://www.cls.cn/detail/2559048",
-   "transmission_id": "rate_hike",
-   "label": "加息/紧缩",
-   "direct_bear": [],
-   "direct_bull": [],
-   "inverse_bull": [
-    {
-     "sector": "银行",
-     "stocks": [
-      "601328",
-      "601398",
-      "601288",
-      "601988",
-      "601939",
-      "601658",
-      "601166",
-      "601916",
-      "600036",
-      "600000"
-     ]
-    },
-    {
-     "sector": "保险",
-     "stocks": [
-      "601318",
-      "601601",
-      "601628",
-      "601319",
-      "601336"
-     ]
-    }
-   ],
-   "inverse_bear": [],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
-    "trade_date": "2026-12-10",
-    "event_date": "2026-12-11",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "财联社12月11日电，惠誉评级称，人工智能热潮推动全球增长预期上调，但货币紧缩步伐加快。",
-   "source": "财联社电报",
-   "time": "2026-12-11T02:40:02+08:00",
-   "url": "https://www.cls.cn/detail/2559135",
-   "transmission_id": "rate_hike",
-   "label": "加息/紧缩",
-   "direct_bear": [],
-   "direct_bull": [],
-   "inverse_bull": [
-    {
-     "sector": "银行",
-     "stocks": [
-      "601328",
-      "601398",
-      "601288",
-      "601988",
-      "601939",
-      "601658",
-      "601166",
-      "601916",
-      "600036",
-      "600000"
-     ]
-    },
-    {
-     "sector": "保险",
-     "stocks": [
-      "601318",
-      "601601",
-      "601628",
-      "601319",
-      "601336"
-     ]
-    }
-   ],
-   "inverse_bear": [],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
-    "trade_date": "2026-12-10",
-    "event_date": "2026-12-11",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "“新美联储通讯社”：单月CPI数据不足以改变美联储加息路径 利率仍面临进一步上行风险",
-   "source": "财联社电报",
-   "time": "2026-12-11T02:40:02+08:00",
-   "url": "https://www.cls.cn/detail/2559117",
-   "transmission_id": "rate_hike",
-   "label": "加息/紧缩",
-   "direct_bear": [],
-   "direct_bull": [],
-   "inverse_bull": [
-    {
-     "sector": "银行",
-     "stocks": [
-      "601328",
-      "601398",
-      "601288",
-      "601988",
-      "601939",
-      "601658",
-      "601166",
-      "601916",
-      "600036",
-      "600000"
-     ]
-    },
-    {
-     "sector": "保险",
-     "stocks": [
-      "601318",
-      "601601",
-      "601628",
-      "601319",
-      "601336"
-     ]
-    }
-   ],
-   "inverse_bear": [],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
-    "trade_date": "2026-12-10",
-    "event_date": "2026-12-11",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "纳斯达克100指数跌幅扩大至2.5%，标普跌2.4%——恐慌指数VIX则涨24%，道指跌2.7%。\n\n英伟达下跌5%，费城半导体指数跌3.3%。",
+   "title": "沪铝期货创疫情以来最大单周跌幅 市场押注供应增加",
    "source": "华尔街见闻",
-   "time": "2026-12-11T02:46:08+08:00",
-   "url": "https://wallstreetcn.com/livenews/3213591",
-   "transmission_id": "market_broad_down",
-   "label": "大盘普跌",
+   "time": "2026-12-11T16:20:36+08:00",
+   "url": "https://wallstreetcn.com/livenews/3213900",
+   "transmission_id": "epidemic",
+   "label": "疫情",
    "direct_bear": [],
-   "direct_bull": [],
-   "inverse_bull": [
+   "direct_bull": [
     {
-     "sector": "银行",
+     "sector": "医药",
      "stocks": [
-      "601328",
-      "601398",
-      "601288",
-      "601988",
-      "601939",
-      "601658",
-      "601166",
-      "601916",
-      "600036",
-      "600000"
-     ]
-    }
-   ],
-   "inverse_bear": [],
-   "hedge": [
-    {
-     "sector": "银行",
-     "stocks": [
-      "601328",
-      "601398",
-      "601288",
-      "601988",
-      "601939",
-      "601658",
-      "601166",
-      "601916",
-      "600036",
-      "600000"
-     ]
-    }
-   ],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
-    "trade_date": "2026-12-10",
-    "event_date": "2026-12-11",
-    "matched_codes": []
-   },
-   "note": "普跌时资金流向低估值防御; 逆势活跃的板块 (如 PCB/白酒) 是当日主线"
-  },
-  {
-   "title": "10年期德债收益率于美国CPI发布日跌超3个基点，在美联储加息次日创8月份以来新低",
-   "source": "华尔街见闻",
-   "time": "2026-12-11T02:46:08+08:00",
-   "url": "https://wallstreetcn.com/livenews/3213590",
-   "transmission_id": "rate_hike",
-   "label": "加息/紧缩",
-   "direct_bear": [],
-   "direct_bull": [],
-   "inverse_bull": [
-    {
-     "sector": "银行",
-     "stocks": [
-      "601328",
-      "601398",
-      "601288",
-      "601988",
-      "601939",
-      "601658",
-      "601166",
-      "601916",
-      "600036",
-      "600000"
+      "688137",
+      "688278",
+      "688806",
+      "300633",
+      "002030",
+      "688253",
+      "300760",
+      "920344",
+      "603087",
+      "600713"
      ]
     },
     {
-     "sector": "保险",
+     "sector": "医疗器械",
      "stocks": [
-      "601318",
-      "601601",
-      "601628",
-      "601319",
-      "601336"
-     ]
-    }
-   ],
-   "inverse_bear": [],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
-    "trade_date": "2026-12-10",
-    "event_date": "2026-12-11",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "专家称美联储加息对A股影响不大",
-   "source": "抖音热点",
-   "time": "2026-12-11T03:05:23+08:00",
-   "url": "https://www.douyin.com/hot/2793664",
-   "transmission_id": "rate_hike",
-   "label": "加息/紧缩",
-   "direct_bear": [],
-   "direct_bull": [],
-   "inverse_bull": [
-    {
-     "sector": "银行",
-     "stocks": [
-      "601328",
-      "601398",
-      "601288",
-      "601988",
-      "601939",
-      "601658",
-      "601166",
-      "601916",
-      "600036",
-      "600000"
+      "002432"
      ]
     },
     {
-     "sector": "保险",
+     "sector": "疫苗",
      "stocks": [
-      "601318",
-      "601601",
-      "601628",
-      "601319",
-      "601336"
+      "920575",
+      "301207",
+      "688276",
+      "300142",
+      "300841",
+      "300122",
+      "002007",
+      "300601",
+      "688739",
+      "688185"
      ]
     }
    ],
-   "inverse_bear": [],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
-    "trade_date": "2026-12-10",
-    "event_date": "2026-12-11",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "普京谈何时结束特别军事行动",
-   "source": "百度热搜",
-   "time": "2026-12-11T03:05:25+08:00",
-   "url": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E8%B0%88%E4%BD%95%E6%97%B6%E7%BB%93%E6%9D%9F%E7%89%B9%E5%88%AB%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
-   "direct_bear": [],
-   "direct_bull": [],
    "inverse_bull": [],
    "inverse_bear": [
     {
-     "sector": "航空",
-     "stocks": [
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945",
-      "600029",
-      "603885",
-      "600115",
-      "002928"
-     ]
-    },
-    {
      "sector": "旅游",
      "stocks": [
-      "300859",
+      "600706",
       "000978"
      ]
+    },
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928"
+     ]
+    },
+    {
+     "sector": "餐饮",
+     "stocks": [
+      "000721",
+      "002186",
+      "605108",
+      "002306"
+     ]
     }
    ],
    "hedge": [],
@@ -404,10 +167,193 @@
    }
   },
   {
-   "title": "言短意长｜“身心健康课堂”，最不该发生师生“身心冲突”",
+   "title": "流感、缺电、药品短缺，伊朗全国公共机构停摆一天",
    "source": "澎湃新闻",
-   "time": "2026-12-11T03:05:26+08:00",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34665980",
+   "time": "2026-12-11T16:20:42+08:00",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34669704",
+   "transmission_id": "epidemic",
+   "label": "疫情",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "医药",
+     "stocks": [
+      "688137",
+      "688278",
+      "688806",
+      "300633",
+      "002030",
+      "688253",
+      "300760",
+      "920344",
+      "603087",
+      "600713"
+     ]
+    },
+    {
+     "sector": "医疗器械",
+     "stocks": [
+      "002432"
+     ]
+    },
+    {
+     "sector": "疫苗",
+     "stocks": [
+      "920575",
+      "301207",
+      "688276",
+      "300142",
+      "300841",
+      "300122",
+      "002007",
+      "300601",
+      "688739",
+      "688185"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "旅游",
+     "stocks": [
+      "600706",
+      "000978"
+     ]
+    },
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928"
+     ]
+    },
+    {
+     "sector": "餐饮",
+     "stocks": [
+      "000721",
+      "002186",
+      "605108",
+      "002306"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
+    "trade_date": "2026-12-10",
+    "event_date": "2026-12-11",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "财联社12月11日电，布伦特原油期货跌幅扩大至4%，报86.57美元/桶。",
+   "source": "财联社电报",
+   "time": "2026-12-11T16:02:39+08:00",
+   "url": "https://www.cls.cn/detail/2559738",
+   "transmission_id": "oil_up",
+   "label": "油价上涨",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "油服工程",
+     "stocks": [
+      "002629"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空机场",
+     "stocks": [
+      "600004",
+      "600009",
+      "600515",
+      "000089",
+      "600897",
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945"
+     ]
+    },
+    {
+     "sector": "化工",
+     "stocks": [
+      "301057"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
+    "trade_date": "2026-12-10",
+    "event_date": "2026-12-11",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "现货黄金跌破 3800 美元，美联储加息且释放后续继续加息信号，金价后续会怎么走？",
+   "source": "知乎热榜",
+   "time": "2026-12-11T15:52:16+08:00",
+   "url": "https://www.zhihu.com/question/2114289504978728775",
+   "transmission_id": "rate_hike",
+   "label": "加息/紧缩",
+   "direct_bear": [],
+   "direct_bull": [],
+   "inverse_bull": [
+    {
+     "sector": "银行",
+     "stocks": [
+      "601328",
+      "601398",
+      "601288",
+      "601988",
+      "601939",
+      "601658",
+      "601166",
+      "601916",
+      "600036",
+      "600000"
+     ]
+    },
+    {
+     "sector": "保险",
+     "stocks": [
+      "601318",
+      "601601",
+      "601628",
+      "601319",
+      "601336"
+     ]
+    }
+   ],
+   "inverse_bear": [],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
+    "trade_date": "2026-12-10",
+    "event_date": "2026-12-11",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "以色列新总理称战争目标尚未实现",
+   "source": "今日头条",
+   "time": "2026-12-11T16:08:26+08:00",
+   "url": "https://www.toutiao.com/trending/7717131673506332681/",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
    "direct_bear": [],
@@ -431,7 +377,7 @@
     {
      "sector": "旅游",
      "stocks": [
-      "300859",
+      "600706",
       "000978"
      ]
     }
@@ -448,7 +394,7 @@
   {
    "title": "美国11月CPI同比上涨3.7%，美联储明年1月加息预期升温",
    "source": "澎湃新闻",
-   "time": "2026-12-11T03:05:26+08:00",
+   "time": "2026-12-11T16:20:42+08:00",
    "url": "https://www.thepaper.cn/newsDetail_forward_34670608",
    "transmission_id": "rate_hike",
    "label": "加息/紧缩",
@@ -492,46 +438,10 @@
    }
   },
   {
-   "title": "专家解读中央经济工作会议：降准降息时点仍待观察 2027年新型政策性金融工具发行规模预计达1万亿",
-   "source": "财联社热门",
-   "time": "2026-12-11T02:52:17+08:00",
-   "url": "https://www.cls.cn/detail/2559019",
-   "transmission_id": "rate_cut",
-   "label": "降息/宽松",
-   "direct_bear": [],
-   "direct_bull": [],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "银行",
-     "stocks": [
-      "601328",
-      "601398",
-      "601288",
-      "601988",
-      "601939",
-      "601658",
-      "601166",
-      "601916",
-      "600036",
-      "600000"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
-    "trade_date": "2026-12-10",
-    "event_date": "2026-12-11",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "惠誉预计2026年布伦特原油均价为90美元/桶",
-   "source": "财联社电报",
-   "time": "2026-12-11T02:40:02+08:00",
-   "url": "https://www.cls.cn/detail/2559136",
+   "title": "国际原油大跌：WTI原油失守78美元 布伦特原油失守86美元",
+   "source": "cls",
+   "time": "2026-12-11T16:12:08+08:00",
+   "url": "https://www.cls.cn/detail/2559780",
    "transmission_id": "oil_up",
    "label": "油价上涨",
    "direct_bear": [],
@@ -559,148 +469,11 @@
       "601111",
       "900945"
      ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
-    "trade_date": "2026-12-10",
-    "event_date": "2026-12-11",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "欧盟第22轮对俄制裁谈判陷入僵局",
-   "source": "财联社电报",
-   "time": "2026-12-11T02:40:02+08:00",
-   "url": "https://www.cls.cn/detail/2559122",
-   "transmission_id": "export_control",
-   "label": "出口管制/制裁",
-   "direct_bear": [],
-   "direct_bull": [],
-   "inverse_bull": [
+    },
     {
-     "sector": "半导体设备",
+     "sector": "化工",
      "stocks": [
-      "688797"
-     ]
-    }
-   ],
-   "inverse_bear": [],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
-    "trade_date": "2026-12-10",
-    "event_date": "2026-12-11",
-    "matched_codes": []
-   },
-   "note": "制裁对本土供应链是国产替代逻辑, 双向: 依赖进口的环节 bear"
-  },
-  {
-   "title": "花旗预计，铝价在0至3个月内为每吨2800美元，6至12个月内为每吨2500美元。\n\n对铝价中期展望仍持谨慎态度，以印尼为首的供应增长预示到2027年市场供需将趋于宽松。",
-   "source": "华尔街见闻",
-   "time": "2026-12-11T02:46:08+08:00",
-   "url": "https://wallstreetcn.com/livenews/3213608",
-   "transmission_id": "rate_cut",
-   "label": "降息/宽松",
-   "direct_bear": [],
-   "direct_bull": [],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "银行",
-     "stocks": [
-      "601328",
-      "601398",
-      "601288",
-      "601988",
-      "601939",
-      "601658",
-      "601166",
-      "601916",
-      "600036",
-      "600000"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
-    "trade_date": "2026-12-10",
-    "event_date": "2026-12-11",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "惠誉：我们将2026年布伦特原油价格假设从每桶87美元上调至每桶90美元，该假设设定于2026年5月，以反映今年迄今的平均价格。",
-   "source": "华尔街见闻",
-   "time": "2026-12-11T02:46:08+08:00",
-   "url": "https://wallstreetcn.com/livenews/3213594",
-   "transmission_id": "oil_up",
-   "label": "油价上涨",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "油服工程",
-     "stocks": [
-      "002629"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空机场",
-     "stocks": [
-      "600004",
-      "600009",
-      "600515",
-      "000089",
-      "600897",
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
-    "trade_date": "2026-12-10",
-    "event_date": "2026-12-11",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "中央经济工作会议再提降准降息",
-   "source": "今日头条",
-   "time": "2026-12-11T02:39:58+08:00",
-   "url": "https://www.toutiao.com/trending/7717650461288844836/",
-   "transmission_id": "rate_cut",
-   "label": "降息/宽松",
-   "direct_bear": [],
-   "direct_bull": [],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "银行",
-     "stocks": [
-      "601328",
-      "601398",
-      "601288",
-      "601988",
-      "601939",
-      "601658",
-      "601166",
-      "601916",
-      "600036",
-      "600000"
+      "301057"
      ]
     }
    ],
