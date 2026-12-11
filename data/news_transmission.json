@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-11T16:20:49+08:00",
+ "ts": "2026-12-11T16:36:13+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
  "n_input": 365,
  "n_transmissions": 7,
@@ -81,7 +81,7 @@
   {
    "title": "沪铝期货创疫情以来最大单周跌幅 市场押注供应增加",
    "source": "华尔街见闻",
-   "time": "2026-12-11T16:20:36+08:00",
+   "time": "2026-12-11T16:19:51+08:00",
    "url": "https://wallstreetcn.com/livenews/3213900",
    "transmission_id": "epidemic",
    "label": "疫情",
@@ -169,7 +169,7 @@
   {
    "title": "流感、缺电、药品短缺，伊朗全国公共机构停摆一天",
    "source": "澎湃新闻",
-   "time": "2026-12-11T16:20:42+08:00",
+   "time": "2026-12-11T16:36:07+08:00",
    "url": "https://www.thepaper.cn/newsDetail_forward_34669704",
    "transmission_id": "epidemic",
    "label": "疫情",
@@ -255,10 +255,59 @@
    }
   },
   {
-   "title": "财联社12月11日电，布伦特原油期货跌幅扩大至4%，报86.57美元/桶。",
+   "title": "布伦特原油期货跌幅扩大至5%",
    "source": "财联社电报",
-   "time": "2026-12-11T16:02:39+08:00",
-   "url": "https://www.cls.cn/detail/2559738",
+   "time": "2026-12-11T16:36:01+08:00",
+   "url": "https://www.cls.cn/detail/2559811",
+   "transmission_id": "oil_up",
+   "label": "油价上涨",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "油服工程",
+     "stocks": [
+      "002629"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空机场",
+     "stocks": [
+      "600004",
+      "600009",
+      "600515",
+      "000089",
+      "600897",
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945"
+     ]
+    },
+    {
+     "sector": "化工",
+     "stocks": [
+      "301057"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
+    "trade_date": "2026-12-10",
+    "event_date": "2026-12-11",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "国际原油大跌：WTI原油失守78美元 布伦特原油失守86美元",
+   "source": "财联社电报",
+   "time": "2026-12-11T16:36:01+08:00",
+   "url": "https://www.cls.cn/detail/2559780",
    "transmission_id": "oil_up",
    "label": "油价上涨",
    "direct_bear": [],
@@ -306,7 +355,7 @@
   {
    "title": "现货黄金跌破 3800 美元，美联储加息且释放后续继续加息信号，金价后续会怎么走？",
    "source": "知乎热榜",
-   "time": "2026-12-11T15:52:16+08:00",
+   "time": "2026-12-11T16:22:19+08:00",
    "url": "https://www.zhihu.com/question/2114289504978728775",
    "transmission_id": "rate_hike",
    "label": "加息/紧缩",
@@ -394,7 +443,7 @@
   {
    "title": "美国11月CPI同比上涨3.7%，美联储明年1月加息预期升温",
    "source": "澎湃新闻",
-   "time": "2026-12-11T16:20:42+08:00",
+   "time": "2026-12-11T16:36:07+08:00",
    "url": "https://www.thepaper.cn/newsDetail_forward_34670608",
    "transmission_id": "rate_hike",
    "label": "加息/紧缩",
@@ -428,55 +477,6 @@
     }
    ],
    "inverse_bear": [],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
-    "trade_date": "2026-12-10",
-    "event_date": "2026-12-11",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "国际原油大跌：WTI原油失守78美元 布伦特原油失守86美元",
-   "source": "cls",
-   "time": "2026-12-11T16:12:08+08:00",
-   "url": "https://www.cls.cn/detail/2559780",
-   "transmission_id": "oil_up",
-   "label": "油价上涨",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "油服工程",
-     "stocks": [
-      "002629"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空机场",
-     "stocks": [
-      "600004",
-      "600009",
-      "600515",
-      "000089",
-      "600897",
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945"
-     ]
-    },
-    {
-     "sector": "化工",
-     "stocks": [
-      "301057"
-     ]
-    }
-   ],
    "hedge": [],
    "flow_evidence": {
     "status": "insufficient",
