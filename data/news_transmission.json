@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-12T16:50:02+08:00",
+ "ts": "2026-12-12T23:29:25+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
- "n_input": 366,
- "n_transmissions": 1,
+ "n_input": 365,
+ "n_transmissions": 0,
  "n_rules": 16,
  "rules": [
   {
@@ -77,42 +77,5 @@
   "n_dated_rows": 24
  },
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
- "transmissions": [
-  {
-   "title": "央行：综合运用降准降息等多种货币政策工具，保持流动性充裕",
-   "source": "财联社热门",
-   "time": "2026-12-12T16:37:27+08:00",
-   "url": "https://www.cls.cn/detail/2560095",
-   "transmission_id": "rate_cut",
-   "label": "降息/宽松",
-   "direct_bear": [],
-   "direct_bull": [],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "银行",
-     "stocks": [
-      "601328",
-      "601398",
-      "601288",
-      "601988",
-      "601939",
-      "601658",
-      "601166",
-      "601916",
-      "600036",
-      "600000"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-11",
-    "event_date": "2026-12-12",
-    "matched_codes": []
-   }
-  }
- ]
+ "transmissions": []
 }
