@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-15T21:25:25+08:00",
+ "ts": "2026-12-16T04:07:43+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
  "n_input": 364,
- "n_transmissions": 1,
+ "n_transmissions": 4,
  "n_rules": 16,
  "rules": [
   {
@@ -79,10 +79,53 @@
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
  "transmissions": [
   {
-   "title": "伊朗警告以色列新政府：若再次发动战争，将在几个月内垮台",
-   "source": "凤凰网",
-   "time": "2026-12-15T21:01:17+08:00",
-   "url": "https://original.ifeng.com/c/8ys3WXG1Jh0",
+   "title": "财联社12月16日电，国际原油期货短线走弱。截至目前，WTI原油期货价格跌2.28%，报75.756美元/桶；布伦特原油期货价格跌2.43%，报82.718美元/桶。",
+   "source": "财联社电报",
+   "time": "2026-12-16T04:07:29+08:00",
+   "url": "https://www.cls.cn/detail/2563131",
+   "transmission_id": "oil_up",
+   "label": "油价上涨",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "油服工程",
+     "stocks": [
+      "603727"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空机场",
+     "stocks": [
+      "600004",
+      "600009",
+      "600515",
+      "000089",
+      "600897",
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-14",
+    "event_date": "2026-12-16",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "美国白宫发布与G20峰会相关的《多拉尔宣言》（Doral Declaration）。\n\nG20重申2021年4月汇率承诺。\n\nG20认识到应对AI风险的重要性。\n\nG20称，结束战",
+   "source": "华尔街见闻",
+   "time": "2026-12-16T03:53:27+08:00",
+   "url": "https://wallstreetcn.com/livenews/3215792",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
    "direct_bear": [],
@@ -117,7 +160,93 @@
     "status": "insufficient",
     "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
     "trade_date": "2026-12-14",
-    "event_date": "2026-12-15",
+    "event_date": "2026-12-16",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "沙特王子、能源大臣Abdulaziz bin Salman：OPEC+（石油输出国组织/欧佩克及其盟友们）不应该在战争期间设定（产量/供应）上限。（Rossiya 24）",
+   "source": "华尔街见闻",
+   "time": "2026-12-16T03:53:27+08:00",
+   "url": "https://wallstreetcn.com/livenews/3215769",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "军工",
+     "stocks": [
+      "600562"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "600316"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-14",
+    "event_date": "2026-12-16",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "俄乌启动冲突以来最大规模战俘交换，泽连斯基发文",
+   "source": "凤凰网",
+   "time": "2026-12-16T03:40:25+08:00",
+   "url": "https://news.ifeng.com/c/8ysu97iKixX",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "军工",
+     "stocks": [
+      "600562"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "600316"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-14",
+    "event_date": "2026-12-16",
     "matched_codes": []
    }
   }
