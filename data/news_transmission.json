@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-16T20:18:01+08:00",
+ "ts": "2026-12-17T05:02:58+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
  "n_input": 363,
- "n_transmissions": 2,
+ "n_transmissions": 4,
  "n_rules": 16,
  "rules": [
   {
@@ -79,36 +79,29 @@
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
  "transmissions": [
   {
-   "title": "NBA回应莫兰特约基奇冲突",
-   "source": "微博热搜",
-   "time": "2026-12-16T20:17:51+08:00",
-   "url": "https://s.weibo.com/weibo?q=%23NBA%E5%9B%9E%E5%BA%94%E8%8E%AB%E5%85%B0%E7%89%B9%E7%BA%A6%E5%9F%BA%E5%A5%87%E5%86%B2%E7%AA%81%23&t=31&band_rank=15&Refer=top",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
+   "title": "WTI 1月原油期货收涨2.26美元，涨幅2.97%，报78.34美元/桶。\n\n布伦特2月原油期货收报涨3.01美元，涨幅3.62%，美元/桶。\n\nNYMEX 1月天然气期货收报3",
+   "source": "华尔街见闻",
+   "time": "2026-12-17T05:02:44+08:00",
+   "url": "https://wallstreetcn.com/livenews/3216427",
+   "transmission_id": "oil_up",
+   "label": "油价上涨",
    "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "军工",
-     "stocks": [
-      "301571"
-     ]
-    }
-   ],
+   "direct_bull": [],
    "inverse_bull": [],
    "inverse_bear": [
     {
-     "sector": "航空",
+     "sector": "航空机场",
      "stocks": [
+      "600004",
+      "600009",
+      "600515",
+      "000089",
+      "600897",
       "601021",
       "000099",
       "600221",
       "601111",
-      "900945",
-      "600029",
-      "603885",
-      "600115",
-      "002928",
-      "688685"
+      "900945"
      ]
     }
    ],
@@ -117,15 +110,15 @@
     "status": "insufficient",
     "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
     "trade_date": "2026-12-16",
-    "event_date": "2026-12-16",
+    "event_date": "2026-12-17",
     "matched_codes": []
    }
   },
   {
-   "title": "约基奇莫兰特冲突双双被驱逐",
-   "source": "B站热搜",
-   "time": "2026-12-16T20:07:41+08:00",
-   "url": "https://search.bilibili.com/all?keyword=%E7%BA%A6%E5%9F%BA%E5%A5%87%E8%8E%AB%E5%85%B0%E7%89%B9%E5%86%B2%E7%AA%81%E5%8F%8C%E5%8F%8C%E8%A2%AB%E9%A9%B1%E9%80%90",
+   "title": "美国财长贝森特：在美国领导之下，七国集团（G7）将继续侧重于通过增长摆脱债务问题。\n\n二十国集团（G20）峰会将于明年在爱丁堡举行。\n\n美国2026年经济增长率将达到3%，今年的增",
+   "source": "华尔街见闻",
+   "time": "2026-12-17T05:02:44+08:00",
+   "url": "https://wallstreetcn.com/livenews/3216426",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
    "direct_bear": [],
@@ -160,7 +153,93 @@
     "status": "insufficient",
     "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
     "trade_date": "2026-12-16",
-    "event_date": "2026-12-16",
+    "event_date": "2026-12-17",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "莫兰特为何与约基奇起冲突",
+   "source": "B站热搜",
+   "time": "2026-12-17T05:02:47+08:00",
+   "url": "https://search.bilibili.com/all?keyword=%E8%8E%AB%E5%85%B0%E7%89%B9%E4%B8%BA%E4%BD%95%E4%B8%8E%E7%BA%A6%E5%9F%BA%E5%A5%87%E8%B5%B7%E5%86%B2%E7%AA%81",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "军工",
+     "stocks": [
+      "301571"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "688685"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-16",
+    "event_date": "2026-12-17",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "发生了什么？台当局宣布清查军事目标周围630个“被渗透”场所",
+   "source": "凤凰网",
+   "time": "2026-12-17T04:45:49+08:00",
+   "url": "https://news.ifeng.com/c/8yudxPwta2T",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "军工",
+     "stocks": [
+      "301571"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "688685"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-16",
+    "event_date": "2026-12-17",
     "matched_codes": []
    }
   }
