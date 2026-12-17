@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-17T14:59:54+08:00",
+ "ts": "2026-12-17T15:09:37+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
  "n_input": 359,
- "n_transmissions": 4,
+ "n_transmissions": 5,
  "n_rules": 16,
  "rules": [
   {
@@ -72,7 +72,7 @@
  ],
  "flow_evidence": {
   "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-  "trade_date": "2026-12-16",
+  "trade_date": "2026-12-17",
   "status": "dated_rows_available",
   "n_dated_rows": 24
  },
@@ -81,7 +81,7 @@
   {
    "title": "美股收盘：芯片股强劲反弹费半暴涨6% 道指终结五连跌",
    "source": "财联社热门",
-   "time": "2026-12-17T14:59:41+08:00",
+   "time": "2026-12-17T14:52:39+08:00",
    "url": "https://www.cls.cn/detail/2564337",
    "transmission_id": "semi_down",
    "label": "半导体下跌",
@@ -89,16 +89,26 @@
     {
      "sector": "半导体",
      "stocks": [
-      "688620"
+      "600877"
      ]
     },
     {
      "sector": "芯片",
      "stocks": [
-      "688325",
+      "688209",
       "300620",
       "688620",
       "600877"
+     ],
+     "behavior": [
+      {
+       "code": "300620",
+       "label": "坏消息洗盘嫌疑",
+       "evidence": "主力净占比 10.01%",
+       "source": "em_fflow_rank",
+       "trade_date": "2026-12-17",
+       "snapshot_ts": "2026-12-17T15:02:48+08:00"
+      }
      ]
     }
    ],
@@ -107,13 +117,13 @@
     {
      "sector": "半导体设备",
      "stocks": [
-      "688620"
+      "600877"
      ]
     },
     {
      "sector": "半导体材料",
      "stocks": [
-      "688620"
+      "600877"
      ]
     }
    ],
@@ -136,17 +146,19 @@
     }
    ],
    "flow_evidence": {
-    "status": "insufficient",
+    "status": "matched",
     "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-16",
+    "trade_date": "2026-12-17",
     "event_date": "2026-12-17",
-    "matched_codes": []
+    "matched_codes": [
+     "300620"
+    ]
    }
   },
   {
    "title": "火箭雄鹿爆发冲突",
    "source": "百度热搜",
-   "time": "2026-12-17T14:59:47+08:00",
+   "time": "2026-12-17T14:52:46+08:00",
    "url": "https://www.baidu.com/s?wd=%E7%81%AB%E7%AE%AD%E9%9B%84%E9%B9%BF%E7%88%86%E5%8F%91%E5%86%B2%E7%AA%81",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
@@ -189,7 +201,7 @@
    "flow_evidence": {
     "status": "insufficient",
     "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-16",
+    "trade_date": "2026-12-17",
     "event_date": "2026-12-17",
     "matched_codes": []
    }
@@ -197,7 +209,7 @@
   {
    "title": "当战争进入“三无”时代｜致命“风筝线”：不发电波的无人机，如何穿越防线？",
    "source": "澎湃新闻",
-   "time": "2026-12-17T14:59:48+08:00",
+   "time": "2026-12-17T15:09:30+08:00",
    "url": "https://www.thepaper.cn/newsDetail_forward_34653247",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
@@ -240,7 +252,7 @@
    "flow_evidence": {
     "status": "insufficient",
     "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-16",
+    "trade_date": "2026-12-17",
     "event_date": "2026-12-17",
     "matched_codes": []
    }
@@ -248,7 +260,7 @@
   {
    "title": "美国“恐怖数据”零增长背后：油价大跌掩盖消费强劲 加息压力难消",
    "source": "财联社热门",
-   "time": "2026-12-17T14:59:41+08:00",
+   "time": "2026-12-17T14:52:39+08:00",
    "url": "https://www.cls.cn/detail/2564212",
    "transmission_id": "oil_down",
    "label": "油价下跌",
@@ -283,7 +295,50 @@
    "flow_evidence": {
     "status": "insufficient",
     "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-16",
+    "trade_date": "2026-12-17",
+    "event_date": "2026-12-17",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "商品期货收盘，PTA、瓶片、短纤、对二甲苯、甲醇、聚乙烯、纯苯、乙二醇主力合约涨停。液化气、原油涨超8%，燃料油涨超7%，苯乙烯涨超6%。",
+   "source": "华尔街见闻",
+   "time": "2026-12-17T15:09:24+08:00",
+   "url": "https://wallstreetcn.com/livenews/3216673",
+   "transmission_id": "oil_up",
+   "label": "油价上涨",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "油服工程",
+     "stocks": [
+      "300164"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空机场",
+     "stocks": [
+      "600004",
+      "600009",
+      "600515",
+      "000089",
+      "600897",
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-17",
     "event_date": "2026-12-17",
     "matched_codes": []
    }
