@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-18T21:20:07+08:00",
+  "ts": "2026-12-19T05:01:05+08:00",
   "engine": "numeric_validator v1",
   "n_files": 181,
   "n_issues": 339,
@@ -32,6 +32,12 @@
       "field": "data.sector[61].chg_pct",
       "severity": "critical",
       "msg": "日涨跌幅越界 42.872 不在 [-35, 35]"
+    },
+    {
+      "file": "all_sources.json",
+      "field": "data.fund[76].field_sources.price",
+      "severity": "critical",
+      "msg": "非数值类型 str: 'jisilu_cb_list_new'"
     },
     {
       "file": "engine_spec.json",
@@ -824,12 +830,6 @@
       "field": "daily[29].actual_time.close",
       "severity": "critical",
       "msg": "非数值类型 str: '2026-11-11T17:28:54+08:00'"
-    },
-    {
-      "file": "shard_a.json",
-      "field": "data.fund[313].field_sources.price",
-      "severity": "critical",
-      "msg": "非数值类型 str: 'jisilu_cb_adjust'"
     },
     {
       "file": "shard_b.json",
