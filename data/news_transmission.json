@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-19T05:07:15+08:00",
+ "ts": "2026-12-19T10:02:01+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
- "n_input": 357,
- "n_transmissions": 10,
+ "n_input": 358,
+ "n_transmissions": 5,
  "n_rules": 16,
  "rules": [
   {
@@ -79,9 +79,97 @@
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
  "transmissions": [
   {
+   "title": "埃博拉疫情蔓延，IMF向刚果（金）释放7.55亿美元资金",
+   "source": "华尔街见闻",
+   "time": "2026-12-19T09:48:13+08:00",
+   "url": "https://wallstreetcn.com/livenews/3217885",
+   "transmission_id": "epidemic",
+   "label": "疫情",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "医药",
+     "stocks": [
+      "688137",
+      "688278",
+      "688806",
+      "300633",
+      "002030",
+      "688253",
+      "300760",
+      "920344",
+      "603087",
+      "600713"
+     ]
+    },
+    {
+     "sector": "医疗器械",
+     "stocks": [
+      "688253"
+     ]
+    },
+    {
+     "sector": "疫苗",
+     "stocks": [
+      "920575",
+      "301207",
+      "688276",
+      "300142",
+      "300841",
+      "300122",
+      "002007",
+      "300601",
+      "688739",
+      "688185"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000796"
+     ]
+    },
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "603261"
+     ]
+    },
+    {
+     "sector": "餐饮",
+     "stocks": [
+      "000721",
+      "002186",
+      "605108",
+      "002306"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-18",
+    "event_date": "2026-12-19",
+    "matched_codes": []
+   }
+  },
+  {
    "title": "复制抓捕马杜罗模式？美军被曝正筹划对古巴的军事行动 倾向使用特种作战部队",
    "source": "财联社热门",
-   "time": "2026-12-19T05:07:01+08:00",
+   "time": "2026-12-19T09:32:18+08:00",
    "url": "https://www.cls.cn/detail/2566208",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
@@ -121,108 +209,10 @@
    }
   },
   {
-   "title": "财联社12月19日电，巴克莱维持对2027年布伦特原油每桶88美元价格预测的风险偏向上行。",
+   "title": "伊朗质疑柏林会议成效 呼吁谴责军事侵略",
    "source": "财联社电报",
-   "time": "2026-12-19T05:07:01+08:00",
-   "url": "https://www.cls.cn/detail/2566670",
-   "transmission_id": "oil_up",
-   "label": "油价上涨",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "油服工程",
-     "stocks": [
-      "603727"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空机场",
-     "stocks": [
-      "600004",
-      "600009",
-      "600515",
-      "000089",
-      "600897",
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945"
-     ]
-    },
-    {
-     "sector": "物流",
-     "stocks": [
-      "002682"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-18",
-    "event_date": "2026-12-19",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "高盛预计到2027年底布伦特原油价格将降至每桶70美元区间的高端",
-   "source": "财联社电报",
-   "time": "2026-12-19T05:07:01+08:00",
-   "url": "https://www.cls.cn/detail/2566667",
-   "transmission_id": "oil_up",
-   "label": "油价上涨",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "油服工程",
-     "stocks": [
-      "603727"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空机场",
-     "stocks": [
-      "600004",
-      "600009",
-      "600515",
-      "000089",
-      "600897",
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945"
-     ]
-    },
-    {
-     "sector": "物流",
-     "stocks": [
-      "002682"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-18",
-    "event_date": "2026-12-19",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "法国在格陵兰岛开展极寒军事训练",
-   "source": "财联社电报",
-   "time": "2026-12-19T05:07:01+08:00",
-   "url": "https://www.cls.cn/detail/2566659",
+   "time": "2026-12-19T09:32:46+08:00",
+   "url": "https://www.cls.cn/detail/2566707",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
    "direct_bear": [],
@@ -261,206 +251,10 @@
    }
   },
   {
-   "title": "ICE：截至12月15日当周 布伦特原油投机者净多头头寸减少39,455份合约",
+   "title": "法国在格陵兰岛开展极寒军事训练",
    "source": "财联社电报",
-   "time": "2026-12-19T05:07:01+08:00",
-   "url": "https://www.cls.cn/detail/2566658",
-   "transmission_id": "oil_up",
-   "label": "油价上涨",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "油服工程",
-     "stocks": [
-      "603727"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空机场",
-     "stocks": [
-      "600004",
-      "600009",
-      "600515",
-      "000089",
-      "600897",
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945"
-     ]
-    },
-    {
-     "sector": "物流",
-     "stocks": [
-      "002682"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-18",
-    "event_date": "2026-12-19",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "美国商品期货交易委员会（CFTC）：12月15日当周，投机者所持布伦特与WTI原油净多头头寸增加98,911手合约，至140,631手合约。",
-   "source": "华尔街见闻",
-   "time": "2026-12-19T04:46:50+08:00",
-   "url": "https://wallstreetcn.com/livenews/3217822",
-   "transmission_id": "oil_up",
-   "label": "油价上涨",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "油服工程",
-     "stocks": [
-      "603727"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空机场",
-     "stocks": [
-      "600004",
-      "600009",
-      "600515",
-      "000089",
-      "600897",
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945"
-     ]
-    },
-    {
-     "sector": "物流",
-     "stocks": [
-      "002682"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-18",
-    "event_date": "2026-12-19",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "WTI 1月原油期货收跌0.26美元，跌幅0.32%，报81.25美元/桶，（主力合约）本周累计上涨超5.24%。\n\n布伦特2月原油期货收涨0.36美元，涨幅0.4%，报90.02",
-   "source": "华尔街见闻",
-   "time": "2026-12-19T04:46:50+08:00",
-   "url": "https://wallstreetcn.com/livenews/3217813",
-   "transmission_id": "oil_up",
-   "label": "油价上涨",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "油服工程",
-     "stocks": [
-      "603727"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空机场",
-     "stocks": [
-      "600004",
-      "600009",
-      "600515",
-      "000089",
-      "600897",
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945"
-     ]
-    },
-    {
-     "sector": "物流",
-     "stocks": [
-      "002682"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-18",
-    "event_date": "2026-12-19",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "洲际交易所（ICE）：12月15日当周，投机者所持布伦特原油净多头头寸减少至100,557手合约，创逾五个月新低。\n\n所持柴油净多头头寸创11个月新低。\n\n所持罗布斯塔咖啡净空头头",
-   "source": "华尔街见闻",
-   "time": "2026-12-19T04:46:50+08:00",
-   "url": "https://wallstreetcn.com/livenews/3217803",
-   "transmission_id": "oil_up",
-   "label": "油价上涨",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "油服工程",
-     "stocks": [
-      "603727"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空机场",
-     "stocks": [
-      "600004",
-      "600009",
-      "600515",
-      "000089",
-      "600897",
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945"
-     ]
-    },
-    {
-     "sector": "物流",
-     "stocks": [
-      "002682"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-18",
-    "event_date": "2026-12-19",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "中国历史五大民族英雄，霍去病、李靖、岳飞、戚继光、左宗棠，谁的军事指挥能力最强？",
-   "source": "知乎热榜",
-   "time": "2026-12-19T04:48:41+08:00",
-   "url": "https://www.zhihu.com/question/2112549575814860832",
+   "time": "2026-12-19T09:32:46+08:00",
+   "url": "https://www.cls.cn/detail/2566697",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
    "direct_bear": [],
@@ -501,8 +295,8 @@
   {
    "title": "在外裤里穿宽松的裤子才会暖和",
    "source": "微博热搜",
-   "time": "2026-12-19T05:07:04+08:00",
-   "url": "https://s.weibo.com/weibo?q=%E5%9C%A8%E5%A4%96%E8%A3%A4%E9%87%8C%E7%A9%BF%E5%AE%BD%E6%9D%BE%E7%9A%84%E8%A3%A4%E5%AD%90%E6%89%8D%E4%BC%9A%E6%9A%96%E5%92%8C&t=31&band_rank=5&Refer=top",
+   "time": "2026-12-19T09:38:21+08:00",
+   "url": "https://s.weibo.com/weibo?q=%E5%9C%A8%E5%A4%96%E8%A3%A4%E9%87%8C%E7%A9%BF%E5%AE%BD%E6%9D%BE%E7%9A%84%E8%A3%A4%E5%AD%90%E6%89%8D%E4%BC%9A%E6%9A%96%E5%92%8C&t=31&band_rank=26&Refer=top",
    "transmission_id": "rate_cut",
    "label": "降息/宽松",
    "direct_bear": [],
