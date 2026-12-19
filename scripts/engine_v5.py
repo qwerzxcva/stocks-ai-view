@@ -500,6 +500,8 @@ def score_stock(close, high, low, vol, weights=None, source_info=None, code_bare
 
 
 # ─── 批量: 从本地K线扫全市场 ──────────────────────────────────────
+_OHLCV_CONFLICTS = [0]  # module-level mutable counter
+
 def load_klines(bulk_dir, limit=None):
     """读 K 线 bulk。优先用 data/adjusted/bulk/{code}_qfq.json (真前复权,
     新浪 vip 源), 缺失时回退 day_qfq_*.csv。
