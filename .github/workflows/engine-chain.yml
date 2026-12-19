@@ -68,7 +68,7 @@ env:
 jobs:
   engines:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 150
     env:
       TZ: Asia/Shanghai
       GH_TOKEN: ${{ secrets.GH_TOKEN }}
@@ -236,6 +236,20 @@ jobs:
             gzip -c "$f" > "kline-repo/data/bulk/$(basename "$f").gz" 2>/dev/null || true
           done
           ls kline-repo/data/bulk | head -3
+          # 2026-12-20: 增量完成立即 commit 回 t1 (原来放最后一步,
+          # 引擎阶段超时被 cancel 时增量全丢 → 每轮都重复补 38 天缺口死循环)
+          cd kline-repo
+          git config user.name "kline-refresh-bot"
+          git config user.email "kline-bot@users.noreply.github.com"
+          git add data/bulk || true
+          if ! git diff --cached --quiet; then
+            git commit -m "kline bulk incremental: $(TZ=Asia/Shanghai date +%F_%H%M)"
+            for i in 1 2 3; do git push origin HEAD:main && break; sleep 10; done \
+              || echo "t1 push failed (non-fatal)"
+          else
+            echo "bulk unchanged (already fresh)"
+          fi
+          cd - >/dev/null
 
       # 腾讯全市场快照: multidim 的基本面维度 (PE/PB/市值) 读
       # SNAPSHOT_GLOB = $STOCKS_LIVE_MARKET/snapshot_*.json。不配这个
