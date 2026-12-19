@@ -219,6 +219,24 @@ jobs:
           "
           ls ../stocks-data-kline/data/bulk | grep -c 'day_qfq'
 
+      # ── bulk 增量刷新 (2026-12-19 修复): t1 的 day_qfq 停在 2026-11-11,
+      # engine_v5 只能扫到 11-09 的 K 线, build_picks_latest 的 asof gate 因此
+      # 连环拒绝 → 下游 30+ 数据文件停更。此步用新浪增量把 bulk 补到最新
+      # 交易日 (限 20 分钟), 失败不阻塞引擎链 (fail-open, 引擎用旧数据也能跑)。
+      - name: Bulk incremental refresh (sina append)
+        run: |
+          STOCKS_KLINE_BULK="$PWD/../stocks-data-kline/data/bulk" \
+          timeout 1200 python3 scripts/bulk_collect.py --kind kline --resume --sleep 0.12 \
+            || echo "bulk refresh partial/failed — fail-open, engines use existing bulk"
+          # 把增量后的 bulk 回写 kline-repo, 供步骤尾部 commit 回 t1
+          rm -rf kline-repo/data/bulk
+          mkdir -p kline-repo/data/bulk
+          cp ../stocks-data-kline/data/bulk/*.csv.gz kline-repo/data/bulk/ 2>/dev/null || true
+          for f in ../stocks-data-kline/data/bulk/day_qfq_*.csv; do
+            gzip -c "$f" > "kline-repo/data/bulk/$(basename "$f").gz" 2>/dev/null || true
+          done
+          ls kline-repo/data/bulk | head -3
+
       # 腾讯全市场快照: multidim 的基本面维度 (PE/PB/市值) 读
       # SNAPSHOT_GLOB = $STOCKS_LIVE_MARKET/snapshot_*.json。不配这个
       # 环境变量、不拉 live 仓, load_quote_index() 返回空,
@@ -662,6 +680,25 @@ jobs:
             --protect data/api/market_breadth.json \
             --protect data/engine_manifest.json --protect data/engine_spec.json \
             --protect data/engine/picks_latest.json
+      # ── 把增量后的 bulk commit 回 t1 (2026-12-19): 引擎链每轮自查数据新鲜,
+      # 不再依赖外部推送器 (外部 kline-longrun 11-11 停摆后 bulk 停更 38 天)。
+      - name: Commit refreshed bulk back to t1
+        if: always()
+        run: |
+          cd kline-repo
+          git config user.name "kline-refresh-bot"
+          git config user.email "kline-bot@users.noreply.github.com"
+          git add data/bulk || true
+          if git diff --cached --quiet; then
+            echo "bulk unchanged"
+          else
+            git commit -m "kline bulk incremental refresh: $(TZ=Asia/Shanghai date +%F_%H%M)" || echo "commit failed"
+            for i in 1 2 3; do
+              git push origin HEAD:main && break
+              sleep 10
+            done || echo "push failed (non-fatal)"
+          fi
+
       - name: Publish to the data warehouse
         env:
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
