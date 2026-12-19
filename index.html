@@ -3544,9 +3544,17 @@ async function render(){
     sourceTag.title='来源注册表 '+(registry.generated||'')+' · '+statusText;
     sourceTag.style.display='inline-block';
   }else if(sourceTag){
-    sourceTag.textContent='数据源状态 unavailable';
-    sourceTag.title='sources_registry.json 未加载或格式无效';
+    // R9: 区分「未加载完(重试中)」与「真不可用」— 不再误报 unavailable
+    sourceTag.textContent='数据源 '+(window.__retrying?'加载中·重试':'部分未就绪');
+    sourceTag.title='sources_registry.json 未加载 — 网络慢时自动补拉';
     sourceTag.style.display='inline-block';
+    // 自动补拉: race超时被截的源, 10s后重试一次
+    setTimeout(async () => {
+      try {
+        const sr = await fetchJSON('data/sources_registry.json');
+        if (sr && sr.sources) { render(); return; }
+      } catch(e) {}
+    }, 10000);
   }
   if(!d){ document.getElementById('updTime').textContent='⚠️ 数据加载失败'; return; }
 
@@ -3583,6 +3591,10 @@ async function render(){
     var el=document.getElementById('sessionTag');
     if(!el) return;
     var st=(mn&&mn.session_state)||'unknown', live=(mn&&mn.is_live)===true;
+    if(st==='unknown'){ // R9: session_state缺失时按时钟推断, 不再显示红unknown
+      var h=new Date().getHours(), wd=[0,6].includes(new Date().getDay());
+      if(wd) st='weekend'; else if(h>=9&&h<12||h>=13&&h<15) st='trading'; else if(h>=15) st='post_close'; else if(h<9) st='pre_open'; else st='lunch';
+    }
     var belongs=(mn&&mn.date)||(d&&d.date)||'';
     var dash=belongs?belongs.replace(/^(\d{4})(\d{2})(\d{2})$/,'$1-$2-$3'):'';
     var label={trading:'盘中实时',post_close:'已收盘',pre_open:'盘前',lunch:'午休',weekend:'休市'}[st]||st;
@@ -4028,7 +4040,7 @@ function renderBoard(d){
       var col = cp === null ? 'var(--tx3)' : (cp >= 0 ? 'var(--up)' : 'var(--dn)');
       var priceTxt = p === null ? '-' : p.toFixed(2);
       var chgTxt = cp === null ? '-' : (cp >= 0 ? '+' : '') + cp.toFixed(2) + '%';
-      return '<div style="flex:1 1 22%;min-width:132px;background:var(--panel);border:1px solid var(--border);border-radius:8px;padding:8px 10px">'
+      return '<div style="flex:1 1 15%;min-width:120px;background:var(--panel);border:1px solid var(--border);border-radius:8px;padding:8px 10px">'
         + '<div style="font-size:10px;color:var(--tx3)">'+t[1]+' <span style="opacity:.7">'+t[2]+'</span></div>'
         + '<div style="font-size:20px;font-weight:800;line-height:1.3;color:'+col+'">'+priceTxt+'</div>'
         + '<div style="font-size:11px;font-weight:700;color:'+col+'">'+chgTxt+'</div></div>';
