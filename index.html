@@ -505,12 +505,18 @@ async function fetchJSON(p,opts){try{
       if(r&&r.data!=null)return r.data;
     }catch(_e){}
   }
-  const r=await fetch(p,{cache:force?'reload':'no-store'});
+  const r=await fetch(p,{cache:force?'reload':'no-store',signal:AbortSignal.timeout(12000)});
   if(r.ok)return await r.json();
   return null;
 }catch(e){return null}}
 // 并发加载多个数据源, 单个失败不影响其他
-async function fetchAll(paths,force){const rs=await Promise.allSettled(paths.map(p=>fetchJSON(p,force?{force:true}:undefined)));return rs.map(r=>r.status==='fulfilled'?r.value:null)}
+async function fetchAll(paths,force){
+  // R8: 整体超时30s — 悬挂连接不阻塞渲染, 已完成的源照常用
+  const work = Promise.allSettled(paths.map(p=>fetchJSON(p,force?{force:true}:undefined)))
+    .then(rs=>rs.map(r=>r.status==='fulfilled'?r.value:null));
+  const t = new Promise(res=>setTimeout(()=>res(paths.map(()=>null)), 30000));
+  return await Promise.race([work, t]);
+}
 function fmt(n){return n==null?'—':Number(n).toFixed(2)}
 function cls(p){return p==null?'fl':p>=0?'up':'dn'}
 function sign(p){return p==null?'':(p>=0?'+':'')+p.toFixed(2)}
