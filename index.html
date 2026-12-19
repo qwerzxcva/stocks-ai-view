@@ -83,6 +83,13 @@ body{background:var(--bg);color:var(--tx);font:12px/1.5 "SF Pro Text","PingFang 
   .ftr{height:auto;min-height:22px;flex-wrap:wrap;padding:4px 8px}
 }
 @media (max-height:700px){.ftr{height:20px;font-size:8px}.kpis{height:46px}}
+@media (max-width:640px){
+  .c-card{overflow-x:auto}
+  .c-card table{min-width:max-content;width:100%}
+  .c-card table th,.c-card table td{white-space:nowrap;padding:4px 6px}
+  .kpi .v{font-size:15px}
+  .hd{position:sticky;top:0}
+}
 ::-webkit-scrollbar{width:6px;height:6px}
 ::-webkit-scrollbar-thumb{background:var(--border2);border-radius:3px}
 ::-webkit-scrollbar-track{background:transparent}
