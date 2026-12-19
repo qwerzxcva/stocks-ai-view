@@ -55,7 +55,10 @@ jobs:
           git commit -m "[CI] Xu factor control $(date +%Y%m%d_%H%M)"
           for i in 1 2 3; do
             git fetch origin main
-            git reset --soft origin/main
+            # 2026-12-20 fix: reset --soft + 旧工作树会把 origin 上并发新增的
+            # 文件当「删除」提交掉 (曾抹掉 scripts/incremental_bulk.py)。
+            # 改为 rebase 我们的单文件 commit, 不重放工作树差异。
+            git rebase origin/main 2>/dev/null || git pull --rebase origin main 2>/dev/null || true
             git add data/xu_factor_results.json || true
             git commit -m "[CI] Xu factor control $(date +%Y%m%d_%H%M)" 2>/dev/null || true
             if git push origin HEAD:main; then echo pushed; break; fi
