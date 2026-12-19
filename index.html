@@ -28,7 +28,7 @@ body{background:var(--bg);color:var(--tx);font:12px/1.5 "SF Pro Text","PingFang 
 .b.stage{color:var(--bg);background:var(--accent);border-color:var(--accent)}
 .upd{margin-left:auto;color:var(--tx3);font-size:10px;font-variant-numeric:tabular-nums}
 /* ─── KPI strip ─── */
-.kpis{display:grid;grid-template-columns:repeat(8,1fr);gap:1px;background:var(--border);border-bottom:1px solid var(--border);height:52px;flex-shrink:0}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--border);border-bottom:1px solid var(--border);height:auto;min-height:52px;flex-shrink:0}
 .kpi{background:var(--panel);display:flex;flex-direction:column;justify-content:center;padding:4px 12px}
 .kpi .n{color:var(--tx2);font-size:9px;font-weight:600;letter-spacing:.5px;text-transform:uppercase}
 .kpi .v{font-size:17px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.3px}
@@ -73,7 +73,7 @@ body{background:var(--bg);color:var(--tx);font:12px/1.5 "SF Pro Text","PingFang 
   .hdr > div:last-child{grid-area:search;margin-left:0!important;min-width:0;width:100%}
   .hdr > div:last-child input{width:100%!important;min-width:0;padding:5px 9px!important}
   .hdr > div:last-child #symResults{width:min(280px,calc(100vw - 20px))}
-  .kpis{grid-template-columns:repeat(4,minmax(0,1fr));height:auto}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr));height:auto}
   .kpi{min-height:46px;padding:4px 8px}
   .main{display:flex;flex-direction:column;overflow:visible}
   #sideNav{flex-direction:row!important;overflow-x:auto;overflow-y:hidden;padding:0;height:42px;border-right:0;border-bottom:1px solid var(--border)}
