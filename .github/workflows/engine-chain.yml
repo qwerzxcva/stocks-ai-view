@@ -223,10 +223,10 @@ jobs:
       # engine_v5 只能扫到 11-09 的 K 线, build_picks_latest 的 asof gate 因此
       # 连环拒绝 → 下游 30+ 数据文件停更。此步用新浪增量把 bulk 补到最新
       # 交易日 (限 20 分钟), 失败不阻塞引擎链 (fail-open, 引擎用旧数据也能跑)。
-      - name: Bulk incremental refresh (tencent 80-bar append)
+      - name: Bulk incremental refresh (sina append)
         run: |
           STOCKS_KLINE_BULK="$PWD/../stocks-data-kline/data/bulk" \
-          timeout 1260 python3 scripts/incremental_bulk.py --n-shards 1 --shard 0 --sleep 0.08 \
+          timeout 1200 python3 scripts/bulk_collect.py --kind kline --resume --sleep 0.12 \
             || echo "bulk refresh partial/failed — fail-open, engines use existing bulk"
           # 把增量后的 bulk 回写 kline-repo, 供步骤尾部 commit 回 t1
           rm -rf kline-repo/data/bulk
