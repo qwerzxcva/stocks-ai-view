@@ -597,7 +597,11 @@ def load_klines(bulk_dir, limit=None):
                 rows = data.setdefault(code, {})
                 previous = rows.get(row[0])
                 if previous is not None and previous != row:
-                    raise ValueError(f"Conflicting OHLCV for {code} on {row[0]} in {p}")
+                    # 容错: 后写覆盖先写 + 警告, 不让单条脏数据炸掉整条引擎链
+                    # (曾因 sz000088 2026-10-09 冲突行使 engine-chain 全断, 下游 37 文件停更 66 天)
+                    _OHLCV_CONFLICTS[0] += 1
+                    if _OHLCV_CONFLICTS[0] <= 20:
+                        print(f"[load_klines] OHLCV conflict {code} {row[0]} in {p}: keep last")
                 rows[row[0]] = row
     for c in data:
         data[c] = [data[c][date] for date in sorted(data[c])]
