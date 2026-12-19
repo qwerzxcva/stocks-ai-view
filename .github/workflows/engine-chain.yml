@@ -223,10 +223,10 @@ jobs:
       # engine_v5 只能扫到 11-09 的 K 线, build_picks_latest 的 asof gate 因此
       # 连环拒绝 → 下游 30+ 数据文件停更。此步用新浪增量把 bulk 补到最新
       # 交易日 (限 20 分钟), 失败不阻塞引擎链 (fail-open, 引擎用旧数据也能跑)。
-      - name: Bulk incremental refresh (sina append)
+      - name: Bulk incremental refresh (tencent 80-bar append)
         run: |
           STOCKS_KLINE_BULK="$PWD/../stocks-data-kline/data/bulk" \
-          timeout 1200 python3 scripts/bulk_collect.py --kind kline --resume --sleep 0.12 \
+          timeout 1260 python3 scripts/incremental_bulk.py --n-shards 1 --shard 0 --sleep 0.08 \
             || echo "bulk refresh partial/failed — fail-open, engines use existing bulk"
           # 把增量后的 bulk 回写 kline-repo, 供步骤尾部 commit 回 t1
           rm -rf kline-repo/data/bulk
@@ -305,36 +305,36 @@ jobs:
                 --out data/all_sources.json --workers 6 --groups quote,event,sector \
                 || echo "::warning::all_sources 采集失败, 引擎将仅用技术指标"
             fi
-            python3 scripts/valuation_engine.py --out data/valuation.json || echo "valuation skipped"
+            timeout 900 python3 scripts/valuation_engine.py --out data/valuation.json || echo "valuation skipped"
             # limit 4200: 全市场 4019 只, 原 2000 只覆盖一半 (云端实测加载 2820)
-            python3 scripts/engine_v5.py --out data/engine_v5.json --limit 4200 --main-board-only
-            python3 scripts/news_transmission.py --in data/hot_news.json --news data/news_extra.json --out data/news_transmission.json || echo "news transmission skipped"
-            python3 scripts/theme_lifecycle.py --themes data/hot_themes.json --history data/theme_lifecycle_history.json --out data/theme_lifecycle.json || echo "theme lifecycle skipped"
-            python3 scripts/concept_strength.py --out data/concept_strength.json || echo "concept strength skipped"
-            python3 scripts/tape_structure.py --out data/tape_structure.json || echo "tape structure skipped"
+            timeout 900 python3 scripts/engine_v5.py --out data/engine_v5.json --limit 4200 --main-board-only
+            timeout 900 python3 scripts/news_transmission.py --in data/hot_news.json --news data/news_extra.json --out data/news_transmission.json || echo "news transmission skipped"
+            timeout 240 python3 scripts/theme_lifecycle.py --themes data/hot_themes.json --history data/theme_lifecycle_history.json --out data/theme_lifecycle.json || echo "theme lifecycle skipped"
+            timeout 240 python3 scripts/concept_strength.py --out data/concept_strength.json || echo "concept strength skipped"
+            timeout 300 python3 scripts/tape_structure.py --out data/tape_structure.json || echo "tape structure skipped"
             # 2026-10-26 重构: decision 的唯一候选源是 multidim.table。light 不跑
             # multidim 时候选=上次 full 的残表(实测只剩4只且全是watch) — 候选枯
             # 竭是推股质量差根因之一。补上, limit 2000 (原 full 也才 300)。
-            python3 scripts/multidim_engine.py --out data/multidim.json --limit 2000 || echo "multidim skipped"
-            python3 scripts/decision_engine.py --out data/decision.json || echo "decision skipped"
-            python3 scripts/build_today_picks.py --force
-            python3 scripts/ai_pick_v4.py --out data/ai_pick_v4.json || echo "ai_pick_v4 skipped"
+            timeout 420 python3 scripts/multidim_engine.py --out data/multidim.json --limit 2000 || echo "multidim skipped"
+            timeout 900 python3 scripts/decision_engine.py --out data/decision.json || echo "decision skipped"
+            timeout 900 python3 scripts/build_today_picks.py --force
+            timeout 900 python3 scripts/ai_pick_v4.py --out data/ai_pick_v4.json || echo "ai_pick_v4 skipped"
             # 关键价位 (候选股 Pivot/布林/Keltner/ATR/偏离第N) + 60日广度
-            python3 scripts/key_levels.py || echo "key_levels skipped"
+            timeout 900 python3 scripts/key_levels.py || echo "key_levels skipped"
             # 选出后7日区间高点追踪 (可证伪, 用 predictions/ 快照)
-            python3 scripts/pick_high_track.py || echo "pick_high_track skipped"
+            timeout 900 python3 scripts/pick_high_track.py || echo "pick_high_track skipped"
             # 站外公开信号流 (stock-web-vango, 零鉴权, 每日一次足够)
-            python3 scripts/fetch_vango_articles.py || echo "vango skipped"
+            timeout 900 python3 scripts/fetch_vango_articles.py || echo "vango skipped"
             # Only the real pre-open stage may replace the premarket record.
             cst_hour=$(TZ=Asia/Shanghai date +%H)
             cst_min=$(TZ=Asia/Shanghai date +%M)
             if [ "$cst_hour" = "08" ] || { [ "$cst_hour" = "09" ] && [ "$cst_min" -lt 15 ]; }; then
-              python3 scripts/horizon_features.py --out data/horizon_features.json || echo "horizon features skipped"
-              python3 scripts/premarket_picks.py --out data/premarket_picks.json
+              timeout 900 python3 scripts/horizon_features.py --out data/horizon_features.json || echo "horizon features skipped"
+              timeout 900 python3 scripts/premarket_picks.py --out data/premarket_picks.json
             fi
             # Only the lunch break may replace the midday record.
             if [ "$cst_hour" = "11" ] && [ "$cst_min" -ge 30 ] || { [ "$cst_hour" = "12" ]; }; then
-              python3 scripts/midday_picks.py --out data/midday_picks.json
+              timeout 900 python3 scripts/midday_picks.py --out data/midday_picks.json
             fi
             echo "--- light tier done ---"
           fi
@@ -344,10 +344,10 @@ jobs:
           cst_hour=$(TZ=Asia/Shanghai date +%H)
           cst_min=$(TZ=Asia/Shanghai date +%M)
           if [ "$cst_hour" = "08" ] || { [ "$cst_hour" = "09" ] && [ "$cst_min" -lt 15 ]; }; then
-            python3 scripts/premarket_picks.py --out data/premarket_picks.json
+            timeout 900 python3 scripts/premarket_picks.py --out data/premarket_picks.json
           fi
           if { [ "$cst_hour" = "11" ] && [ "$cst_min" -ge 30 ]; } || [ "$cst_hour" = "12" ]; then
-            python3 scripts/midday_picks.py --out data/midday_picks.json
+            timeout 900 python3 scripts/midday_picks.py --out data/midday_picks.json
           fi
           # 2026-10-19: full 档也要先补 all_sources, 否则引擎全线
           # 「仅用技术指标」(板块共振/资金流/涨停池三个外部维度全失效)。
@@ -358,25 +358,25 @@ jobs:
               --out data/all_sources.json --workers 6 --groups quote,event,sector \
               || echo "::warning::all_sources 采集失败, 引擎将仅用技术指标"
           fi
-          python3 scripts/valuation_engine.py --inject || echo "valuation inject skipped (no snapshot)"
-          python3 scripts/phase_runner.py --days 90 --out data/market_phase.json || echo "phase skipped"
+          timeout 900 python3 scripts/valuation_engine.py --inject || echo "valuation inject skipped (no snapshot)"
+          timeout 900 python3 scripts/phase_runner.py --days 90 --out data/market_phase.json || echo "phase skipped"
 
           echo "--- tier 1: resonance + AI pick + rotation ---"
-          python3 scripts/engine_v5.py --out data/engine_v5.json --limit 4200 --main-board-only
-          python3 scripts/ai_pick_v4.py --out data/ai_pick_v4.json || echo "ai_pick_v4 skipped"
-          python3 scripts/rps_rotation.py --top 30 --out data/rps_rotation.json || echo "rps skipped"
+          timeout 900 python3 scripts/engine_v5.py --out data/engine_v5.json --limit 4200 --main-board-only
+          timeout 900 python3 scripts/ai_pick_v4.py --out data/ai_pick_v4.json || echo "ai_pick_v4 skipped"
+          timeout 900 python3 scripts/rps_rotation.py --top 30 --out data/rps_rotation.json || echo "rps skipped"
           # v1 新增: 横截面多因子合成（z-score, winsor 2%），只依赖 K 线
-          python3 scripts/factor_composite.py --limit 4200 || echo "factor_composite skipped"
+          timeout 900 python3 scripts/factor_composite.py --limit 4200 || echo "factor_composite skipped"
           # v1 新增: 行业级轮动（行业 RPS + 扩散广度 + 龙头），行业映射缺失时跳过
-          python3 scripts/sector_rotation.py --limit 4200 || echo "sector_rotation skipped"
+          timeout 900 python3 scripts/sector_rotation.py --limit 4200 || echo "sector_rotation skipped"
           # 关键价位 (候选股 Pivot/布林/Keltner/ATR/偏离第N) + 60日广度 + 区间高点追踪
           # full 档也要跑: 周末/盘后是 full 档, 只在 light 档会周末全断 (2026-10-17 实测)
-          python3 scripts/key_levels.py || echo "key_levels skipped"
-          python3 scripts/pick_high_track.py || echo "pick_high_track skipped"
+          timeout 900 python3 scripts/key_levels.py || echo "key_levels skipped"
+          timeout 900 python3 scripts/pick_high_track.py || echo "pick_high_track skipped"
           # 趋势强度指数族 (RTSI/TMA/MSCI), 数学模型借鉴 hengruiyun/AI-Stock-Master
           # 补 engine_v5 的盲区: 17 指标只给「信号数量」, RTSI 用回归 R²/p 值
           # 给「信号质量」—— 一条 R²=0.9 的上升趋势远比 7 个指标同时说涨可靠。
-          python3 scripts/trend_strength.py --limit 500 --out data/trend_strength.json || echo "trend_strength skipped"
+          timeout 900 python3 scripts/trend_strength.py --limit 500 --out data/trend_strength.json || echo "trend_strength skipped"
 
           echo "--- tier 2: factors + decision + limit-up audit ---"
           # 腾讯逐笔成交 (分笔明细): 为竞价抢筹/封板质量提供真实主动买卖数据。
@@ -400,87 +400,87 @@ jobs:
           print(','.join(seen[:20]))")" \
             --out data/ticks_$(date +%Y%m%d).json \
             || echo "::warning::ticks 采集失败或超时, 保留上一版"
-          python3 scripts/auction_engine.py --out data/auction_engine.json || echo "auction skipped"
+          timeout 300 python3 scripts/auction_engine.py --out data/auction_engine.json || echo "auction skipped"
           # 板块资金 (东财行业主力净额): multidim 的板块面维度与
           # AI 复盘的【板块资金】节都读 latest.json.sector_moneyflow。
           # engine-chain 原先不跑 collect_market_extras, 该字段一直缺失,
           # 表现为「板块资金0」(2026-10-15 实测 run 38728026058)。
-          python3 scripts/collect_market_extras.py --merge data/latest.json || echo "market_extras skipped"
+          timeout 900 python3 scripts/collect_market_extras.py --merge data/latest.json || echo "market_extras skipped"
           # 海外关联性 (大盘/板块 与 纳指/恒指/日经/KOSPI 的相关/贝塔/滞后/隔夜)
           # 必须在 multidim 之前: multidim 的「海外面」维度读它
-          python3 scripts/overseas_linkage.py --out data/overseas_linkage.json || echo "linkage skipped"
-          python3 scripts/multidim_engine.py --out data/multidim.json --limit 2000 || echo "multidim skipped"
-          python3 scripts/decision_engine.py --out data/decision.json || echo "decision skipped"
-          python3 scripts/ban_prob.py --out data/ban_prob.json || echo "ban_prob skipped"
-          python3 scripts/ban_pick.py --out data/ban_pick.json || echo "ban_pick skipped"
+          timeout 900 python3 scripts/overseas_linkage.py --out data/overseas_linkage.json || echo "linkage skipped"
+          timeout 420 python3 scripts/multidim_engine.py --out data/multidim.json --limit 2000 || echo "multidim skipped"
+          timeout 900 python3 scripts/decision_engine.py --out data/decision.json || echo "decision skipped"
+          timeout 900 python3 scripts/ban_prob.py --out data/ban_prob.json || echo "ban_prob skipped"
+          timeout 900 python3 scripts/ban_pick.py --out data/ban_pick.json || echo "ban_pick skipped"
           # 涨停归因 + 下一个涨停预测 (依赖 ban_pick 与 market_now)
-          python3 scripts/limitup_attribution.py || echo "limitup_attribution skipped"
-          python3 scripts/patterns.py --out data/patterns_smoke.json || echo "patterns skipped"
-          python3 scripts/strategy_card.py || echo "strategy_card skipped"
-          python3 scripts/engine_fusion.py || echo "engine_fusion skipped"
+          timeout 900 python3 scripts/limitup_attribution.py || echo "limitup_attribution skipped"
+          timeout 900 python3 scripts/patterns.py --out data/patterns_smoke.json || echo "patterns skipped"
+          timeout 900 python3 scripts/strategy_card.py || echo "strategy_card skipped"
+          timeout 900 python3 scripts/engine_fusion.py || echo "engine_fusion skipped"
           # v1 新增: 风险预算（融合状态 + 相位 + 半凯利 + 波动率目标 → 仓位上限）
-          python3 scripts/risk_budget.py || echo "risk_budget skipped"
+          timeout 900 python3 scripts/risk_budget.py || echo "risk_budget skipped"
 
           echo "--- 契约层: 产物理赔 (注册表 + 黄金向量漂移) ---"
           # 双端一致性闸门。任一项失败即让整步红：宁可当轮全链红，也不要端上静默用错口径。
-          python3 scripts/engine_spec.py --out data/engine_spec.json
+          timeout 900 python3 scripts/engine_spec.py --out data/engine_spec.json
           # 这两条硬失败: 产物契约 / 黄金向量是「双端一致」的判据本身, 不能降级成警告。
-          python3 scripts/engine_spec.py --check-products
-          python3 scripts/engine_spec.py --verify data/parity/golden_v5.json --samples 6 --bars 130
+          timeout 900 python3 scripts/engine_spec.py --check-products
+          timeout 900 python3 scripts/engine_spec.py --verify data/parity/golden_v5.json --samples 6 --bars 130
           # 清单重建 + 端云一致性校验不在这里: tier 3-8 之后还会改写 walkforward /
           # weight_calibration 这类被清单记账的参数文件, 在这一行重建必然留下 drift
           # (清单记下的 sha 是写之前的)。统一挪到 publish 之前的「Contract gate」step,
           # light / full 两档都经过, 保证新参数与重建后的清单落在同一次提交里。
 
           echo "--- tier 3: backtest + reflection + winrate ---"
-          python3 scripts/kline_sim.py --source predictions --out data/kline_sim.json --days 1,3,5,10 --max-signals 3000 || echo "kline_sim skipped"
-          python3 scripts/reflect_engine.py --pred-dir data/predictions --horizons 1,3,5,10 --out data/reflect_latest.json || echo "reflect skipped"
-          python3 scripts/winrate_matrix.py --out data/winrate_matrix.json || echo "winrate skipped"
-          python3 scripts/walkforward.py --train-days 120 --test-days 20 --step-days 20 --horizon 5 --out data/walkforward.json || echo "walkforward skipped"
+          timeout 900 python3 scripts/kline_sim.py --source predictions --out data/kline_sim.json --days 1,3,5,10 --max-signals 3000 || echo "kline_sim skipped"
+          timeout 900 python3 scripts/reflect_engine.py --pred-dir data/predictions --horizons 1,3,5,10 --out data/reflect_latest.json || echo "reflect skipped"
+          timeout 900 python3 scripts/winrate_matrix.py --out data/winrate_matrix.json || echo "winrate skipped"
+          timeout 900 python3 scripts/walkforward.py --train-days 120 --test-days 20 --step-days 20 --horizon 5 --out data/walkforward.json || echo "walkforward skipped"
 
           echo "--- tier 4: factors + divergence + balance + attribution ---"
-          python3 scripts/factor_lib.py --out data/factor_smoke.json || echo "factor_lib skipped"
-          python3 scripts/flow_divergence.py --out data/flow_divergence.json || echo "flow_divergence skipped"
-          python3 scripts/sample_balancer.py --in data/ban_prob.json --out data/ban_prob_balanced.json --write-back || echo "balancer skipped"
-          python3 scripts/loss_attribution.py || echo "loss_attribution skipped"
-          python3 scripts/pick_tracker.py stats || echo "pick_tracker skipped"
+          timeout 900 python3 scripts/factor_lib.py --out data/factor_smoke.json || echo "factor_lib skipped"
+          timeout 900 python3 scripts/flow_divergence.py --out data/flow_divergence.json || echo "flow_divergence skipped"
+          timeout 900 python3 scripts/sample_balancer.py --in data/ban_prob.json --out data/ban_prob_balanced.json --write-back || echo "balancer skipped"
+          timeout 900 python3 scripts/loss_attribution.py || echo "loss_attribution skipped"
+          timeout 900 python3 scripts/pick_tracker.py stats || echo "pick_tracker skipped"
 
           echo "--- tier 5: calibration + edge + self-improvement ---"
           # v2 replaces the averaged calibrator: it scores bull and bear
           # separately, which is what exposed that every bull edge is negative
-          python3 scripts/weight_calibrator_v2.py || echo "calibrator_v2 skipped"
+          timeout 900 python3 scripts/weight_calibrator_v2.py || echo "calibrator_v2 skipped"
           # v3 分层校准: v2 在全负 edge 时会把权重全部归零 (信号系统空转),
           # v3 改为分层统计 + 相对权重 (0.1~0.5 不归零) + 市况适配建议
-          python3 scripts/weight_calibrator_v3.py || echo "calibrator_v3 skipped"
-          python3 scripts/edge_miner.py || echo "edge_miner skipped"
-          python3 scripts/self_reflect.py --out data/self_reflect.json || echo "self_reflect skipped"
+          timeout 900 python3 scripts/weight_calibrator_v3.py || echo "calibrator_v3 skipped"
+          timeout 900 python3 scripts/edge_miner.py || echo "edge_miner skipped"
+          timeout 900 python3 scripts/self_reflect.py --out data/self_reflect.json || echo "self_reflect skipped"
 
           echo "--- tier 6: validation + scenario + audit + risk ---"
-          python3 scripts/numeric_validator.py --out data/validation_report.json
-          python3 scripts/scenario_engine.py
-          python3 scripts/signal_auditor.py
-          python3 scripts/risk_engine.py
+          timeout 900 python3 scripts/numeric_validator.py --out data/validation_report.json
+          timeout 900 python3 scripts/scenario_engine.py
+          timeout 900 python3 scripts/signal_auditor.py
+          timeout 900 python3 scripts/risk_engine.py
 
           echo "--- tier 7: portfolio + anomaly ---"
-          python3 scripts/portfolio_optimizer.py
-          python3 scripts/anomaly_detector.py
+          timeout 900 python3 scripts/portfolio_optimizer.py
+          timeout 900 python3 scripts/anomaly_detector.py
 
           echo "--- tier 8: session review + close review ---"
-          python3 scripts/morning_review.py || echo "morning_review skipped"
-          python3 scripts/review_yesterday.py || echo "review_yesterday skipped"
-          python3 scripts/entry_planner.py || echo "entry_planner skipped"
+          timeout 900 python3 scripts/morning_review.py || echo "morning_review skipped"
+          timeout 900 python3 scripts/review_yesterday.py || echo "review_yesterday skipped"
+          timeout 900 python3 scripts/entry_planner.py || echo "entry_planner skipped"
           # afternoon_picks 已停用（停在 10-14、脚本无时段闸门、失败被 || echo 吞掉）：
           # 午后建议改由端上的「开盘推股名单」实时给出，云端不再产出
-          python3 scripts/stop_analysis.py || echo "stop_analysis skipped"
-          python3 scripts/build_today_picks.py --force
+          timeout 900 python3 scripts/stop_analysis.py || echo "stop_analysis skipped"
+          timeout 900 python3 scripts/build_today_picks.py --force
           # Closing review is a post-close stage only. A pre-open full run must
           # preserve the previous close artifact instead of overwriting it.
           cst_hour=$(TZ=Asia/Shanghai date +%H)
           cst_min=$(TZ=Asia/Shanghai date +%M)
           if [ "$cst_hour" -gt 15 ] || { [ "$cst_hour" = "15" ] && [ "$cst_min" -ge 10 ]; }; then
-            python3 scripts/close_review.py
-            python3 scripts/archive_review.py
-            python3 scripts/review_versions.py || echo "review versions skipped"
+            timeout 900 python3 scripts/close_review.py
+            timeout 900 python3 scripts/archive_review.py
+            timeout 900 python3 scripts/review_versions.py || echo "review versions skipped"
             python3 - <<'PY'
           import json, sys
           with open('data/close_review.json', encoding='utf-8') as handle:
@@ -496,7 +496,7 @@ jobs:
           else
             echo "pre-close run: preserving close_review.json"
           fi
-          python3 scripts/recent_mainlines.py --out data/recent_mainlines.json || echo "recent_mainlines skipped"
+          timeout 900 python3 scripts/recent_mainlines.py --out data/recent_mainlines.json || echo "recent_mainlines skipped"
           # Stage-specific outputs are generated by their own sessions below.
           # Never overwrite a pre-open or midday record with post-close prices.
 
@@ -513,17 +513,17 @@ jobs:
             --limit 15 --no-llm --out data/bull_bear_debate.json \
             || echo "::warning::debate 失败或超时, 保留上一版"
           if [ "$cst_hour" -gt 15 ] || { [ "$cst_hour" = "15" ] && [ "$cst_min" -ge 10 ]; }; then
-            python3 scripts/horizon_features.py --out data/horizon_features.json || echo "horizon features skipped"
+            timeout 900 python3 scripts/horizon_features.py --out data/horizon_features.json || echo "horizon features skipped"
           fi
-          python3 scripts/prediction_bundle.py --out data/prediction_bundle.json
-          python3 scripts/overseas_impact.py
-          python3 scripts/pool_audit.py
-          python3 scripts/build_analysis_manifest.py
+          timeout 900 python3 scripts/prediction_bundle.py --out data/prediction_bundle.json
+          timeout 900 python3 scripts/overseas_impact.py
+          timeout 900 python3 scripts/pool_audit.py
+          timeout 900 python3 scripts/build_analysis_manifest.py
 
           # AI 复盘 (GitCode 免费 AI 额度): 把上面所有引擎产出喂给 LLM 写结构化复盘
           # 放在 tier 8 最后, 这样十维/海外关联/推股/收盘复盘全部就绪
           # 失败不影响其他管线 (token 缺失或额度用尽都只跳过)
-          python3 scripts/gitcode_ai_review.py || echo "ai_review skipped (check GITCODE_TOKEN)"
+          timeout 900 python3 scripts/gitcode_ai_review.py || echo "ai_review skipped (check GITCODE_TOKEN)"
 
           echo "--- engine chain done ---"
           fi
@@ -537,7 +537,7 @@ jobs:
       # The script is a no-op (exit 0) when market_now.json is absent.
       - name: Build market breadth history (daily accumulation)
         run: |
-          python3 scripts/build_market_breadth.py || echo "market_breadth skipped"
+          timeout 900 python3 scripts/build_market_breadth.py || echo "market_breadth skipped"
           python3 - <<'PY'
           import json
           try:
@@ -559,7 +559,7 @@ jobs:
       # 一条时间序列，先用回算版把「端上不再本地囤历史」这件事落地。
       - name: Build limit-up history (daily accumulation)
         run: |
-          python3 scripts/build_limit_history.py \
+          timeout 900 python3 scripts/build_limit_history.py \
             --bulk ../stocks-data-kline/data/bulk \
             --out data/limit_history.json --days 260 || echo "limit_history skipped"
           python3 - <<'PY'
@@ -580,7 +580,7 @@ jobs:
       # 从 today_picks 派生，只做筛选（主板/非涨停/非ST）、分类、打标签，不另起一套选股。
       - name: Build daily picks (ultra-short / swing)
         run: |
-          python3 scripts/build_picks_daily.py --out-dir data || echo "daily picks skipped"
+          timeout 900 python3 scripts/build_picks_daily.py --out-dir data || echo "daily picks skipped"
           python3 - <<'PY'
           import json
           for name in ('picks_ultra_short', 'picks_swing'):
@@ -600,7 +600,7 @@ jobs:
       - name: Build picks_latest (skapp 契约形状)
         run: |
           set -euo pipefail
-          python3 scripts/build_picks_latest.py
+          timeout 900 python3 scripts/build_picks_latest.py
           python3 - <<'PY'
           import json
           d = json.load(open('data/engine/picks_latest.json', encoding='utf-8'))
@@ -614,7 +614,7 @@ jobs:
         run: |
           # B 仓 (push2 系) / C 仓 (交易所+同花顺) 各自采集落自己仓,
           # 这里把分片数据拉回 A 仓供引擎/前端消费。公开仓 raw 拉取, 零鉴权。
-          python3 scripts/sync_mirror_shards.py || echo "mirror shard sync skipped"
+          timeout 900 python3 scripts/sync_mirror_shards.py || echo "mirror shard sync skipped"
 
       # ── 契约层闸门：清单必须在所有参数文件写完之后重建 ──
       # 原先把 build_engine_manifest 放在 full 分支里, light 档完全不重建清单:
@@ -631,16 +631,16 @@ jobs:
           # 有漂移或参数文件缺失时 --check 退出码 1, 交给下面的重建: 重建仍失败则整步红。
           if ! python3 scripts/build_engine_manifest.py --check; then
             echo "manifest 与参数文件已漂移 -> 重建"
-            python3 scripts/build_engine_manifest.py
+            timeout 900 python3 scripts/build_engine_manifest.py
           fi
-          python3 scripts/verify_engine_consistency.py
+          timeout 900 python3 scripts/verify_engine_consistency.py
 
       - name: Publish engine outputs to this repo
         run: |
           # 引擎产出必须先推回本仓 (GitHub Pages 的数据源), 再同步到数据仓。
           # light 档每 5 分钟跑一次, 用 git_push_retry 的 fetch+reset+protect
           # 避免和另外 6 个 bot 互相覆盖。
-          python3 scripts/git_push_retry.py --msg "engine($MODE)" \
+          timeout 900 python3 scripts/git_push_retry.py --msg "engine($MODE)" \
             data/engine_v5.json data/decision.json data/today_picks.json \
             data/ai_pick_v4.json data/valuation.json data/premarket_picks.json \
             data/midday_picks.json data/horizon_features.json data/close_review.json \
@@ -703,8 +703,8 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
         run: |
-          python3 scripts/sync_reviews.py || echo "sync_reviews failed (check GH_TOKEN)"
-          python3 scripts/sync_data_layers.py --push || echo "sync_data_layers skipped"
+          timeout 900 python3 scripts/sync_reviews.py || echo "sync_reviews failed (check GH_TOKEN)"
+          timeout 900 python3 scripts/sync_data_layers.py --push || echo "sync_data_layers skipped"
 
       - name: Summary
         run: |
