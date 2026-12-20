@@ -78,6 +78,14 @@ footer{padding:14px;text-align:center;font-size:10px;color:var(--tx3)}
     <div class="hscroll" id="idxbar"><div class="empty">指数加载中…</div></div>
   </section>
 
+  <section class="card hide" id="sec-pick">
+    <h2>推股观察 <span id="pick-n" style="font-weight:400;color:var(--tx3)"></span></h2>
+    <div style="overflow-x:auto"><table>
+      <thead><tr><th>代码</th><th>名称</th><th class="r">现价</th><th class="r">评分</th><th class="r">日期</th></tr></thead>
+      <tbody id="pick-body"></tbody>
+    </table></div>
+  </section>
+
   <section class="card hide" id="sec-zt">
     <h2>涨停池 <span id="zt-n" style="font-weight:400;color:var(--tx3)"></span></h2>
     <div style="overflow-x:auto"><table>
@@ -100,10 +108,11 @@ footer{padding:14px;text-align:center;font-size:10px;color:var(--tx3)}
 </main>
 <nav class="tabbar">
   <button type="button" class="on" data-t="0">行情</button>
-  <button type="button" data-t="1">涨停</button>
-  <button type="button" data-t="2">板块</button>
-  <button type="button" data-t="3">资讯</button>
-</nav>
+  <button type="button" data-t="1">推股</button>
+  <button type="button" data-t="2">涨停</button>
+  <button type="button" data-t="3">板块</button>
+  <button type="button" data-t="4">资讯</button>
+  </nav>
 <div style="height:56px"></div>
 <footer id="foot">数据来源: 云端快照 · 仅供参考</footer>
 <script>
@@ -135,6 +144,18 @@ function renderIdx(){
     return '<div class="idx"><div class="n">'+esc(i.name||i.code||'')+'</div>'
       +'<div class="v '+col+'">'+num(i.price).toFixed(2)+'</div>'
       +'<div class="c '+col+'">'+(c>=0?'+':'')+c.toFixed(2)+'%</div></div>';
+  }).join('');
+}
+function renderPick(){
+  var ps=DATA.latest.picks||[];
+  var sec=$('sec-pick'); sec.classList.remove('hide');
+  if(!ps.length){$('pick-body').innerHTML='<tr><td colspan="5" class="empty">暂无推股数据</td></tr>';return}
+  $('pick-n').textContent='· '+ps.length+' 只';
+  $('pick-body').innerHTML=ps.slice(0,30).map(function(x){
+    return '<tr><td class="name">'+esc(x.code||x.symbol||'—')+'</td><td class="name">'+esc(x.name||'—')+'</td>'
+      +'<td class="r">'+num(x.price).toFixed(2)+'</td>'
+      +'<td class="r">'+num(x.score)+'</td>'
+      +'<td>'+esc((x.date||'—'))+'</td></tr>';
   }).join('');
 }
 function renderZT(){
@@ -184,7 +205,7 @@ function renderNews(){
 function showTab(i){
   document.querySelectorAll('.tabbar button').forEach(function(b,i2){b.classList.toggle('on',i===i2)});
   // 行情tab始终显示KPI; 其余tab在此之上显示对应卡
-  ['sec-zt','sec-sector','sec-news'].forEach(function(id,idx){
+  ['sec-pick','sec-zt','sec-sector','sec-news'].forEach(function(id,idx){
     var el=$(id);
     if(i===0){el.classList.add('hide')}
     else if(idx+1===i){el.classList.remove('hide')}
@@ -206,7 +227,7 @@ function boot(){
     if(!rs[0]){renderZT();return}
     DATA.latest=rs[0];
     if(rs[1]&&rs[1].market&&rs[1].market.indices){rs[0].market.indices=rs[1].market.indices;}
-    renderBase(rs[0]); renderIdx(); renderZT(); renderSector(); renderNews();
+    renderBase(rs[0]); renderIdx(); renderPick(); renderZT(); renderSector(); renderNews();
   });
 }
 boot();
