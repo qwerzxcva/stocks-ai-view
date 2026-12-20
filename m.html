@@ -156,13 +156,13 @@ footer{padding:14px;text-align:center;font-size:10px;color:var(--tx3)}
       <div id="sector-list"><div class="empty">加载中…</div></div>
     </div>
     <div class="card">
-      <h2>涨停板块分布 <span class="sub" id="ztb-sub"></span></h2>
+      <h2>涨停梯队(按连板高度) <span class="sub" id="ztb-sub"></span></h2>
       <div id="zt-sector-list"><div class="empty">暂无</div></div>
     </div>
     <div class="card">
       <h2>涨停个股 <span class="sub" id="zt-n"></span></h2>
       <div style="overflow-x:auto"><table>
-        <thead><tr><th>代码</th><th>名称</th><th class="r">连板</th><th class="r">现价</th><th>行业</th></tr></thead>
+        <thead><tr><th>代码</th><th>名称</th><th class="r">连板</th><th class="r">现价</th><th>涨停时间</th></tr></thead>
         <tbody id="zt-body"></tbody>
       </table></div>
     </div>
@@ -247,6 +247,8 @@ function openDetail(rec){
   $('d-rps20').textContent=rec.rps20!=null?rec.rps20:'—';
   $('d-zt').textContent=rec.zt_time?(String(rec.zt_time).replace(/^(\d{2})(\d{2})/,'$1:$2')):'—';
   var why=(rec.why||rec.reasons||[]);
+  if(rec.theme_hit&&!why.length)why=[rec.theme_hit];
+  if(!why.length&&rec.zt_time)why=['今日涨停(首次封板 '+String(rec.zt_time).replace(/^(\d{2})(\d{2})/,'$1:$2')+')'];
   var wb=$('d-why-box');
   if(why.length){wb.style.display='';$('d-why').innerHTML=why.map(function(w){return '<li>'+esc(w)+'</li>'}).join('')}
   else{wb.style.display='none'}
@@ -363,9 +365,9 @@ function renderSector(){
   }).join(''):'<div class="empty">暂无板块数据</div>';
   // 涨停板块分布
   var pool=D.latest.limit_up_pool||[];
-  var byInd={};
-  pool.forEach(function(z){var ind=z.industry||'其他';byInd[ind]=(byInd[ind]||0)+1});
-  var arr=Object.keys(byInd).map(function(k){return {k:k,n:byInd[k]}}).sort(function(a,b){return b.n-a.n});
+  var byLb={};
+  pool.forEach(function(z){var lb=z.lianban!=null?z.lianban:1;byLb[lb]=(byLb[lb]||0)+1});
+  var arr=Object.keys(byLb).map(Number).sort(function(a,b){return b-a}).map(function(k){return {k:k+' 连板',n:byLb[k]}});
   $('ztb-sub').textContent=pool.length?pool.length+' 家涨停':'';
   $('zt-sector-list').innerHTML=arr.length?arr.map(function(x){
     return '<div class="sect"><span>'+esc(x.k)+'</span><span style="font-weight:700">'+x.n+' 家</span></div>';
@@ -377,14 +379,16 @@ function renderSector(){
     var lb=z.lianban!=null?z.lianban:(z.days!=null?z.days:null);
     return '<tr><td class="name">'+esc(z.code)+'</td><td class="name">'+esc(z.name)+'</td>'
       +'<td class="r '+(lb>=3?'up':'')+'">'+(lb!=null?lb:'—')+'</td>'
-      +'<td class="r">'+fmt(z.price)+'</td><td>'+esc(z.industry||'—')+'</td></tr>';
+      +'<td class="r">'+fmt(z.price)+'</td><td>'+(z.zt_time?String(z.zt_time).replace(/^(\d{2})(\d{2})/,'$1:$2'):'—')+'</td></tr>';
   }).join(''):'<tr><td colspan="5" class="empty">今日暂无涨停数据</td></tr>';
 }
 /* ── 资讯 ── */
 function renderNews(){
   var ns=D.latest.news_recent||[];
-  $('news-list').innerHTML=ns.length?ns.slice(0,15).map(function(n){
-    return '<li>'+esc(n.title||n.text||'—')+'<div class="t">'+esc(n.time||n.ts||'')+'</div></li>';
+  $('news-list').innerHTML=ns.length?ns.slice(0,20).map(function(n){
+    var emo=n.sentiment>0?' <span class="up">利好</span>':(n.sentiment<0?' <span class="dn">利空</span>':'');
+    return '<li>'+esc(n.title||'—')+emo+'<div class="t">'+esc(n.ts||'')+(n.src?' · '+esc(n.src):'')+'</div>'
+      +(n.digest?'<div style="color:var(--tx2);font-size:11px;margin-top:2px">'+esc(String(n.digest).slice(0,80))+'</div>':'')+'</li>';
   }).join(''):'<li class="empty">暂无资讯</li>';
 }
 /* ── 搜索 ── */
