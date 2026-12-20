@@ -2,6 +2,19 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<script>
+// 手机/平板 → 轻量版 m.html (2026-12-20): 旧版 300KB 巨石在小屏体验差, 新版按移动优先重写
+(function(){
+  try {
+    var ua = navigator.userAgent || '';
+    var touch = ('ontouchstart' in window) && Math.min(screen.width, screen.height) <= 820;
+    var mobileUA = /Android|iPhone|iPad|Mobi|Mobile/i.test(ua);
+    if ((mobileUA || touch) && !/m\.html|_m=pc/.test(location.search) && !location.pathname.endsWith('m.html')) {
+      location.replace(location.pathname.replace(/[^\/]*$/, 'm.html') + location.search);
+    }
+  } catch(e) {}
+})();
+</script>
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>Market Signal Workbench</title>
 <!-- 预连接: 腾讯行情域名提前完成 DNS+TCP+TLS, 首屏实时数据更快 -->

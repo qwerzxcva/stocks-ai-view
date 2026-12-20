@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A股市场监控</title>
+<style>
+:root{
+  --bg:#101418; --panel:#171d24; --panel2:#1e2630; --border:#2a3340;
+  --tx:#e8edf2; --tx2:#9aa7b4; --tx3:#5f6c7a;
+  --up:#e05a52; --dn:#3fa57c; --amber:#d9a441; --accent:#4a9eda;
+  --radius:10px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{overflow-x:clip}
+body{background:var(--bg);color:var(--tx);font-family:-apple-system,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;font-size:14px;line-height:1.5;padding-bottom:env(safe-area-inset-bottom)}
+header{position:sticky;top:0;z-index:5;background:rgba(16,20,24,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--border);padding:10px 14px 8px}
+.hd1{display:flex;justify-content:space-between;align-items:baseline}
+.hd1 h1{font-size:16px;font-weight:700;letter-spacing:.5px}
+.hd1 .ts{font-size:11px;color:var(--tx2);font-variant-numeric:tabular-nums}
+.hd2{margin-top:4px;font-size:11px;color:var(--tx3);font-variant-numeric:tabular-nums}
+.hd2 b.up{color:var(--up)} .hd2 b.dn{color:var(--dn)}
+main{padding:10px 12px;max-width:720px;margin:0 auto}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);margin-bottom:12px;overflow:hidden}
+.card h2{font-size:12px;font-weight:700;color:var(--tx2);padding:10px 12px 6px;letter-spacing:.5px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border-bottom:1px solid var(--border)}
+.kpi{background:var(--panel);padding:10px 4px;text-align:center}
+.kpi .n{font-size:10px;color:var(--tx3)}
+.kpi .v{font-size:19px;font-weight:800;font-variant-numeric:tabular-nums;margin-top:2px}
+.v.up{color:var(--up)} .v.dn{color:var(--dn)}
+.v.amber{color:var(--amber)}
+.hscroll{display:flex;gap:8px;overflow-x:auto;padding:8px 12px 12px;scrollbar-width:none}
+.hscroll::-webkit-scrollbar{display:none}
+.idx{flex:0 0 auto;background:var(--panel2);border:1px solid var(--border);border-radius:8px;padding:8px 12px;min-width:104px}
+.idx .n{font-size:10px;color:var(--tx2)}
+.idx .v{font-size:16px;font-weight:800;font-variant-numeric:tabular-nums;margin-top:2px}
+.idx .c{font-size:11px;font-weight:700;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-size:12px;font-variant-numeric:tabular-nums}
+th{font-size:10px;color:var(--tx3);text-align:left;padding:4px 10px;font-weight:600}
+td{padding:6px 10px;border-top:1px solid var(--border)}
+td.r,th.r{text-align:right}
+.up{color:var(--up)} .dn{color:var(--dn)}
+.name{color:var(--tx);font-weight:600}
+.lad{display:flex;gap:6px;flex-wrap:wrap;padding:4px 12px 12px}
+.lad span{background:var(--panel2);border:1px solid var(--border);border-radius:6px;padding:4px 8px;font-size:11px;font-variant-numeric:tabular-nums}
+.sect{display:flex;justify-content:space-between;padding:7px 12px;border-top:1px solid var(--border);font-size:12.5px;font-variant-numeric:tabular-nums}
+.sect .pct{font-weight:700}
+.sect:first-of-type{border-top:0}
+.bar{height:4px;border-radius:2px;background:var(--panel2);margin:2px 12px 6px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent)}
+.news{padding:6px 12px 10px}
+.news li{list-style:none;padding:7px 0;border-top:1px solid var(--border);font-size:12.5px;color:var(--tx)}
+.news li:first-child{border-top:0}
+.news .t{font-size:10px;color:var(--tx3);margin-top:1px}
+.empty{padding:14px;text-align:center;color:var(--tx3);font-size:12px}
+.err{padding:10px 12px;color:var(--amber);font-size:12px}
+footer{padding:14px;text-align:center;font-size:10px;color:var(--tx3)}
+.tabbar{position:fixed;bottom:0;left:0;right:0;background:rgba(23,29,36,.95);backdrop-filter:blur(8px);border-top:1px solid var(--border);display:flex;padding-bottom:env(safe-area-inset-bottom)}
+.tabbar button{flex:1;background:none;border:0;color:var(--tx3);font-size:11px;padding:9px 0 7px;font-family:inherit;min-height:44px}
+.tabbar button.on{color:var(--accent);font-weight:700}
+.hide{display:none}
+@media (min-width:720px){ main{max-width:860px} }
+</style>
+</head>
+<body>
+<header>
+  <div class="hd1"><h1>A股市场监控</h1><span class="ts" id="ts">—</span></div>
+  <div class="hd2" id="breadth">数据加载中…</div>
+</header>
+<main>
+  <section class="card" id="sec-kpi">
+    <div class="kpis" id="kpis">
+      <div class="kpi"><div class="n">涨停</div><div class="v up" id="k-zt">—</div></div>
+      <div class="kpi"><div class="n">跌停</div><div class="v dn" id="k-dt">—</div></div>
+      <div class="kpi"><div class="n">炸板</div><div class="v amber" id="k-zb">—</div></div>
+      <div class="kpi"><div class="n">封板率</div><div class="v" id="k-fb">—</div></div>
+    </div>
+    <div class="hscroll" id="idxbar"><div class="empty">指数加载中…</div></div>
+  </section>
+
+  <section class="card hide" id="sec-zt">
+    <h2>涨停池 <span id="zt-n" style="font-weight:400;color:var(--tx3)"></span></h2>
+    <div style="overflow-x:auto"><table>
+      <thead><tr><th>代码</th><th>名称</th><th class="r">连板</th><th class="r">现价</th><th class="r">行业</th></tr></thead>
+      <tbody id="zt-body"></tbody>
+    </table></div>
+    <div class="lad" id="ladder"></div>
+  </section>
+
+  <section class="card hide" id="sec-sector">
+    <h2>板块热度</h2>
+    <div id="sector-list"></div>
+  </section>
+
+  <section class="card hide" id="sec-news">
+    <h2>市场资讯</h2>
+    <ul class="news" id="news-list"></ul>
+  </section>
+  <div class="err hide" id="err"></div>
+</main>
+<nav class="tabbar">
+  <button type="button" class="on" data-t="0">行情</button>
+  <button type="button" data-t="1">涨停</button>
+  <button type="button" data-t="2">板块</button>
+  <button type="button" data-t="3">资讯</button>
+</nav>
+<div style="height:56px"></div>
+<footer id="foot">数据来源: 云端快照 · 仅供参考</footer>
+<script>
+'use strict';
+var $=function(id){return document.getElementById(id)};
+function num(v){return (typeof v==='number'&&isFinite(v))?v:'—'}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function fjson(u){return fetch(u,{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})}
+var DATA={};
+
+function renderBase(latest){
+  var m=latest.market||{};
+  $('ts').textContent='更新 '+(latest.ts||'').slice(11,16);
+  $('k-zt').textContent=num(m.limit_up);
+  $('k-dt').textContent=num(m.limit_down);
+  $('k-zb').textContent=num(m.broken);
+  $('k-fb').textContent=num(m.zt_rate)+'%';
+  if(m.advance!=null&&m.decline!=null){
+    $('breadth').innerHTML='上涨 <b class="up">'+m.advance+'</b> / 下跌 <b class="dn">'+m.decline+'</b> · 成交 '+num(m.turnover&&m.turnover.total_yi)+' 亿'
+      +(m.data_belongs_to?' · 口径 '+esc(m.data_belongs_to):'');
+  }
+}
+function renderIdx(){
+  var m=(DATA.latest.market||{});
+  var idxs=m.indices||[];
+  if(!idxs.length){$('idxbar').innerHTML='<div class="empty">暂无指数数据</div>';return}
+  $('idxbar').innerHTML=idxs.map(function(i){
+    var c=num(i.chg_pct), col=c>0?'up':c<0?'dn':'';
+    return '<div class="idx"><div class="n">'+esc(i.name||i.code||'')+'</div>'
+      +'<div class="v '+col+'">'+num(i.price).toFixed(2)+'</div>'
+      +'<div class="c '+col+'">'+(c>=0?'+':'')+c.toFixed(2)+'%</div></div>';
+  }).join('');
+}
+function renderZT(){
+  var pool=DATA.latest.limit_up_pool||[];
+  var sec=$('sec-zt');
+  sec.classList.remove('hide');
+  if(!pool.length){$('zt-body').innerHTML='<tr><td colspan="5" class="empty">今日暂无涨停数据</td></tr>';}
+  else{
+    $('zt-n').textContent='· '+pool.length+' 家';
+    $('zt-body').innerHTML=pool.slice(0,30).map(function(z){
+      var lb=num(z.days), col=lb>=3?'up':'';
+      return '<tr><td class="name">'+esc(z.code)+'</td><td class="name">'+esc(z.name)+'</td>'
+        +'<td class="r '+col+'">'+(z.days!=null?z.days:'—')+'</td>'
+        +'<td class="r">'+num(z.price).toFixed(2)+'</td>'
+        +'<td>'+esc(z.industry||'—')+'</td></tr>';
+    }).join('');
+  }
+  var lad=DATA.latest.ladder||[];
+  if(lad.length){
+    $('ladder').innerHTML=lad.map(function(l){
+      return '<span>'+esc(l.label||l.height||'')+' · '+num(l.count)+' 家</span>';
+    }).join('');
+  }
+}
+function renderSector(){
+  var sr=((DATA.latest.westock||{}).sector_ranking||{}).data||[];
+  var sec=$('sec-sector'); sec.classList.remove('hide');
+  var el=$('sector-list');
+  if(!sr.length){el.innerHTML='<div class="empty">暂无板块数据</div>';return}
+  var max=Math.max.apply(null,sr.map(function(s){return Math.abs(s.changePct||0)}))||1;
+  el.innerHTML=sr.slice(0,15).map(function(s){
+    var p=s.changePct||0, col=p>=0?'up':'dn';
+    return '<div class="sect"><span>'+esc(s.name||s.sector||'—')+'</span>'
+      +'<span class="pct '+col+'">'+(p>=0?'+':'')+p.toFixed(2)+'%</span></div>'
+      +'<div class="bar"><i style="width:'+Math.min(Math.abs(p)/max*100,100).toFixed(0)+'%"></i></div>';
+  }).join('');
+}
+function renderNews(){
+  var ns=DATA.latest.news_recent||[];
+  var sec=$('sec-news'); sec.classList.remove('hide');
+  var el=$('news-list');
+  if(!ns.length){el.innerHTML='<li class="empty">暂无资讯</li>';return}
+  el.innerHTML=ns.slice(0,12).map(function(n){
+    return '<li>'+esc(n.title||n.text||'—')+'<div class="t">'+esc(n.time||n.ts||'')+'</div></li>';
+  }).join('');
+}
+function showTab(i){
+  document.querySelectorAll('.tabbar button').forEach(function(b,i2){b.classList.toggle('on',i===i2)});
+  // 行情tab始终显示KPI; 其余tab在此之上显示对应卡
+  ['sec-zt','sec-sector','sec-news'].forEach(function(id,idx){
+    var el=$(id);
+    if(i===0){el.classList.add('hide')}
+    else if(idx+1===i){el.classList.remove('hide')}
+    else{el.classList.add('hide')}
+  });
+  window.scrollTo(0,0);
+}
+document.querySelectorAll('.tabbar button').forEach(function(b){
+  b.addEventListener('click',function(){showTab(+b.dataset.t)});
+});
+function showErr(msg){
+  var e=$('err'); e.textContent=msg; e.classList.remove('hide');
+}
+function boot(){
+  Promise.all([
+    fjson('data/latest.json').catch(function(e){showErr('主快照读取失败('+e.message+')');return null}),
+    fjson('data/market_now.json').catch(function(){return null})
+  ]).then(function(rs){
+    if(!rs[0]){renderZT();return}
+    DATA.latest=rs[0];
+    if(rs[1]&&rs[1].market&&rs[1].market.indices){rs[0].market.indices=rs[1].market.indices;}
+    renderBase(rs[0]); renderIdx(); renderZT(); renderSector(); renderNews();
+  });
+}
+boot();
+</script>
+</body>
+</html>
