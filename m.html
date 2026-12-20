@@ -147,7 +147,7 @@ footer{padding:14px;text-align:center;font-size:10px;color:var(--tx3)}
     <div class="card">
       <h2>显示开关 <span class="sub">点按切换，实时过滤下方列表</span></h2>
       <div class="toggles">
-        <button type="button" class="tgl" id="tg-zt">涨停推荐 <b>关</b></button>
+        <button type="button" class="tgl" id="tg-gentle">只看温和票 <b>关</b></button>
         <button type="button" class="tgl" id="tg-dt">跌停观察 <b>关</b></button>
         <button type="button" class="tgl" id="tg-cyc">周期分组 <b>开</b></button>
       </div>
@@ -414,7 +414,7 @@ function renderMarket(){
   $('gm-box').innerHTML=ghtml||'<div class="empty">暂无全球市场数据</div>';
 }
 /* ── 个股 ── */
-var TGL={zt:false,dt:false,cyc:true};
+var TGL={zt:false,dt:false,cyc:true}; // zt=只看温和票(过滤涨停), 排序恒为温和优先
 function isZT(x){return (num(x.chg_pct)!=null&&x.chg_pct>=9.3)||(num(x.lianban)!=null&&x.lianban>=1)}
 function cycLabel(x){
   if(num(x.rps5)==null&&num(x.rps20)==null)return null;
@@ -426,11 +426,14 @@ function cycLabel(x){
 function renderStocks(){
   var all=D.latest.picks||[];
   all.forEach(function(x){idxReg(x.code,x.name,x)});
-  var show=TGL.zt?all:all.filter(function(x){return !isZT(x)});
+  // 温和票恒排前(可操作优先), 涨停票排后但保留+带标记; 开关只做「只看温和票」
+  var gentle=all.filter(function(x){return !isZT(x)});
+  var zt=all.filter(isZT);
+  var ztn=all.length-gentle.length;
   var pl=$('pick-list');
-  var hid=all.length-show.length;
-  $('pick-sub').textContent=all.length?('源共 '+all.length+' 只'+(hid?' · 已隐藏涨停 '+hid+' 只(开关可开)':'')+' · 点击查看详情'):'';
-  if(!show.length){pl.innerHTML='<div class="empty">'+(all.length?'全部为涨停票，打开「涨停推荐」开关查看':'暂无推荐数据')+'</div>';}
+  $('pick-sub').textContent=all.length?('源共 '+all.length+' 只 · 温和 '+gentle.length+' 在前 · 涨停 '+ztn+' 在后'+(ztn?'(打标记)':'')+' · 点击查看详情'):'';
+  var show=TGL.zt?gentle:gentle.concat(zt);
+  if(!show.length){pl.innerHTML='<div class="empty">'+(all.length?'今日池内全部为涨停票 — 引擎无温和候选，这是池子问题不是显示问题':'暂无推荐数据')+'</div>';}
   else if(TGL.cyc){
     var grp={'短线+中周期双强':[],'短线(5日)强':[],'中周期(20日)强':[],'周期转弱':[],'未分组':[]};
     show.forEach(function(x){var l=cycLabel(x)||'未分组';grp[l].push(x)});
@@ -438,11 +441,11 @@ function renderStocks(){
     ['短线+中周期双强','短线(5日)强','中周期(20日)强','周期转弱','未分组'].forEach(function(k){
       if(!grp[k].length)return;
       html+='<div class="gm-block"><h3>'+k+' ('+grp[k].length+')</h3></div>';
-      html+=grp[k].map(function(x){return rowHTML(x,'推荐','buy')}).join('');
+      html+=grp[k].map(function(x){return rowHTML(x,isZT(x)?'涨停':'推荐','buy')}).join('');
     });
     pl.innerHTML=html;
   }
-  else pl.innerHTML=show.map(function(x){return rowHTML(x,'推荐','buy')}).join('');
+  else pl.innerHTML=show.map(function(x){return rowHTML(x,isZT(x)?'涨停':'推荐','buy')}).join('');
   bindRows(pl);
   var av=(D.decision||{}).avoid||[];
   av.forEach(function(x){idxReg(x.code,x.name,x)});
@@ -464,7 +467,7 @@ function renderStocks(){
   bindRows($('avoid-list'));
 }
 function bindToggles(){
-  [['tg-zt','zt'],['tg-dt','dt'],['tg-cyc','cyc']].forEach(function(pair){
+  [['tg-gentle','zt'],['tg-dt','dt'],['tg-cyc','cyc']].forEach(function(pair){
     var el=$(pair[0]);
     function paint(){el.classList.toggle('on',TGL[pair[1]]);el.querySelector('b').textContent=TGL[pair[1]]?'开':'关'}
     paint();
