@@ -1,74 +1,35 @@
 {
- "ts": "2026-12-20T11:07:32+08:00",
+ "ts": "2026-12-20T15:28:41+08:00",
  "engine": "recent_mainlines.py",
  "window_days": 30,
- "history_days_available": 1,
+ "history_days_available": 26,
  "status": "sample_insufficient",
  "mainlines": [],
  "daily": [
   {
-   "date": "2026-11-09",
-   "premarket": null,
-   "close": null,
-   "source": {
-    "premarket": null,
-    "close": null
-   },
-   "actual_time": {
-    "premarket": null,
-    "close": null
-   },
-   "premarket_status": "missing",
-   "mainlines": [],
-   "market_summary": {
-    "index": "sh000001",
-    "close": 3660.79,
-    "change_pct": 0.32,
-    "volume": 427722257.0,
-    "source": "data/index_kline.json",
-    "scope": "大A指数总结，不含个股推荐验证",
-    "ma20": 3686.48,
-    "bias_ma20_pct": -0.7,
-    "market_mainline": "指数仍在MA20下方"
-   }
-  },
-  {
-   "date": "2026-11-10",
-   "premarket": null,
-   "close": null,
-   "source": {
-    "premarket": null,
-    "close": null
-   },
-   "actual_time": {
-    "premarket": null,
-    "close": null
-   },
-   "premarket_status": "missing",
-   "mainlines": [],
-   "market_summary": {
-    "index": "sh000001",
-    "close": 3663.72,
-    "change_pct": 0.08,
-    "volume": 404865177.0,
-    "source": "data/index_kline.json",
-    "scope": "大A指数总结，不含个股推荐验证",
-    "ma20": 3679.62,
-    "bias_ma20_pct": -0.43,
-    "market_mainline": "指数仍在MA20下方"
-   }
-  },
-  {
    "date": "2026-11-11",
    "premarket": null,
-   "close": null,
+   "close": {
+    "date": "2026-11-11",
+    "source": "data/review_history.jsonl",
+    "time": "2026-11-11T17:28:54+08:00",
+    "summary": {
+     "n_picks": 0,
+     "hit_rate_all_pct": null,
+     "avg_ret_all_pct": null,
+     "n_buyable": 0,
+     "hit_rate_buyable_pct": null,
+     "avg_ret_buyable_pct": null
+    },
+    "market_phase": null
+   },
    "source": {
     "premarket": null,
-    "close": null
+    "close": "data/review_history.jsonl"
    },
    "actual_time": {
     "premarket": null,
-    "close": null
+    "close": "2026-11-11T17:28:54+08:00"
    },
    "premarket_status": "missing",
    "mainlines": [],
@@ -785,6 +746,64 @@
     "bias_ma20_pct": 0.27,
     "market_mainline": "指数站上MA20且当日走强"
    }
+  },
+  {
+   "date": "2026-12-19",
+   "premarket": null,
+   "close": {
+    "date": "2026-12-19",
+    "source": "data/review_history.jsonl",
+    "time": "2026-12-19T23:35:09+08:00",
+    "summary": {
+     "n_picks": 0,
+     "hit_rate_all_pct": null,
+     "avg_ret_all_pct": null,
+     "n_buyable": 0,
+     "hit_rate_buyable_pct": null,
+     "avg_ret_buyable_pct": null
+    },
+    "market_phase": null
+   },
+   "source": {
+    "premarket": null,
+    "close": "data/review_history.jsonl"
+   },
+   "actual_time": {
+    "premarket": null,
+    "close": "2026-12-19T23:35:09+08:00"
+   },
+   "premarket_status": "missing",
+   "mainlines": [],
+   "market_summary": null
+  },
+  {
+   "date": "2026-12-20",
+   "premarket": null,
+   "close": {
+    "date": "2026-12-20",
+    "source": "data/review_history.jsonl",
+    "time": "2026-12-20T15:28:39+08:00",
+    "summary": {
+     "n_picks": 0,
+     "hit_rate_all_pct": null,
+     "avg_ret_all_pct": null,
+     "n_buyable": 0,
+     "hit_rate_buyable_pct": null,
+     "avg_ret_buyable_pct": null
+    },
+    "market_phase": null
+   },
+   "source": {
+    "premarket": "data/premarket_picks.json",
+    "close": "data/review_history.jsonl"
+   },
+   "actual_time": {
+    "premarket": "2026-12-20T11:07:32+08:00",
+    "close": "2026-12-20T15:28:39+08:00"
+   },
+   "premarket_status": "rejected_not_before_09:15",
+   "mainlines": [],
+   "market_summary": null
   }
  ],
  "current": [
@@ -792,34 +811,23 @@
    "name": "产业",
    "market": "A股",
    "heat": 1.0,
-   "news_count": 35,
+   "news_count": 25,
    "direction": "neutral",
    "codes": [],
    "stocks": [],
-   "reason": "相关新闻 35 条, 多 0 / 空 0; 代表: 工信部等九部门联合发文！产业放量前夜，人形机器人还有几道坎",
-   "logic": "相关新闻 35 条, 多 0 / 空 0; 代表: 工信部等九部门联合发文！产业放量前夜，人形机器人还有几道坎"
+   "reason": "相关新闻 25 条, 多 0 / 空 0; 代表: AI炒股迈向自动化：美券商允许Grok下单免去逐笔确认",
+   "logic": "相关新闻 25 条, 多 0 / 空 0; 代表: AI炒股迈向自动化：美券商允许Grok下单免去逐笔确认"
   },
   {
    "name": "国际",
    "market": "A股",
    "heat": 1.0,
-   "news_count": 29,
+   "news_count": 24,
    "direction": "neutral",
    "codes": [],
    "stocks": [],
-   "reason": "相关新闻 29 条, 多 0 / 空 0; 代表: 特朗普：美中关系有史以来最好",
-   "logic": "相关新闻 29 条, 多 0 / 空 0; 代表: 特朗普：美中关系有史以来最好"
-  },
-  {
-   "name": "政策",
-   "market": "A股",
-   "heat": 0.25,
-   "news_count": 2,
-   "direction": "neutral",
-   "codes": [],
-   "stocks": [],
-   "reason": "相关新闻 2 条, 多 0 / 空 0; 代表: 【早报】证监会召开座谈会，吴清发声；合计150亿元！工行、农行拟向中国互联网投资",
-   "logic": "相关新闻 2 条, 多 0 / 空 0; 代表: 【早报】证监会召开座谈会，吴清发声；合计150亿元！工行、农行拟向中国互联网投资"
+   "reason": "相关新闻 24 条, 多 0 / 空 0; 代表: 特朗普：美中关系有史以来最好",
+   "logic": "相关新闻 24 条, 多 0 / 空 0; 代表: 特朗普：美中关系有史以来最好"
   },
   {
    "name": "消费电子",
@@ -833,64 +841,75 @@
    "logic": "相关新闻 1 条, 多 0 / 空 0; 代表: 消费电子的漫长冬天"
   },
   {
-   "name": "半导体",
+   "name": "医疗器械",
    "market": "A股",
    "heat": 0.12,
    "news_count": 1,
    "direction": "neutral",
    "codes": [],
    "stocks": [],
-   "reason": "相关新闻 1 条, 多 0 / 空 0; 代表: AI投资进入下半场 2027半导体产业何去何从？",
-   "logic": "相关新闻 1 条, 多 0 / 空 0; 代表: AI投资进入下半场 2027半导体产业何去何从？"
+   "reason": "相关新闻 1 条, 多 0 / 空 0; 代表: 国家药监局召开医疗器械领域监管科学创新研究基地暨监管科学研究推进工作专题会议",
+   "logic": "相关新闻 1 条, 多 0 / 空 0; 代表: 国家药监局召开医疗器械领域监管科学创新研究基地暨监管科学研究推进工作专题会议"
   },
   {
-   "name": "军工",
+   "name": "新能源",
    "market": "A股",
    "heat": 0.12,
    "news_count": 1,
    "direction": "neutral",
    "codes": [],
    "stocks": [],
-   "reason": "相关新闻 1 条, 多 0 / 空 0; 代表: 法国一军工企业工厂发生火灾 已致3人受伤",
-   "logic": "相关新闻 1 条, 多 0 / 空 0; 代表: 法国一军工企业工厂发生火灾 已致3人受伤"
+   "reason": "相关新闻 1 条, 多 0 / 空 0; 代表: 绿电直供京津冀 库布齐沙漠新能源送出工程投运",
+   "logic": "相关新闻 1 条, 多 0 / 空 0; 代表: 绿电直供京津冀 库布齐沙漠新能源送出工程投运"
   },
   {
-   "name": "物流",
+   "name": "政策",
    "market": "A股",
    "heat": 0.12,
    "news_count": 1,
    "direction": "neutral",
    "codes": [],
    "stocks": [],
-   "reason": "相关新闻 1 条, 多 0 / 空 0; 代表: 国家级物流大数据平台“物流有数”发布",
-   "logic": "相关新闻 1 条, 多 0 / 空 0; 代表: 国家级物流大数据平台“物流有数”发布"
+   "reason": "相关新闻 1 条, 多 0 / 空 0; 代表: 【早报】证监会召开座谈会，吴清发声；合计150亿元！工行、农行拟向中国互联网投资",
+   "logic": "相关新闻 1 条, 多 0 / 空 0; 代表: 【早报】证监会召开座谈会，吴清发声；合计150亿元！工行、农行拟向中国互联网投资"
   },
   {
-   "name": "电池",
+   "name": "A股",
    "market": "A股",
    "heat": 0.12,
    "news_count": 1,
    "direction": "neutral",
    "codes": [],
    "stocks": [],
-   "reason": "相关新闻 1 条, 多 0 / 空 0; 代表: 李斌：蔚来全新ET5T发布，整车购买27.88万元起，电池租用17.08万元起，",
-   "logic": "相关新闻 1 条, 多 0 / 空 0; 代表: 李斌：蔚来全新ET5T发布，整车购买27.88万元起，电池租用17.08万元起，"
+   "reason": "相关新闻 1 条, 多 0 / 空 0; 代表: 拟10派31.25元，A股大手笔分红下周落地",
+   "logic": "相关新闻 1 条, 多 0 / 空 0; 代表: 拟10派31.25元，A股大手笔分红下周落地"
+  },
+  {
+   "name": "公司",
+   "market": "A股",
+   "heat": 0.12,
+   "news_count": 1,
+   "direction": "neutral",
+   "codes": [],
+   "stocks": [],
+   "reason": "相关新闻 1 条, 多 0 / 空 0; 代表: 江淮汽车发公告称召回尊界对公司当期经营业绩不产生重大影响，客观来看，此事可能会对",
+   "logic": "相关新闻 1 条, 多 0 / 空 0; 代表: 江淮汽车发公告称召回尊界对公司当期经营业绩不产生重大影响，客观来看，此事可能会对"
   }
  ],
  "market_window": {
   "index": "sh000001",
-  "days": 30,
-  "up_days": 14,
+  "days": 28,
+  "up_days": 12,
   "down_days": 16,
-  "avg_change_pct": -0.022,
-  "cumulative_change_pct": -0.65,
+  "avg_change_pct": -0.037,
+  "cumulative_change_pct": -1.05,
   "source": "data/index_kline.json",
   "scope": "大A指数表现；不是选股推荐的胜率"
  },
  "windows": {
   "7": {
    "requested_days": 7,
-   "observed_days": 0,
+   "observed_days": 2,
    "paired_days": 0,
    "status": "sample_insufficient",
    "metrics": {
@@ -903,7 +922,7 @@
   },
   "30": {
    "requested_days": 30,
-   "observed_days": 0,
+   "observed_days": 3,
    "paired_days": 0,
    "status": "sample_insufficient",
    "metrics": {
@@ -916,15 +935,19 @@
   },
   "365": {
    "requested_days": 365,
-   "observed_days": 1,
-   "paired_days": 0,
+   "observed_days": 26,
+   "paired_days": 1,
    "status": "sample_insufficient",
    "metrics": {
-    "n_buyable": 50,
-    "hit_rate_buyable_pct": 52.0,
-    "avg_ret_buyable_pct": -0.43
+    "n_buyable": 165,
+    "hit_rate_buyable_pct": 35.2,
+    "avg_ret_buyable_pct": -0.69
    },
-   "paired_metrics": null,
+   "paired_metrics": {
+    "n_buyable": 15,
+    "hit_rate_buyable_pct": 0.0,
+    "avg_ret_buyable_pct": 0.0
+   },
    "themes": []
   }
  },
