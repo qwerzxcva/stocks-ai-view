@@ -443,9 +443,20 @@ function renderStocks(){
   var zt=all.filter(isZT);
   var ztn=all.length-gentle.length;
   var pl=$('pick-list');
-  $('pick-sub').textContent=all.length?('源共 '+all.length+' 只 · 温和 '+gentle.length+' 在前 · 涨停 '+ztn+' 在后'+(ztn?'(打标记)':'')+' · 点击查看详情'+srcTag):'';
+  var fnd=[];
+  if(!gentle.length||gentle.length<5){
+    var nd=(D.prediction_bundle||{}).next_day_candidates||[];
+    var have={};all.forEach(function(x){have[x.code]=1});
+    fnd=nd.filter(function(c){return !have[c.code]}).map(function(c){return {code:c.code,name:c.name||'',score:c.score,price:null,
+      chg_pct:null,lianban:null,rps5:null,rps20:null,
+      why:[c.predicted_direction==='up'?'引擎预测明日: 偏涨':'引擎预测: '+c.predicted_direction,
+           (c.history_days?c.history_days+'日历史样本':'')].filter(Boolean)}});
+    fnd.forEach(function(x){idxReg(x.code,x.name,x)});
+  }
   var show=TGL.zt?gentle:gentle.concat(zt);
-  if(!show.length){pl.innerHTML='<div class="empty">'+(all.length?'今日池内全部为涨停票 — 引擎无温和候选，这是池子问题不是显示问题':'暂无推荐数据')+'</div>';}
+  $('pick-sub').textContent=all.length?('源共 '+all.length+' 只 · 温和 '+gentle.length+' 在前 · 涨停 '+ztn+' 在后'+(ztn?'(打标记)':'')+' · 点击查看详情'+srcTag+(fnd.length?' · 已补引擎候选 '+fnd.length+' 只':'')):'';
+  // 温和0只(池子全涨停) → 追加引擎次日候选分组, 保证有可操作参考
+  if(!show.length&&!fnd.length){pl.innerHTML='<div class="empty">'+(all.length?'主池与引擎候选均无数据':'暂无推荐数据')+'</div>';}
   else if(TGL.cyc){
     var grp={'短线+中周期双强':[],'短线(5日)强':[],'中周期(20日)强':[],'周期转弱':[],'未分组':[]};
     show.forEach(function(x){var l=cycLabel(x)||'未分组';grp[l].push(x)});
@@ -458,6 +469,10 @@ function renderStocks(){
     pl.innerHTML=html;
   }
   else pl.innerHTML=show.map(function(x){return rowHTML(x,isZT(x)?'涨停':'推荐','buy')}).join('');
+  if(fnd.length){
+    pl.insertAdjacentHTML('beforeend','<div class="gm-block"><h3>引擎次日候选 ('+fnd.length+') — 主池温和票不足，已自动补充</h3></div>');
+    pl.insertAdjacentHTML('beforeend',fnd.map(function(x){return rowHTML(x,'候选','buy')}).join(''));
+  }
   bindRows(pl);
   var av=(D.decision||{}).avoid||[];
   av.forEach(function(x){idxReg(x.code,x.name,x)});
