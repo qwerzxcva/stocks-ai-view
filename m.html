@@ -89,6 +89,11 @@ td.r,th.r{text-align:right}
 .dc-why{font-size:12px;color:var(--tx2);line-height:1.7}
 .dc-why li{list-style:none;padding-left:10px;position:relative}
 .dc-why li:before{content:'·';position:absolute;left:0;color:var(--accent)}
+.toggles{display:flex;gap:8px;padding:8px 12px 12px;flex-wrap:wrap}
+.tgl{background:var(--panel2);border:1px solid var(--border);border-radius:18px;color:var(--tx2);font-size:12px;padding:8px 14px;font-family:inherit;min-height:38px}
+.tgl b{color:var(--tx3);font-weight:700;margin-left:2px}
+.tgl.on{border-color:var(--accent);color:var(--tx);background:rgba(74,158,218,.12)}
+.tgl.on b{color:var(--accent)}
 .tabbar{position:fixed;bottom:0;left:0;right:0;background:rgba(23,29,36,.95);backdrop-filter:blur(8px);border-top:1px solid var(--border);display:flex;padding-bottom:env(safe-area-inset-bottom);z-index:10}
 .tabbar button{flex:1;background:none;border:0;color:var(--tx3);font-size:11px;padding:9px 0 7px;font-family:inherit;min-height:44px}
 .tabbar button.on{color:var(--accent);font-weight:700}
@@ -139,6 +144,14 @@ footer{padding:14px;text-align:center;font-size:10px;color:var(--tx3)}
 
   <!-- ═══ 个股 ═══ -->
   <section class="page" id="pg-stock">
+    <div class="card">
+      <h2>显示开关 <span class="sub">点按切换，实时过滤下方列表</span></h2>
+      <div class="toggles">
+        <button type="button" class="tgl" id="tg-zt">涨停推荐 <b>关</b></button>
+        <button type="button" class="tgl" id="tg-dt">跌停观察 <b>关</b></button>
+        <button type="button" class="tgl" id="tg-cyc">周期分组 <b>开</b></button>
+      </div>
+    </div>
     <div class="card">
       <h2>推荐关注 <span class="sub" id="pick-sub"></span></h2>
       <div id="pick-list"><div class="empty">加载中…</div></div>
@@ -191,6 +204,8 @@ footer{padding:14px;text-align:center;font-size:10px;color:var(--tx3)}
     <button type="button" class="close" onclick="closeDetail()">×</button>
     <div class="dc-head"><div><div class="nm" id="d-nm">—</div><div class="cd" id="d-cd"></div></div></div>
     <div class="dc-price" id="d-price">—</div>
+    <div id="d-live" style="font-size:12px;color:var(--tx2);min-height:18px;font-variant-numeric:tabular-nums"></div>
+    <div id="d-k" style="font-size:12px"></div>
     <div class="dc-grid">
       <div class="dc-cell"><div class="n">今日涨跌</div><div class="v" id="d-chg">—</div></div>
       <div class="dc-cell"><div class="n">评分</div><div class="v" id="d-score">—</div></div>
@@ -237,6 +252,7 @@ function idxReg(code,name,rec){
 function openDetail(rec){
   $('d-nm').textContent=rec.name||rec.code||'—';
   $('d-cd').textContent=(rec.code||'');
+  loadLive(rec.code||'');
   var chg=rec.chg_pct, p=rec.price;
   var dp=$('d-price'); dp.textContent=p!=null?'¥'+fmt(p):'—';
   dp.className='dc-price '+cls(chg);
@@ -255,6 +271,66 @@ function openDetail(rec){
   $('detail').classList.add('on');
 }
 function closeDetail(){$('detail').classList.remove('on')}
+/* 实时+历史数据加载(失败静默显示'—') */
+var LIVE={};
+function loadLive(code){
+  $('d-live').textContent='拉取实时行情…';
+  var c=String(code||'').replace(/^(sh|sz|bj)/i,'');
+  if(!/^\d{6}$/.test(c)){$('d-live').textContent='';return}
+  var key=(c[0]==='6'||c[0]==='9'?'sh':'sz')+c;
+  LIVE[key]=LIVE[key]||{};
+  var cache=LIVE[key];
+  var now=Date.now();
+  function paint(rt){
+    if(!rt){$('d-live').textContent='实时行情不可用(数据源未响应)';return}
+    var chg=num(rt.chg);
+    var line='实时 ¥'+fmt(rt.price)+' '
+      +'<span class="'+cls(chg)+'">'+pct(rt.price&&rt.prev_close?(rt.price-rt.prev_close)/rt.prev_close*100:null)+'</span>'
+      +' · 高 '+fmt(rt.high)+' 低 '+fmt(rt.low)+' · 量 '+(rt.volume?fmt(rt.volume/10000,1)+'万手':'—')
+      +' <span style="color:var(--tx3);font-size:10px">'+(rt.ts||'')+'</span>';
+    $('d-live').innerHTML=line;
+    $('d-price').textContent='¥'+fmt(rt.price);
+    $('d-price').className='dc-price '+cls(chg);
+    var dc=$('d-chg');dc.textContent=pct(rt.prev_close?(rt.price-rt.prev_close)/rt.prev_close*100:null);dc.className='v '+cls(chg);
+  }
+  if(cache.rt&&(now-cache.rtAt)<120000){paint(cache.rt);return}
+  fetch('https://qt.gtimg.cn/q='+key,{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){
+    var m=t.match(/="([^"]+)"/);
+    if(!m)throw 0;
+    var f=m[1].split('~');
+    var rt={price:parseFloat(f[3]),prev_close:parseFloat(f[4]),high:parseFloat(f[33]),low:parseFloat(f[34]),
+            volume:parseFloat(f[36]),ts:f[30]};
+    if(!num(rt.price)||rt.price<=0)throw 0;
+    cache.rt=rt;cache.rtAt=now;paint(rt);
+    // K线历史(60日) → 均线/区间/动量
+    if(!cache.k){
+      fetch('https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param='+key+',day,,,60,qfq',{cache:'no-store'})
+      .then(function(r){return r.json()})
+      .then(function(j){
+        var d=(j.data||{})[key]||{};
+        var arr=d.qfqday||d.day||[];
+        if(arr.length<6)return;
+        var cl=arr.map(function(a){return parseFloat(a[2])}).filter(function(v){return num(v)!=null});
+        var ma5=cl.slice(-5).reduce(function(a,b){return a+b},0)/5;
+        var ma20=cl.slice(-20).reduce(function(a,b){return a+b},0)/Math.min(cl.length,20);
+        var hi=Math.max.apply(null,cl),lo=Math.min.apply(null,cl);
+        var chg5=(cl[cl.length-1]-cl[cl.length-6])/cl[cl.length-6]*100;
+        var chg20=(cl[cl.length-1]-cl[cl.length-21>=0?cl.length-21:0])/(cl[cl.length-21>=0?cl.length-21:0])*100;
+        cache.k={last:cl[cl.length-1],date:arr[arr.length-1][0],ma5:ma5,ma20:ma20,hi:hi,lo:lo,chg5:chg5,chg20:chg20};
+        paintK(cache.k);
+      }).catch(function(){});
+    } else paintK(cache.k);
+    function paintK(k){
+      $('d-k').innerHTML='<div class="gm-block"><h3>近60日(K线至 '+esc(k.date)+')</h3></div>'
+        +'<div class="gm-row"><span class="n">MA5 / MA20</span><span>'+fmt(k.ma5)+' / '+fmt(k.ma20)+'</span></div>'
+        +'<div class="gm-row"><span class="n">60日区间</span><span>'+fmt(k.lo)+' ~ '+fmt(k.hi)+'（现价处'+((k.last-k.lo)/(k.hi-k.lo)*100).toFixed(0)+'%位）</span></div>'
+        +'<div class="gm-row"><span class="n">5日动量</span><span class="'+cls(k.chg5)+'">'+pct(k.chg5)+'</span></div>'
+        +'<div class="gm-row"><span class="n">20日动量</span><span class="'+cls(k.chg20)+'">'+pct(k.chg20)+'</span></div>';
+    }
+  }).catch(function(){
+    $('d-live').textContent='实时行情不可用(数据源未响应)';
+  });
+}
 $('detail').addEventListener('click',function(e){if(e.target===this)closeDetail()});
 function rowHTML(rec,tag,tagCls){
   var tagHtml=tag?'<span class="tag '+tagCls+'">'+esc(tag)+'</span>':'';
@@ -338,21 +414,62 @@ function renderMarket(){
   $('gm-box').innerHTML=ghtml||'<div class="empty">暂无全球市场数据</div>';
 }
 /* ── 个股 ── */
+var TGL={zt:false,dt:false,cyc:true};
+function isZT(x){return (num(x.chg_pct)!=null&&x.chg_pct>=9.3)||(num(x.lianban)!=null&&x.lianban>=1)}
+function cycLabel(x){
+  if(num(x.rps5)==null&&num(x.rps20)==null)return null;
+  if(x.rps5>=80&&x.rps20>=80)return '短线+中周期双强';
+  if(x.rps5>=80)return '短线(5日)强';
+  if(x.rps20>=80)return '中周期(20日)强';
+  return '周期转弱';
+}
 function renderStocks(){
-  var ps=D.latest.picks||[];
-  ps.forEach(function(x){idxReg(x.code,x.name,x)});
+  var all=D.latest.picks||[];
+  all.forEach(function(x){idxReg(x.code,x.name,x)});
+  var show=TGL.zt?all:all.filter(function(x){return !isZT(x)});
   var pl=$('pick-list');
-  $('pick-sub').textContent=ps.length?'共 '+ps.length+' 只 · 点击查看详情':'';
-  pl.innerHTML=ps.length?ps.map(function(x){return rowHTML(x,'推荐','buy')}).join(''):'<div class="empty">暂无推荐数据</div>';
+  var hid=all.length-show.length;
+  $('pick-sub').textContent=all.length?('源共 '+all.length+' 只'+(hid?' · 已隐藏涨停 '+hid+' 只(开关可开)':'')+' · 点击查看详情'):'';
+  if(!show.length){pl.innerHTML='<div class="empty">'+(all.length?'全部为涨停票，打开「涨停推荐」开关查看':'暂无推荐数据')+'</div>';}
+  else if(TGL.cyc){
+    var grp={'短线+中周期双强':[],'短线(5日)强':[],'中周期(20日)强':[],'周期转弱':[],'未分组':[]};
+    show.forEach(function(x){var l=cycLabel(x)||'未分组';grp[l].push(x)});
+    var html='';
+    ['短线+中周期双强','短线(5日)强','中周期(20日)强','周期转弱','未分组'].forEach(function(k){
+      if(!grp[k].length)return;
+      html+='<div class="gm-block"><h3>'+k+' ('+grp[k].length+')</h3></div>';
+      html+=grp[k].map(function(x){return rowHTML(x,'推荐','buy')}).join('');
+    });
+    pl.innerHTML=html;
+  }
+  else pl.innerHTML=show.map(function(x){return rowHTML(x,'推荐','buy')}).join('');
   bindRows(pl);
   var av=(D.decision||{}).avoid||[];
   av.forEach(function(x){idxReg(x.code,x.name,x)});
-  var al=$('avoid-list');
-  $('avoid-sub').textContent=av.length?'共 '+av.length+' 只':'';
-  al.innerHTML=av.length?av.slice(0,20).map(function(x){
+  var rows=av.slice(0,20).map(function(x){
     return '<button type="button" class="stock-row"><span class="l"><b>'+esc(x.name||x.code||'—')+'</b><span class="cd">'+esc(x.code||'')+'</span><span class="tag avoid">回避</span></span>'
       +'<span class="r"><span style="color:var(--tx3);font-size:11px">'+esc(x.reason||x.buyability_reason||'')+ '</span></span></button>';
-  }).join(''):'<div class="empty">暂无回避名单</div>';
+  });
+  if(TGL.dt){
+    var dts=D.latest.limit_down_pool||[];
+    dts.forEach(function(x){idxReg(x.code,x.name,x)});
+    if(dts.length){
+      rows.push('<div class="gm-block" style="width:100%"><h3>跌停观察 ('+dts.length+') — 开关开启</h3></div>');
+      rows=rows.concat(dts.slice(0,15).map(function(x){return rowHTML(x,'跌停','avoid')}));
+    }
+  }
+  var nShow=av.length+(TGL.dt?((D.latest.limit_down_pool||[]).slice(0,15).length):0);
+  $('avoid-sub').textContent=nShow?'共 '+nShow+' 只':'';
+  $('avoid-list').innerHTML=rows.length?rows.join(''):'<div class="empty">暂无回避名单</div>';
+  bindRows($('avoid-list'));
+}
+function bindToggles(){
+  [['tg-zt','zt'],['tg-dt','dt'],['tg-cyc','cyc']].forEach(function(pair){
+    var el=$(pair[0]);
+    function paint(){el.classList.toggle('on',TGL[pair[1]]);el.querySelector('b').textContent=TGL[pair[1]]?'开':'关'}
+    paint();
+    el.addEventListener('click',function(){TGL[pair[1]]=!TGL[pair[1]];paint();renderStocks()});
+  });
 }
 /* ── 板块 ── */
 function renderSector(){
@@ -431,6 +548,7 @@ function boot(){
     if(!rs[0]){showErr('主快照读取失败 — 请刷新重试');return}
     D.latest=rs[0];D.prediction_bundle=rs[1];D.decision=rs[2];D.global_markets=rs[3];
     try{renderMarket()}catch(e){showErr('大盘渲染异常: '+e.message)}
+    try{bindToggles()}catch(e){}
     try{renderStocks()}catch(e){}
     try{renderSector()}catch(e){}
     try{renderNews()}catch(e){}
