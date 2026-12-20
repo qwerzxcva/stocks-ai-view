@@ -425,13 +425,25 @@ function cycLabel(x){
 }
 function renderStocks(){
   var all=D.latest.picks||[];
+  var srcTag='';
+  if(!all.length){
+    // 主池空 → 自动切引擎次日预测候选(热点/历史数据驱动, 不依赖开盘)
+    var nd=(D.prediction_bundle||{}).next_day_candidates||[];
+    if(nd.length){
+      all=nd.map(function(c){return {code:c.code,name:c.name||'',score:c.score,price:null,
+        chg_pct:null,lianban:null,rps5:null,rps20:null,
+        why:[c.predicted_direction==='up'?'引擎预测明日: 偏涨':'引擎预测: '+c.predicted_direction,
+             (c.history_days?c.history_days+'日历史样本':''), (c.ma20!=null?'价/MA20='+c.ma20:'')].filter(Boolean)}});
+      srcTag=' · 引擎次日候选(主池空)';
+    }
+  }
   all.forEach(function(x){idxReg(x.code,x.name,x)});
   // 温和票恒排前(可操作优先), 涨停票排后但保留+带标记; 开关只做「只看温和票」
   var gentle=all.filter(function(x){return !isZT(x)});
   var zt=all.filter(isZT);
   var ztn=all.length-gentle.length;
   var pl=$('pick-list');
-  $('pick-sub').textContent=all.length?('源共 '+all.length+' 只 · 温和 '+gentle.length+' 在前 · 涨停 '+ztn+' 在后'+(ztn?'(打标记)':'')+' · 点击查看详情'):'';
+  $('pick-sub').textContent=all.length?('源共 '+all.length+' 只 · 温和 '+gentle.length+' 在前 · 涨停 '+ztn+' 在后'+(ztn?'(打标记)':'')+' · 点击查看详情'+srcTag):'';
   var show=TGL.zt?gentle:gentle.concat(zt);
   if(!show.length){pl.innerHTML='<div class="empty">'+(all.length?'今日池内全部为涨停票 — 引擎无温和候选，这是池子问题不是显示问题':'暂无推荐数据')+'</div>';}
   else if(TGL.cyc){
