@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-22T03:21:53+08:00",
+ "ts": "2026-12-22T04:38:40+08:00",
  "engine": "prediction_bundle.py",
- "snapshot_id": "2026-12-22T02:02:20+08:00",
+ "snapshot_id": "2026-12-22T03:22:26+08:00",
  "trading_date": "20261222",
  "pipeline_status": "partial",
  "group_status": {
   "market_snapshot": "stale",
-  "global_markets": "fresh",
-  "hot_news": "stale",
+  "global_markets": "stale",
+  "hot_news": "fresh",
   "picks": "stale",
   "engines": "stale",
   "review": "fresh"
@@ -16,6 +16,44 @@
   "status": "no_fresh_buy_signal",
   "reason": "主快照或引擎数据未满足新鲜度门槛，只输出观察候选，不把旧数据写成今日买入信号。",
   "candidates": [
+   {
+    "code": "002681",
+    "name": "",
+    "score": 78.4,
+    "model_probability": null,
+    "probability_status": "uncalibrated",
+    "forecast_horizon": "next_trading_day",
+    "predicted_direction": "up",
+    "expected_return_range": null,
+    "ma20": 4.1515,
+    "ma60": 4.2783,
+    "ma120": 4.4389,
+    "ma252": null,
+    "history_days": 170,
+    "history_last_date": "2026-12-21",
+    "data_quality": "sufficient",
+    "supporting_engines": [
+     "engine_v5",
+     "trend_strength"
+    ],
+    "contradicting_engines": [],
+    "action": "watch_stale_data",
+    "evidence": [
+     "engine_v5=76.3",
+     "trend_strength=covered"
+    ],
+    "data_ts": {
+     "engine_v5": "2026-12-22T03:57:06+08:00",
+     "multidim": "2026-12-21T16:41:04+08:00",
+     "trend_strength": "2026-12-22T04:01:00+08:00",
+     "debate": "2026-12-22T04:38:40+08:00"
+    },
+    "invalidation": [
+     "最新主快照/引擎超过 freshness 门槛",
+     "开盘跳空超过预设波动区间",
+     "资金/趋势/红队反转"
+    ]
+   },
    {
     "code": "000837",
     "name": "",
@@ -43,10 +81,10 @@
      "trend_strength=covered"
     ],
     "data_ts": {
-     "engine_v5": "2026-12-22T02:38:30+08:00",
+     "engine_v5": "2026-12-22T03:57:06+08:00",
      "multidim": "2026-12-21T16:41:04+08:00",
-     "trend_strength": "2026-12-22T02:42:49+08:00",
-     "debate": "2026-12-22T03:21:53+08:00"
+     "trend_strength": "2026-12-22T04:01:00+08:00",
+     "debate": "2026-12-22T04:38:40+08:00"
     },
     "invalidation": [
      "最新主快照/引擎超过 freshness 门槛",
@@ -57,6 +95,44 @@
   ]
  },
  "next_day_candidates": [
+  {
+   "code": "002681",
+   "name": "",
+   "score": 78.4,
+   "model_probability": null,
+   "probability_status": "uncalibrated",
+   "forecast_horizon": "next_trading_day",
+   "predicted_direction": "up",
+   "expected_return_range": null,
+   "ma20": 4.1515,
+   "ma60": 4.2783,
+   "ma120": 4.4389,
+   "ma252": null,
+   "history_days": 170,
+   "history_last_date": "2026-12-21",
+   "data_quality": "sufficient",
+   "supporting_engines": [
+    "engine_v5",
+    "trend_strength"
+   ],
+   "contradicting_engines": [],
+   "action": "watch_stale_data",
+   "evidence": [
+    "engine_v5=76.3",
+    "trend_strength=covered"
+   ],
+   "data_ts": {
+    "engine_v5": "2026-12-22T03:57:06+08:00",
+    "multidim": "2026-12-21T16:41:04+08:00",
+    "trend_strength": "2026-12-22T04:01:00+08:00",
+    "debate": "2026-12-22T04:38:40+08:00"
+   },
+   "invalidation": [
+    "最新主快照/引擎超过 freshness 门槛",
+    "开盘跳空超过预设波动区间",
+    "资金/趋势/红队反转"
+   ]
+  },
   {
    "code": "000837",
    "name": "",
@@ -84,10 +160,10 @@
     "trend_strength=covered"
    ],
    "data_ts": {
-    "engine_v5": "2026-12-22T02:38:30+08:00",
+    "engine_v5": "2026-12-22T03:57:06+08:00",
     "multidim": "2026-12-21T16:41:04+08:00",
-    "trend_strength": "2026-12-22T02:42:49+08:00",
-    "debate": "2026-12-22T03:21:53+08:00"
+    "trend_strength": "2026-12-22T04:01:00+08:00",
+    "debate": "2026-12-22T04:38:40+08:00"
    },
    "invalidation": [
     "最新主快照/引擎超过 freshness 门槛",
@@ -122,10 +198,10 @@
     "trend_strength=covered"
    ],
    "data_ts": {
-    "engine_v5": "2026-12-22T02:38:30+08:00",
+    "engine_v5": "2026-12-22T03:57:06+08:00",
     "multidim": "2026-12-21T16:41:04+08:00",
-    "trend_strength": "2026-12-22T02:42:49+08:00",
-    "debate": "2026-12-22T03:21:53+08:00"
+    "trend_strength": "2026-12-22T04:01:00+08:00",
+    "debate": "2026-12-22T04:38:40+08:00"
    },
    "invalidation": [
     "最新主快照/引擎超过 freshness 门槛",
@@ -160,10 +236,10 @@
     "trend_strength=covered"
    ],
    "data_ts": {
-    "engine_v5": "2026-12-22T02:38:30+08:00",
+    "engine_v5": "2026-12-22T03:57:06+08:00",
     "multidim": "2026-12-21T16:41:04+08:00",
-    "trend_strength": "2026-12-22T02:42:49+08:00",
-    "debate": "2026-12-22T03:21:53+08:00"
+    "trend_strength": "2026-12-22T04:01:00+08:00",
+    "debate": "2026-12-22T04:38:40+08:00"
    },
    "invalidation": [
     "最新主快照/引擎超过 freshness 门槛",
@@ -198,10 +274,10 @@
     "trend_strength=covered"
    ],
    "data_ts": {
-    "engine_v5": "2026-12-22T02:38:30+08:00",
+    "engine_v5": "2026-12-22T03:57:06+08:00",
     "multidim": "2026-12-21T16:41:04+08:00",
-    "trend_strength": "2026-12-22T02:42:49+08:00",
-    "debate": "2026-12-22T03:21:53+08:00"
+    "trend_strength": "2026-12-22T04:01:00+08:00",
+    "debate": "2026-12-22T04:38:40+08:00"
    },
    "invalidation": [
     "最新主快照/引擎超过 freshness 门槛",
@@ -236,10 +312,10 @@
     "trend_strength=covered"
    ],
    "data_ts": {
-    "engine_v5": "2026-12-22T02:38:30+08:00",
+    "engine_v5": "2026-12-22T03:57:06+08:00",
     "multidim": "2026-12-21T16:41:04+08:00",
-    "trend_strength": "2026-12-22T02:42:49+08:00",
-    "debate": "2026-12-22T03:21:53+08:00"
+    "trend_strength": "2026-12-22T04:01:00+08:00",
+    "debate": "2026-12-22T04:38:40+08:00"
    },
    "invalidation": [
     "最新主快照/引擎超过 freshness 门槛",
@@ -272,10 +348,10 @@
     "engine_v5=79.1"
    ],
    "data_ts": {
-    "engine_v5": "2026-12-22T02:38:30+08:00",
+    "engine_v5": "2026-12-22T03:57:06+08:00",
     "multidim": "2026-12-21T16:41:04+08:00",
-    "trend_strength": "2026-12-22T02:42:49+08:00",
-    "debate": "2026-12-22T03:21:53+08:00"
+    "trend_strength": "2026-12-22T04:01:00+08:00",
+    "debate": "2026-12-22T04:38:40+08:00"
    },
    "invalidation": [
     "最新主快照/引擎超过 freshness 门槛",
@@ -308,10 +384,10 @@
     "engine_v5=78.4"
    ],
    "data_ts": {
-    "engine_v5": "2026-12-22T02:38:30+08:00",
+    "engine_v5": "2026-12-22T03:57:06+08:00",
     "multidim": "2026-12-21T16:41:04+08:00",
-    "trend_strength": "2026-12-22T02:42:49+08:00",
-    "debate": "2026-12-22T03:21:53+08:00"
+    "trend_strength": "2026-12-22T04:01:00+08:00",
+    "debate": "2026-12-22T04:38:40+08:00"
    },
    "invalidation": [
     "最新主快照/引擎超过 freshness 门槛",
@@ -344,10 +420,10 @@
     "engine_v5=77.9"
    ],
    "data_ts": {
-    "engine_v5": "2026-12-22T02:38:30+08:00",
+    "engine_v5": "2026-12-22T03:57:06+08:00",
     "multidim": "2026-12-21T16:41:04+08:00",
-    "trend_strength": "2026-12-22T02:42:49+08:00",
-    "debate": "2026-12-22T03:21:53+08:00"
+    "trend_strength": "2026-12-22T04:01:00+08:00",
+    "debate": "2026-12-22T04:38:40+08:00"
    },
    "invalidation": [
     "最新主快照/引擎超过 freshness 门槛",
@@ -380,10 +456,10 @@
     "engine_v5=77.9"
    ],
    "data_ts": {
-    "engine_v5": "2026-12-22T02:38:30+08:00",
+    "engine_v5": "2026-12-22T03:57:06+08:00",
     "multidim": "2026-12-21T16:41:04+08:00",
-    "trend_strength": "2026-12-22T02:42:49+08:00",
-    "debate": "2026-12-22T03:21:53+08:00"
+    "trend_strength": "2026-12-22T04:01:00+08:00",
+    "debate": "2026-12-22T04:38:40+08:00"
    },
    "invalidation": [
     "最新主快照/引擎超过 freshness 门槛",
@@ -416,10 +492,10 @@
     "engine_v5=77.7"
    ],
    "data_ts": {
-    "engine_v5": "2026-12-22T02:38:30+08:00",
+    "engine_v5": "2026-12-22T03:57:06+08:00",
     "multidim": "2026-12-21T16:41:04+08:00",
-    "trend_strength": "2026-12-22T02:42:49+08:00",
-    "debate": "2026-12-22T03:21:53+08:00"
+    "trend_strength": "2026-12-22T04:01:00+08:00",
+    "debate": "2026-12-22T04:38:40+08:00"
    },
    "invalidation": [
     "最新主快照/引擎超过 freshness 门槛",
@@ -452,46 +528,10 @@
     "engine_v5=76.6"
    ],
    "data_ts": {
-    "engine_v5": "2026-12-22T02:38:30+08:00",
+    "engine_v5": "2026-12-22T03:57:06+08:00",
     "multidim": "2026-12-21T16:41:04+08:00",
-    "trend_strength": "2026-12-22T02:42:49+08:00",
-    "debate": "2026-12-22T03:21:53+08:00"
-   },
-   "invalidation": [
-    "最新主快照/引擎超过 freshness 门槛",
-    "开盘跳空超过预设波动区间",
-    "资金/趋势/红队反转"
-   ]
-  },
-  {
-   "code": "002182",
-   "name": "",
-   "score": 61.4,
-   "model_probability": null,
-   "probability_status": "uncalibrated",
-   "forecast_horizon": "next_trading_day",
-   "predicted_direction": "unknown",
-   "expected_return_range": null,
-   "ma20": 9.4995,
-   "ma60": 10.2473,
-   "ma120": 11.2813,
-   "ma252": 13.9588,
-   "history_days": 719,
-   "history_last_date": "2026-12-21",
-   "data_quality": "sufficient",
-   "supporting_engines": [
-    "engine_v5"
-   ],
-   "contradicting_engines": [],
-   "action": "watch",
-   "evidence": [
-    "engine_v5=75.4"
-   ],
-   "data_ts": {
-    "engine_v5": "2026-12-22T02:38:30+08:00",
-    "multidim": "2026-12-21T16:41:04+08:00",
-    "trend_strength": "2026-12-22T02:42:49+08:00",
-    "debate": "2026-12-22T03:21:53+08:00"
+    "trend_strength": "2026-12-22T04:01:00+08:00",
+    "debate": "2026-12-22T04:38:40+08:00"
    },
    "invalidation": [
     "最新主快照/引擎超过 freshness 门槛",
@@ -528,11 +568,11 @@
   "latest_ts": "2026-12-22T00:51:31.739020+08:00",
   "market_now_ts": "2026-12-22T00:52:29+08:00",
   "global_ts": "2026-12-22T00:55:22+08:00",
-  "engine_ts": "2026-12-22T02:38:30+08:00",
-  "trend_ts": "2026-12-22T02:42:49+08:00",
-  "debate_ts": "2026-12-22T03:21:53+08:00",
+  "engine_ts": "2026-12-22T03:57:06+08:00",
+  "trend_ts": "2026-12-22T04:01:00+08:00",
+  "debate_ts": "2026-12-22T04:38:40+08:00",
   "cycle_deep_ts": null,
-  "manifest_ts": "2026-12-22T02:02:20+08:00"
+  "manifest_ts": "2026-12-22T03:22:26+08:00"
  },
  "meta": {
   "today": "today_action 只有在 market_snapshot 与 engines 均 fresh 时才允许 candidate；否则强制 watch_stale_data",
