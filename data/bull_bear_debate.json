@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-21T17:00:22+08:00",
+ "ts": "2026-12-22T02:02:00+08:00",
  "engine": "bull_bear_debate.py",
  "origin": "架构借鉴 guangxiangdebizi/TradingAgents-MCPmode (MIT): 多智能体分工 + 看涨/看跌辩论 + 三层风控; 裁剪为 3 角色最小闭环 (token 成本约束)",
  "n_debated": 15,
@@ -149,7 +149,7 @@
      "bars": 851,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2026-12-21T15:11:02+08:00",
+     "source_ts": "2026-12-21T20:25:29+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
@@ -320,7 +320,7 @@
      "bars": 851,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2026-12-21T15:11:02+08:00",
+     "source_ts": "2026-12-21T20:25:29+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
@@ -329,7 +329,7 @@
        "CapitalFlowConsistency",
        "InZTPool"
       ],
-      "industry_from": "unknown"
+      "industry_from": "N/A"
      }
     },
     "factor_lab_negative": [
@@ -483,7 +483,7 @@
      "bars": 170,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2026-12-21T15:11:02+08:00",
+     "source_ts": "2026-12-21T20:25:29+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
@@ -646,7 +646,7 @@
      "bars": 170,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2026-12-21T15:11:02+08:00",
+     "source_ts": "2026-12-21T20:25:29+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
@@ -655,7 +655,7 @@
        "CapitalFlowConsistency",
        "InZTPool"
       ],
-      "industry_from": "N/A"
+      "industry_from": "unknown"
      }
     },
     "factor_lab_negative": [
@@ -809,7 +809,7 @@
      "bars": 719,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2026-12-21T15:11:02+08:00",
+     "source_ts": "2026-12-21T20:25:29+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
@@ -972,7 +972,7 @@
      "bars": 852,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2026-12-21T15:11:02+08:00",
+     "source_ts": "2026-12-21T20:25:29+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
@@ -1135,7 +1135,7 @@
      "bars": 170,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2026-12-21T15:11:02+08:00",
+     "source_ts": "2026-12-21T20:25:29+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
@@ -1299,7 +1299,7 @@
      "bars": 170,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2026-12-21T15:11:02+08:00",
+     "source_ts": "2026-12-21T20:25:29+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
@@ -1480,170 +1480,7 @@
      "bars": 719,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2026-12-21T15:11:02+08:00",
-     "data_provenance": {
-      "technical": "indicators_ext (17 指标)",
-      "external": "collect_all_sources/all_sources.json",
-      "resonance_new": [
-       "SectorResonance",
-       "CapitalFlowConsistency",
-       "InZTPool"
-      ],
-      "industry_from": "unknown"
-     }
-    },
-    "factor_lab_negative": [
-     "breakout_60",
-     "new_high_20",
-     "gap_up",
-     "rsi_overbought"
-    ]
-   }
-  },
-  {
-   "code": "002935",
-   "bull": {
-    "stance": "bull",
-    "case": "engine_v5 共振分 75.2 (强)",
-    "n_evidence": 1
-   },
-   "bear": {
-    "stance": "bear",
-    "case": "本地数据未检出显式看空信号, 但这不等于无风险 (样本外失效/未覆盖维度仍可能存在)",
-    "n_evidence": 1
-   },
-   "risk": {
-    "stance": "risk",
-    "verdict": "观察",
-    "final_score": 55.0,
-    "reasons": [
-     "engine_v5 共振 75.2"
-    ]
-   },
-   "evidence_raw": {
-    "code": "002935",
-    "engine_v5": {
-     "score": 75.2,
-     "raw": 0.5035,
-     "resonance": 1.0,
-     "bull": 13,
-     "bear": 1,
-     "neutral": 3,
-     "familyBull": 5,
-     "familyBear": 0,
-     "familyNeutral": 0,
-     "votes": [
-      {
-       "indicator": "SuperTrend",
-       "vote": 1,
-       "strength": 0.9,
-       "why": "趋势多头, 线值 13.00"
-      },
-      {
-       "indicator": "MA5/MA20",
-       "vote": 1,
-       "strength": 1,
-       "why": "MA5=14.37 MA20=13.66 偏离+5.22%"
-      },
-      {
-       "indicator": "RSI",
-       "vote": 0,
-       "strength": 0.2,
-       "why": "RSI=61.48 中性"
-      },
-      {
-       "indicator": "MACD",
-       "vote": 1,
-       "strength": 1,
-       "why": "DIF=+0.130 前值+0.042 走强"
-      },
-      {
-       "indicator": "KDJ(RSV)",
-       "vote": 1,
-       "strength": 0.799,
-       "why": "RSV=89.9 (9日)"
-      },
-      {
-       "indicator": "BOLL/Keltner",
-       "vote": 1,
-       "strength": 0.866,
-       "why": "带内位置 93% (中轨13.99)"
-      },
-      {
-       "indicator": "Donchian20",
-       "vote": 0,
-       "strength": 0.078,
-       "why": "距20日高 -1.24% (追突破无正edge, 不给正票)"
-      },
-      {
-       "indicator": "CMO",
-       "vote": 1,
-       "strength": 0.677,
-       "why": "CMO=33.86"
-      },
-      {
-       "indicator": "Vortex",
-       "vote": 1,
-       "strength": 1,
-       "why": "VI+=1.1257 VI-=0.8197"
-      },
-      {
-       "indicator": "UltimateOsc",
-       "vote": 1,
-       "strength": 0.4,
-       "why": "UO=60.52"
-      },
-      {
-       "indicator": "Choppiness",
-       "vote": 0,
-       "strength": 0.1,
-       "why": "CHOP=50.08 震荡市, 不追趋势信号"
-      },
-      {
-       "indicator": "HullMA",
-       "vote": 1,
-       "strength": 1,
-       "why": "HMA=14.03 价格上方"
-      },
-      {
-       "indicator": "ElderForce",
-       "vote": 1,
-       "strength": 0.159,
-       "why": "EF=18865"
-      },
-      {
-       "indicator": "ConnorsRSI",
-       "vote": -1,
-       "strength": 0.01,
-       "why": "CRSI=80.21 极度超买"
-      },
-      {
-       "indicator": "A/D Line",
-       "vote": 1,
-       "strength": 0.312,
-       "why": "10日累积 +197716"
-      },
-      {
-       "indicator": "Pivot",
-       "vote": 1,
-       "strength": 0.4,
-       "why": "价格在枢轴 14.98 上方, 支撑 14.81"
-      },
-      {
-       "indicator": "VWMA",
-       "vote": 1,
-       "strength": 1,
-       "why": "VWMA=13.97 (量均价)"
-      }
-     ],
-     "missing_weight_keys": [],
-     "code": "sz002935",
-     "date": "2026-12-21",
-     "price": 15.1,
-     "bars": 170,
-     "data_age_days": 0,
-     "data_fresh": true,
-     "source_ts": "2026-12-21T15:11:02+08:00",
+     "source_ts": "2026-12-21T20:25:29+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
@@ -1806,7 +1643,7 @@
      "bars": 170,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2026-12-21T15:11:02+08:00",
+     "source_ts": "2026-12-21T20:25:29+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
@@ -1977,7 +1814,7 @@
      "bars": 851,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2026-12-21T15:11:02+08:00",
+     "source_ts": "2026-12-21T20:25:29+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
@@ -2001,7 +1838,7 @@
    "code": "002045",
    "bull": {
     "stance": "bull",
-    "case": "engine_v5 共振分 74.8 (强); 次日炸板率 7.34% (低于 22% 回避线)",
+    "case": "engine_v5 共振分 74.8 (强); 次日炸板率 7.35% (低于 22% 回避线)",
     "n_evidence": 2
    },
    "bear": {
@@ -2137,7 +1974,7 @@
        "indicator": "SectorResonance",
        "vote": 0,
        "strength": 0.1,
-       "why": "板块[] 当日 +1.84% 中性"
+       "why": "板块[] 当日 +1.77% 中性"
       },
       {
        "indicator": "InZTPool",
@@ -2163,7 +2000,7 @@
      "bars": 851,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2026-12-21T15:11:02+08:00",
+     "source_ts": "2026-12-21T20:25:29+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
@@ -2191,17 +2028,17 @@
      "seal_strength": 1.023,
      "vol_ratio": 3.55,
      "prior_gain_5d": 50.51,
-     "p_zt_next": 34.37,
-     "p_zhaban_next": 7.34,
+     "p_zt_next": 34.36,
+     "p_zhaban_next": 7.35,
      "exp_ret_next": 2.57,
-     "base_p": 57.28,
-     "n_samples": 2671,
+     "base_p": 57.27,
+     "n_samples": 2670,
      "adj_factor": 0.6,
      "verdict": "观察",
      "score": 19.7,
      "reasons": [
-      "4连板基准次日涨停率 57.28% (n=2671)",
-      "因子调整: seal_strength=一字/满封(zt_next=17.4%,n=173688), vol_ratio=3-6(zt_next=14.99%,n=31446), prior_gain=>40%(zt_next=9.13%,n=6415) → ×0.60",
+      "4连板基准次日涨停率 57.27% (n=2670)",
+      "因子调整: seal_strength=一字/满封(zt_next=17.4%,n=173536), vol_ratio=3-6(zt_next=14.99%,n=31441), prior_gain=>40%(zt_next=9.2%,n=6367) → ×0.60",
       "封板强度 1.02, 量比 3.6, 近5日涨幅 +50.5%",
       "近5日已涨 51%, 追高风险",
       "逐笔全天主动卖占优 -23.6% (封板靠挂单, 炸板风险高)",
@@ -2215,28 +2052,28 @@
         "factor": "seal_strength",
         "bucket": "一字/满封",
         "layer_rate": 17.4,
-        "layer_n": 173688,
+        "layer_n": 173536,
         "ratio_to_base": 0.304,
-        "delta_to_base_pct": -39.88,
-        "delta_pct_of_total": 174.1
+        "delta_to_base_pct": -39.87,
+        "delta_pct_of_total": 174.0
        },
        {
         "factor": "vol_ratio",
         "bucket": "3-6",
         "layer_rate": 14.99,
-        "layer_n": 31446,
+        "layer_n": 31441,
         "ratio_to_base": 0.262,
-        "delta_to_base_pct": -42.29,
-        "delta_pct_of_total": 184.6
+        "delta_to_base_pct": -42.28,
+        "delta_pct_of_total": 184.5
        },
        {
         "factor": "prior_gain",
         "bucket": ">40%",
-        "layer_rate": 9.13,
-        "layer_n": 6415,
-        "ratio_to_base": 0.159,
-        "delta_to_base_pct": -48.15,
-        "delta_pct_of_total": 210.2
+        "layer_rate": 9.2,
+        "layer_n": 6367,
+        "ratio_to_base": 0.161,
+        "delta_to_base_pct": -48.07,
+        "delta_pct_of_total": 209.8
        }
       ],
       "note": "各因子 delta = base_p*(ratio-1); 几何平均近似, 高阶交叉未拆分"
@@ -2396,7 +2233,7 @@
      "bars": 851,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2026-12-21T15:11:02+08:00",
+     "source_ts": "2026-12-21T20:25:29+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
@@ -2560,7 +2397,7 @@
      "bars": 719,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2026-12-21T15:11:02+08:00",
+     "source_ts": "2026-12-21T20:25:29+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
@@ -2589,6 +2426,169 @@
      "window": 20,
      "close": 10.88,
      "code": "sz000837"
+    },
+    "factor_lab_negative": [
+     "breakout_60",
+     "new_high_20",
+     "gap_up",
+     "rsi_overbought"
+    ]
+   }
+  },
+  {
+   "code": "001317",
+   "bull": {
+    "stance": "bull",
+    "case": "engine_v5 共振分 74.5 (强)",
+    "n_evidence": 1
+   },
+   "bear": {
+    "stance": "bear",
+    "case": "本地数据未检出显式看空信号, 但这不等于无风险 (样本外失效/未覆盖维度仍可能存在)",
+    "n_evidence": 1
+   },
+   "risk": {
+    "stance": "risk",
+    "verdict": "观察",
+    "final_score": 54.9,
+    "reasons": [
+     "engine_v5 共振 74.5"
+    ]
+   },
+   "evidence_raw": {
+    "code": "001317",
+    "engine_v5": {
+     "score": 74.5,
+     "raw": 0.4909,
+     "resonance": 1.0,
+     "bull": 13,
+     "bear": 2,
+     "neutral": 2,
+     "familyBull": 5,
+     "familyBear": 0,
+     "familyNeutral": 0,
+     "votes": [
+      {
+       "indicator": "SuperTrend",
+       "vote": 1,
+       "strength": 0.9,
+       "why": "趋势多头, 线值 38.14"
+      },
+      {
+       "indicator": "MA5/MA20",
+       "vote": 1,
+       "strength": 1,
+       "why": "MA5=41.48 MA20=38.66 偏离+7.29%"
+      },
+      {
+       "indicator": "RSI",
+       "vote": 0,
+       "strength": 0.2,
+       "why": "RSI=61.51 中性"
+      },
+      {
+       "indicator": "MACD",
+       "vote": -1,
+       "strength": 0.566,
+       "why": "DIF=-0.483 前值-1.113 走强"
+      },
+      {
+       "indicator": "KDJ(RSV)",
+       "vote": 1,
+       "strength": 0.653,
+       "why": "RSV=82.6 (9日)"
+      },
+      {
+       "indicator": "BOLL/Keltner",
+       "vote": 1,
+       "strength": 1,
+       "why": "带内位置 105% (中轨40.44)"
+      },
+      {
+       "indicator": "Donchian20",
+       "vote": 0,
+       "strength": 0.27,
+       "why": "距20日高 -4.32% (追突破无正edge, 不给正票)"
+      },
+      {
+       "indicator": "CMO",
+       "vote": 1,
+       "strength": 0.757,
+       "why": "CMO=37.85"
+      },
+      {
+       "indicator": "Vortex",
+       "vote": 1,
+       "strength": 1,
+       "why": "VI+=1.1347 VI-=0.7589"
+      },
+      {
+       "indicator": "UltimateOsc",
+       "vote": 1,
+       "strength": 0.4,
+       "why": "UO=65.64"
+      },
+      {
+       "indicator": "Choppiness",
+       "vote": 1,
+       "strength": 0.27,
+       "why": "CHOP=36.49 趋势市, 顺势"
+      },
+      {
+       "indicator": "HullMA",
+       "vote": 1,
+       "strength": 1,
+       "why": "HMA=40.15 价格上方"
+      },
+      {
+       "indicator": "ElderForce",
+       "vote": 1,
+       "strength": 0.534,
+       "why": "EF=114792"
+      },
+      {
+       "indicator": "ConnorsRSI",
+       "vote": -1,
+       "strength": 0.203,
+       "why": "CRSI=84.07 极度超买"
+      },
+      {
+       "indicator": "A/D Line",
+       "vote": 1,
+       "strength": 0.206,
+       "why": "10日累积 +227882"
+      },
+      {
+       "indicator": "Pivot",
+       "vote": 1,
+       "strength": 0.4,
+       "why": "价格在枢轴 46.22 上方, 支撑 44.02"
+      },
+      {
+       "indicator": "VWMA",
+       "vote": 1,
+       "strength": 1,
+       "why": "VWMA=39.89 (量均价)"
+      }
+     ],
+     "missing_weight_keys": [],
+     "code": "sz001317",
+     "date": "2026-12-21",
+     "price": 46.34,
+     "bars": 719,
+     "data_age_days": 0,
+     "data_fresh": true,
+     "source_ts": "2026-12-21T20:25:29+08:00",
+     "data_provenance": {
+      "technical": "indicators_ext (17 指标)",
+      "external": "collect_all_sources/all_sources.json",
+      "resonance_new": [
+       "SectorResonance",
+       "CapitalFlowConsistency",
+       "InZTPool"
+      ],
+      "industry_from": "unknown"
+     }
     },
     "factor_lab_negative": [
      "breakout_60",
