@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-22T23:18:45+08:00",
+ "ts": "2026-12-23T05:48:55+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
- "n_input": 374,
- "n_transmissions": 4,
+ "n_input": 371,
+ "n_transmissions": 2,
  "n_rules": 16,
  "rules": [
   {
@@ -79,23 +79,59 @@
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
  "transmissions": [
   {
-   "title": "财联社12月22日电，也门胡塞武装称袭击了沙特吉赞一处军事基地。",
-   "source": "财联社电报",
-   "time": "2026-12-22T23:18:28+08:00",
-   "url": "https://www.cls.cn/detail/2569459",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
+   "title": "流感季又到了，家里有老人和孩子，应该如何制定不同人群的防护策略？",
+   "source": "知乎热榜",
+   "time": "2026-12-23T05:25:22+08:00",
+   "url": "https://www.zhihu.com/question/2118465902039545688",
+   "transmission_id": "epidemic",
+   "label": "疫情",
    "direct_bear": [],
    "direct_bull": [
     {
-     "sector": "军工",
+     "sector": "医药",
      "stocks": [
-      "603712"
+      "688137",
+      "688278",
+      "688806",
+      "300633",
+      "002030",
+      "688253",
+      "300760",
+      "920344",
+      "603087",
+      "600713"
+     ]
+    },
+    {
+     "sector": "医疗器械",
+     "stocks": [
+      "688139"
+     ]
+    },
+    {
+     "sector": "疫苗",
+     "stocks": [
+      "920575",
+      "301207",
+      "688276",
+      "300142",
+      "300841",
+      "300122",
+      "002007",
+      "300601",
+      "688739",
+      "688185"
      ]
     }
    ],
    "inverse_bull": [],
    "inverse_bear": [
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000796"
+     ]
+    },
     {
      "sector": "航空",
      "stocks": [
@@ -112,9 +148,12 @@
      ]
     },
     {
-     "sector": "旅游",
+     "sector": "餐饮",
      "stocks": [
-      "000796"
+      "000721",
+      "002186",
+      "605108",
+      "002306"
      ]
     }
    ],
@@ -123,112 +162,14 @@
     "status": "insufficient",
     "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
     "trade_date": "2026-12-22",
-    "event_date": "2026-12-22",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "美银：混乱的地缘政治局势增加油价波动风险",
-   "source": "财联社电报",
-   "time": "2026-12-22T23:18:28+08:00",
-   "url": "https://www.cls.cn/detail/2569456",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "军工",
-     "stocks": [
-      "603712"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空",
-     "stocks": [
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945",
-      "600029",
-      "603885",
-      "600115",
-      "002928",
-      "600009"
-     ]
-    },
-    {
-     "sector": "旅游",
-     "stocks": [
-      "000796"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-22",
-    "event_date": "2026-12-22",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "财联社12月22日电，美国参议院小组委员会据悉要求美国国防部长赫格塞思于1月12日就伊朗战争作证。",
-   "source": "财联社电报",
-   "time": "2026-12-22T23:18:28+08:00",
-   "url": "https://www.cls.cn/detail/2569445",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "军工",
-     "stocks": [
-      "603712"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空",
-     "stocks": [
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945",
-      "600029",
-      "603885",
-      "600115",
-      "002928",
-      "600009"
-     ]
-    },
-    {
-     "sector": "旅游",
-     "stocks": [
-      "000796"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-22",
-    "event_date": "2026-12-22",
+    "event_date": "2026-12-23",
     "matched_codes": []
    }
   },
   {
    "title": "假扮弱势群体、编造冲突剧情，五类短视频虚假人设乱象被整治",
    "source": "澎湃新闻",
-   "time": "2026-12-22T23:18:36+08:00",
+   "time": "2026-12-23T05:48:50+08:00",
    "url": "https://www.thepaper.cn/newsDetail_forward_34758899",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
@@ -270,7 +211,7 @@
     "status": "insufficient",
     "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
     "trade_date": "2026-12-22",
-    "event_date": "2026-12-22",
+    "event_date": "2026-12-23",
     "matched_codes": []
    }
   }
