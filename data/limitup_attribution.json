@@ -1,41 +1,42 @@
 {
- "ts": "2026-12-22T16:29:28+08:00",
+ "ts": "2026-12-22T17:51:00+08:00",
  "engine": "limitup_attribution v1 (涨停归因)",
  "date": "20261222",
- "n_zt": 29,
+ "n_zt": 32,
  "aggregate": {
-  "n_zt": 29,
+  "n_zt": 32,
   "by_seal_bucket": {
-   "auction": 3,
-   "early": 18,
-   "mid_am": 3,
-   "early_pm": 5
+   "auction": 4,
+   "early": 17,
+   "mid_am": 4,
+   "early_pm": 5,
+   "late": 2
   },
   "by_lianban": {
+   "2": 10,
    "4": 1,
-   "2": 8,
    "3": 1,
-   "1": 19
+   "1": 20
   },
   "by_industry": {
    "汽车零部": 6,
-   "通用设备": 2,
+   "农化制品": 3,
    "休闲食品": 2,
    "调味发酵": 2,
-   "农化制品": 2,
    "房地产开": 1,
    "装修装饰": 1,
    "计算机设": 1,
    "房地产服": 1,
-   "旅游及景": 1
+   "旅游及景": 1,
+   "化学制药": 1
   },
   "by_price_band": {
    "lt10": 12,
-   "b10_22": 11,
-   "b22_30": 3,
+   "b10_22": 13,
+   "b22_30": 4,
    "ge30": 3
   },
-  "low_price_lt22_pct": 79.3
+  "low_price_lt22_pct": 78.1
  },
  "dims": [
   "连板高度",
@@ -47,6 +48,35 @@
  ],
  "caveat": "归因基于规则与可得字段, 非涨停真实原因披露; Research reference only",
  "items": [
+  {
+   "code": "603360",
+   "name": "百傲化学",
+   "price": 13.13,
+   "chg_pct": -100.0,
+   "industry": "农化制品",
+   "lianban": 2,
+   "lianban_label": "2 连板",
+   "seal_time": "0",
+   "seal_bucket": "auction",
+   "seal_label": "竞价抢筹",
+   "seal_strength": null,
+   "vol_ratio": null,
+   "prior_gain_5d": null,
+   "p_zt_next": null,
+   "p_zhaban_next": null,
+   "verdict": null,
+   "score": null,
+   "peers_same_industry": 3,
+   "tags": [
+    "2 连板",
+    "竞价抢筹",
+    "板块共振"
+   ],
+   "reasons": [
+    "09:25 竞价即封, 隔夜资金抢筹意愿最强",
+    "同行业 农化制品 今日 3 只涨停 (板块共振)"
+   ]
+  },
   {
    "code": "000573",
    "name": "粤宏远Ａ",
@@ -147,7 +177,7 @@
    "reasons": [
     "09:25 竞价即封, 隔夜资金抢筹意愿最强",
     "行业 计算机设 独家涨停 (个股逻辑为主)",
-    "题材: 机器人视觉+无人机光学+股份回购",
+    "题材: 机器人视觉+无人机光学+AR/VR镜头+股份回购",
     "命中当日热点: 机器人"
    ]
   },
@@ -302,16 +332,18 @@
    "p_zhaban_next": null,
    "verdict": null,
    "score": null,
-   "peers_same_industry": 2,
+   "peers_same_industry": 1,
    "tags": [
     "首板",
     "早盘强势",
+    "独家涨停",
     "有题材",
     "热点命中"
    ],
    "reasons": [
     "首板, 新题材或资金试盘",
     "早盘快速封板, 资金坚决",
+    "行业 通用设备 独家涨停 (个股逻辑为主)",
     "题材: 人形机器人+液冷+精密结构件",
     "命中当日热点: 机器人"
    ]
@@ -351,14 +383,14 @@
    ]
   },
   {
-   "code": "603955",
-   "name": "灵动股份",
-   "price": 35.77,
-   "chg_pct": 9.99,
-   "industry": "基础建设",
-   "lianban": 2,
-   "lianban_label": "2 连板",
-   "seal_time": "93714",
+   "code": "003026",
+   "name": "中晶科技",
+   "price": 29.02,
+   "chg_pct": 10.01,
+   "industry": "半导体",
+   "lianban": 1,
+   "lianban_label": "首板",
+   "seal_time": "93648",
    "seal_bucket": "early",
    "seal_label": "早盘强势",
    "seal_strength": null,
@@ -370,17 +402,18 @@
    "score": null,
    "peers_same_industry": 1,
    "tags": [
-    "2 连板",
+    "首板",
     "早盘强势",
     "独家涨停",
     "有题材",
     "热点命中"
    ],
    "reasons": [
+    "首板, 新题材或资金试盘",
     "早盘快速封板, 资金坚决",
-    "行业 基础建设 独家涨停 (个股逻辑为主)",
-    "题材: 羽毛球机器人+宠物经济+文旅+证券简称变更",
-    "命中当日热点: 机器人"
+    "行业 半导体 独家涨停 (个股逻辑为主)",
+    "题材: 半导体硅片+8英寸硅片+三季报增长",
+    "命中当日热点: 半导体"
    ]
   },
   {
@@ -551,38 +584,6 @@
    ]
   },
   {
-   "code": "002931",
-   "name": "锋龙股份",
-   "price": 57.35,
-   "chg_pct": 9.99,
-   "industry": "通用设备",
-   "lianban": 1,
-   "lianban_label": "首板",
-   "seal_time": "95703",
-   "seal_bucket": "early",
-   "seal_label": "早盘强势",
-   "seal_strength": null,
-   "vol_ratio": null,
-   "prior_gain_5d": null,
-   "p_zt_next": null,
-   "p_zhaban_next": null,
-   "verdict": null,
-   "score": null,
-   "peers_same_industry": 2,
-   "tags": [
-    "首板",
-    "早盘强势",
-    "有题材",
-    "热点命中"
-   ],
-   "reasons": [
-    "首板, 新题材或资金试盘",
-    "早盘快速封板, 资金坚决",
-    "题材: 人形机器人+机器人零部件+优必选",
-    "命中当日热点: 机器人"
-   ]
-  },
-  {
    "code": "603719",
    "name": "良品铺子",
    "price": 10.13,
@@ -744,6 +745,37 @@
    ]
   },
   {
+   "code": "603069",
+   "name": "海汽集团",
+   "price": 13.37,
+   "chg_pct": 10.04,
+   "industry": "铁路公路",
+   "lianban": 1,
+   "lianban_label": "首板",
+   "seal_time": "103918",
+   "seal_bucket": "mid_am",
+   "seal_label": "上午中段",
+   "seal_strength": null,
+   "vol_ratio": null,
+   "prior_gain_5d": null,
+   "p_zt_next": null,
+   "p_zhaban_next": null,
+   "verdict": null,
+   "score": null,
+   "peers_same_industry": 1,
+   "tags": [
+    "首板",
+    "上午中段",
+    "独家涨停",
+    "有题材"
+   ],
+   "reasons": [
+    "首板, 新题材或资金试盘",
+    "行业 铁路公路 独家涨停 (个股逻辑为主)",
+    "题材: 海南自贸区+免税重组+道路客运"
+   ]
+  },
+  {
    "code": "603696",
    "name": "安记食品",
    "price": 13.76,
@@ -764,10 +796,12 @@
    "peers_same_industry": 2,
    "tags": [
     "首板",
-    "上午中段"
+    "上午中段",
+    "有题材"
    ],
    "reasons": [
-    "首板, 新题材或资金试盘"
+    "首板, 新题材或资金试盘",
+    "题材: 复合调味品+沙县小吃+对台贸易"
    ]
   },
   {
@@ -788,13 +822,16 @@
    "p_zhaban_next": 8.52,
    "verdict": "观察",
    "score": 15.1,
-   "peers_same_industry": 2,
+   "peers_same_industry": 3,
    "tags": [
     "2 连板",
-    "上午中段"
+    "上午中段",
+    "板块共振",
+    "有题材"
    ],
    "reasons": [
-    "数据不足, 仅有时点与连板信息"
+    "同行业 农化制品 今日 3 只涨停 (板块共振)",
+    "题材: 吡啶碱+百草枯+合成生物+“羊”字辈"
    ]
   },
   {
@@ -819,10 +856,14 @@
    "tags": [
     "2 连板",
     "上午中段",
-    "独家涨停"
+    "独家涨停",
+    "有题材",
+    "热点命中"
    ],
    "reasons": [
-    "行业 燃气Ⅱ 独家涨停 (个股逻辑为主)"
+    "行业 燃气Ⅱ 独家涨停 (个股逻辑为主)",
+    "题材: 人形机器人+滚珠丝杠+燃气主业聚焦",
+    "命中当日热点: 机器人"
    ]
   },
   {
@@ -843,13 +884,49 @@
    "p_zhaban_next": null,
    "verdict": null,
    "score": null,
-   "peers_same_industry": 2,
+   "peers_same_industry": 3,
    "tags": [
     "首板",
-    "午后早段"
+    "午后早段",
+    "板块共振",
+    "有题材"
    ],
    "reasons": [
-    "首板, 新题材或资金试盘"
+    "首板, 新题材或资金试盘",
+    "同行业 农化制品 今日 3 只涨停 (板块共振)",
+    "题材: 复合肥+新疆项目+国企改革"
+   ]
+  },
+  {
+   "code": "001325",
+   "name": "元创股份",
+   "price": 39.45,
+   "chg_pct": 10.01,
+   "industry": "橡胶",
+   "lianban": 2,
+   "lianban_label": "2 连板",
+   "seal_time": "130636",
+   "seal_bucket": "early_pm",
+   "seal_label": "午后早段",
+   "seal_strength": 1.022,
+   "vol_ratio": 6.18,
+   "prior_gain_5d": 20.27,
+   "p_zt_next": 20.26,
+   "p_zhaban_next": 8.52,
+   "verdict": "观察",
+   "score": 15.1,
+   "peers_same_industry": 1,
+   "tags": [
+    "2 连板",
+    "午后早段",
+    "放量",
+    "独家涨停",
+    "有题材"
+   ],
+   "reasons": [
+    "量比 6.18 (放量突破)",
+    "行业 橡胶 独家涨停 (个股逻辑为主)",
+    "题材: 橡胶履带+农业机械+工程机械"
    ]
   },
   {
@@ -875,12 +952,16 @@
     "首板",
     "午后早段",
     "低位启动",
-    "独家涨停"
+    "独家涨停",
+    "有题材",
+    "热点命中"
    ],
    "reasons": [
     "首板, 新题材或资金试盘",
     "近5日仅涨 3.9% (低位启动)",
-    "行业 IT服务Ⅱ 独家涨停 (个股逻辑为主)"
+    "行业 IT服务Ⅱ 独家涨停 (个股逻辑为主)",
+    "题材: 华为昇腾+存储设备集采+算力服务+网络安全",
+    "命中当日热点: 算力"
    ]
   },
   {
@@ -906,41 +987,16 @@
     "首板",
     "午后早段",
     "放量",
-    "板块共振"
+    "板块共振",
+    "有题材",
+    "热点命中"
    ],
    "reasons": [
     "首板, 新题材或资金试盘",
     "量比 2.23 (放量突破)",
-    "同行业 汽车零部 今日 6 只涨停 (板块共振)"
-   ]
-  },
-  {
-   "code": "000678",
-   "name": "襄阳轴承",
-   "price": 20.68,
-   "chg_pct": 10.0,
-   "industry": "汽车零部",
-   "lianban": 1,
-   "lianban_label": "首板",
-   "seal_time": "133351",
-   "seal_bucket": "early_pm",
-   "seal_label": "午后早段",
-   "seal_strength": null,
-   "vol_ratio": null,
-   "prior_gain_5d": null,
-   "p_zt_next": null,
-   "p_zhaban_next": null,
-   "verdict": null,
-   "score": null,
-   "peers_same_industry": 6,
-   "tags": [
-    "首板",
-    "午后早段",
-    "板块共振"
-   ],
-   "reasons": [
-    "首板, 新题材或资金试盘",
-    "同行业 汽车零部 今日 6 只涨停 (板块共振)"
+    "同行业 汽车零部 今日 6 只涨停 (板块共振)",
+    "题材: 人形机器人+华为昇腾+传动轴",
+    "命中当日热点: 机器人"
    ]
   },
   {
@@ -964,10 +1020,75 @@
    "peers_same_industry": 2,
    "tags": [
     "首板",
-    "午后早段"
+    "午后早段",
+    "有题材"
    ],
    "reasons": [
-    "首板, 新题材或资金试盘"
+    "首板, 新题材或资金试盘",
+    "题材: 大消费+复合调味品+烘焙食品"
+   ]
+  },
+  {
+   "code": "603196",
+   "name": "璞源材料",
+   "price": 16.39,
+   "chg_pct": 10.0,
+   "industry": "电池",
+   "lianban": 1,
+   "lianban_label": "首板",
+   "seal_time": "141422",
+   "seal_bucket": "late",
+   "seal_label": "尾盘偷袭",
+   "seal_strength": null,
+   "vol_ratio": null,
+   "prior_gain_5d": null,
+   "p_zt_next": null,
+   "p_zhaban_next": null,
+   "verdict": null,
+   "score": null,
+   "peers_same_industry": 1,
+   "tags": [
+    "首板",
+    "尾盘偷袭",
+    "独家涨停",
+    "有题材"
+   ],
+   "reasons": [
+    "首板, 新题材或资金试盘",
+    "尾盘偷袭封板, 资金谨慎或实力不足",
+    "行业 电池 独家涨停 (个股逻辑为主)",
+    "题材: 锂电池粘结剂+PAA粘结剂+产能扩张+服装"
+   ]
+  },
+  {
+   "code": "603293",
+   "name": "埃泰克",
+   "price": 33.96,
+   "chg_pct": 10.01,
+   "industry": "汽车零部",
+   "lianban": 2,
+   "lianban_label": "2 连板",
+   "seal_time": "143416",
+   "seal_bucket": "late",
+   "seal_label": "尾盘偷袭",
+   "seal_strength": null,
+   "vol_ratio": null,
+   "prior_gain_5d": null,
+   "p_zt_next": null,
+   "p_zhaban_next": null,
+   "verdict": null,
+   "score": null,
+   "peers_same_industry": 6,
+   "tags": [
+    "2 连板",
+    "尾盘偷袭",
+    "板块共振",
+    "有题材"
+   ],
+   "reasons": [
+    "尾盘偷袭封板, 资金谨慎或实力不足",
+    "同行业 汽车零部 今日 6 只涨停 (板块共振)",
+    "题材: 汽车电子+车身域控制器+智能驾驶"
    ]
   }
  ]
