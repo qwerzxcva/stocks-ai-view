@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-22T08:50:31+08:00",
+ "ts": "2026-12-22T16:49:11+08:00",
  "engine": "prediction_bundle.py",
- "snapshot_id": "2026-12-22T07:27:45+08:00",
+ "snapshot_id": "2026-12-22T15:27:47+08:00",
  "trading_date": "20261222",
  "pipeline_status": "partial",
  "group_status": {
-  "market_snapshot": "stale",
+  "market_snapshot": "fresh",
   "global_markets": "stale",
-  "hot_news": "fresh",
+  "hot_news": "stale",
   "picks": "stale",
   "engines": "stale",
   "review": "stale"
@@ -17,20 +17,20 @@
   "reason": "主快照或引擎数据未满足新鲜度门槛，只输出观察候选，不把旧数据写成今日买入信号。",
   "candidates": [
    {
-    "code": "000837",
+    "code": "000010",
     "name": "",
-    "score": 76.7,
+    "score": 79.6,
     "model_probability": null,
     "probability_status": "uncalibrated",
     "forecast_horizon": "next_trading_day",
     "predicted_direction": "up",
     "expected_return_range": null,
-    "ma20": 9.746,
-    "ma60": 9.507,
-    "ma120": 9.7752,
-    "ma252": 10.9234,
-    "history_days": 719,
-    "history_last_date": "2026-12-21",
+    "ma20": 1.014,
+    "ma60": 1.1535,
+    "ma120": 1.3902,
+    "ma252": 2.4236,
+    "history_days": 852,
+    "history_last_date": "2026-12-22",
     "data_quality": "sufficient",
     "supporting_engines": [
      "engine_v5",
@@ -39,14 +39,52 @@
     "contradicting_engines": [],
     "action": "watch_stale_data",
     "evidence": [
-     "engine_v5=74.6",
+     "engine_v5=79.3",
      "trend_strength=covered"
     ],
     "data_ts": {
-     "engine_v5": "2026-12-22T08:06:44+08:00",
+     "engine_v5": "2026-12-22T16:04:31+08:00",
      "multidim": "2026-12-21T16:41:04+08:00",
-     "trend_strength": "2026-12-22T08:11:09+08:00",
-     "debate": "2026-12-22T08:50:31+08:00"
+     "trend_strength": "2026-12-22T16:08:53+08:00",
+     "debate": "2026-12-22T16:48:31+08:00"
+    },
+    "invalidation": [
+     "最新主快照/引擎超过 freshness 门槛",
+     "开盘跳空超过预设波动区间",
+     "资金/趋势/红队反转"
+    ]
+   },
+   {
+    "code": "001220",
+    "name": "",
+    "score": 78.9,
+    "model_probability": null,
+    "probability_status": "uncalibrated",
+    "forecast_horizon": "next_trading_day",
+    "predicted_direction": "up",
+    "expected_return_range": null,
+    "ma20": 26.199,
+    "ma60": 27.44,
+    "ma120": 28.6595,
+    "ma252": null,
+    "history_days": 214,
+    "history_last_date": "2026-12-22",
+    "data_quality": "sufficient",
+    "supporting_engines": [
+     "engine_v5",
+     "trend_strength"
+    ],
+    "contradicting_engines": [],
+    "action": "watch_stale_data",
+    "evidence": [
+     "engine_v5=75.8",
+     "trend_strength=covered"
+    ],
+    "data_ts": {
+     "engine_v5": "2026-12-22T16:04:31+08:00",
+     "multidim": "2026-12-21T16:41:04+08:00",
+     "trend_strength": "2026-12-22T16:08:53+08:00",
+     "debate": "2026-12-22T16:48:31+08:00"
     },
     "invalidation": [
      "最新主快照/引擎超过 freshness 门槛",
@@ -58,20 +96,20 @@
  },
  "next_day_candidates": [
   {
-   "code": "000837",
+   "code": "000010",
    "name": "",
-   "score": 76.7,
+   "score": 79.6,
    "model_probability": null,
    "probability_status": "uncalibrated",
    "forecast_horizon": "next_trading_day",
    "predicted_direction": "up",
    "expected_return_range": null,
-   "ma20": 9.746,
-   "ma60": 9.507,
-   "ma120": 9.7752,
-   "ma252": 10.9234,
-   "history_days": 719,
-   "history_last_date": "2026-12-21",
+   "ma20": 1.014,
+   "ma60": 1.1535,
+   "ma120": 1.3902,
+   "ma252": 2.4236,
+   "history_days": 852,
+   "history_last_date": "2026-12-22",
    "data_quality": "sufficient",
    "supporting_engines": [
     "engine_v5",
@@ -80,14 +118,14 @@
    "contradicting_engines": [],
    "action": "watch_stale_data",
    "evidence": [
-    "engine_v5=74.6",
+    "engine_v5=79.3",
     "trend_strength=covered"
    ],
    "data_ts": {
-    "engine_v5": "2026-12-22T08:06:44+08:00",
+    "engine_v5": "2026-12-22T16:04:31+08:00",
     "multidim": "2026-12-21T16:41:04+08:00",
-    "trend_strength": "2026-12-22T08:11:09+08:00",
-    "debate": "2026-12-22T08:50:31+08:00"
+    "trend_strength": "2026-12-22T16:08:53+08:00",
+    "debate": "2026-12-22T16:48:31+08:00"
    },
    "invalidation": [
     "最新主快照/引擎超过 freshness 门槛",
@@ -96,36 +134,36 @@
    ]
   },
   {
-   "code": "000010",
+   "code": "001220",
    "name": "",
-   "score": 76.2,
+   "score": 78.9,
    "model_probability": null,
    "probability_status": "uncalibrated",
    "forecast_horizon": "next_trading_day",
    "predicted_direction": "up",
    "expected_return_range": null,
-   "ma20": 0.991,
-   "ma60": 1.1575,
-   "ma120": 1.393,
-   "ma252": 2.433,
-   "history_days": 851,
-   "history_last_date": "2026-12-21",
+   "ma20": 26.199,
+   "ma60": 27.44,
+   "ma120": 28.6595,
+   "ma252": null,
+   "history_days": 214,
+   "history_last_date": "2026-12-22",
    "data_quality": "sufficient",
    "supporting_engines": [
     "engine_v5",
     "trend_strength"
    ],
    "contradicting_engines": [],
-   "action": "watch",
+   "action": "watch_stale_data",
    "evidence": [
-    "engine_v5=72.0",
+    "engine_v5=75.8",
     "trend_strength=covered"
    ],
    "data_ts": {
-    "engine_v5": "2026-12-22T08:06:44+08:00",
+    "engine_v5": "2026-12-22T16:04:31+08:00",
     "multidim": "2026-12-21T16:41:04+08:00",
-    "trend_strength": "2026-12-22T08:11:09+08:00",
-    "debate": "2026-12-22T08:50:31+08:00"
+    "trend_strength": "2026-12-22T16:08:53+08:00",
+    "debate": "2026-12-22T16:48:31+08:00"
    },
    "invalidation": [
     "最新主快照/引擎超过 freshness 门槛",
@@ -136,18 +174,18 @@
   {
    "code": "002368",
    "name": "",
-   "score": 74.7,
+   "score": 76.5,
    "model_probability": null,
    "probability_status": "uncalibrated",
    "forecast_horizon": "next_trading_day",
    "predicted_direction": "up",
    "expected_return_range": null,
-   "ma20": 12.245,
-   "ma60": 12.6362,
-   "ma120": 13.2774,
-   "ma252": 17.1239,
-   "history_days": 851,
-   "history_last_date": "2026-12-21",
+   "ma20": 12.5795,
+   "ma60": 12.7002,
+   "ma120": 13.3041,
+   "ma252": 17.0952,
+   "history_days": 852,
+   "history_last_date": "2026-12-22",
    "data_quality": "sufficient",
    "supporting_engines": [
     "engine_v5",
@@ -156,14 +194,14 @@
    "contradicting_engines": [],
    "action": "watch",
    "evidence": [
-    "engine_v5=72.0",
+    "engine_v5=73.6",
     "trend_strength=covered"
    ],
    "data_ts": {
-    "engine_v5": "2026-12-22T08:06:44+08:00",
+    "engine_v5": "2026-12-22T16:04:31+08:00",
     "multidim": "2026-12-21T16:41:04+08:00",
-    "trend_strength": "2026-12-22T08:11:09+08:00",
-    "debate": "2026-12-22T08:50:31+08:00"
+    "trend_strength": "2026-12-22T16:08:53+08:00",
+    "debate": "2026-12-22T16:48:31+08:00"
    },
    "invalidation": [
     "最新主快照/引擎超过 freshness 门槛",
@@ -172,130 +210,20 @@
    ]
   },
   {
-   "code": "002544",
+   "code": "001325",
    "name": "",
-   "score": 69.6,
-   "model_probability": null,
-   "probability_status": "uncalibrated",
-   "forecast_horizon": "next_trading_day",
-   "predicted_direction": "up",
-   "expected_return_range": null,
-   "ma20": 13.946,
-   "ma60": 14.554,
-   "ma120": 15.4711,
-   "ma252": 22.0382,
-   "history_days": 719,
-   "history_last_date": "2026-12-21",
-   "data_quality": "sufficient",
-   "supporting_engines": [
-    "engine_v5",
-    "trend_strength"
-   ],
-   "contradicting_engines": [],
-   "action": "watch",
-   "evidence": [
-    "engine_v5=74.0",
-    "trend_strength=covered"
-   ],
-   "data_ts": {
-    "engine_v5": "2026-12-22T08:06:44+08:00",
-    "multidim": "2026-12-21T16:41:04+08:00",
-    "trend_strength": "2026-12-22T08:11:09+08:00",
-    "debate": "2026-12-22T08:50:31+08:00"
-   },
-   "invalidation": [
-    "最新主快照/引擎超过 freshness 门槛",
-    "开盘跳空超过预设波动区间",
-    "资金/趋势/红队反转"
-   ]
-  },
-  {
-   "code": "000045",
-   "name": "",
-   "score": 63.1,
+   "score": 62.7,
    "model_probability": null,
    "probability_status": "uncalibrated",
    "forecast_horizon": "next_trading_day",
    "predicted_direction": "unknown",
    "expected_return_range": null,
-   "ma20": 8.5815,
-   "ma60": 9.3863,
-   "ma120": 9.7415,
-   "ma252": 11.0474,
-   "history_days": 851,
-   "history_last_date": "2026-12-21",
-   "data_quality": "sufficient",
-   "supporting_engines": [
-    "engine_v5"
-   ],
-   "contradicting_engines": [],
-   "action": "watch",
-   "evidence": [
-    "engine_v5=79.1"
-   ],
-   "data_ts": {
-    "engine_v5": "2026-12-22T08:06:44+08:00",
-    "multidim": "2026-12-21T16:41:04+08:00",
-    "trend_strength": "2026-12-22T08:11:09+08:00",
-    "debate": "2026-12-22T08:50:31+08:00"
-   },
-   "invalidation": [
-    "最新主快照/引擎超过 freshness 门槛",
-    "开盘跳空超过预设波动区间",
-    "资金/趋势/红队反转"
-   ]
-  },
-  {
-   "code": "002268",
-   "name": "",
-   "score": 62.8,
-   "model_probability": null,
-   "probability_status": "uncalibrated",
-   "forecast_horizon": "next_trading_day",
-   "predicted_direction": "unknown",
-   "expected_return_range": null,
-   "ma20": 19.2615,
-   "ma60": 15.8172,
-   "ma120": 14.9973,
-   "ma252": 16.3239,
-   "history_days": 851,
-   "history_last_date": "2026-12-21",
-   "data_quality": "sufficient",
-   "supporting_engines": [
-    "engine_v5"
-   ],
-   "contradicting_engines": [],
-   "action": "watch",
-   "evidence": [
-    "engine_v5=78.4"
-   ],
-   "data_ts": {
-    "engine_v5": "2026-12-22T08:06:44+08:00",
-    "multidim": "2026-12-21T16:41:04+08:00",
-    "trend_strength": "2026-12-22T08:11:09+08:00",
-    "debate": "2026-12-22T08:50:31+08:00"
-   },
-   "invalidation": [
-    "最新主快照/引擎超过 freshness 门槛",
-    "开盘跳空超过预设波动区间",
-    "资金/趋势/红队反转"
-   ]
-  },
-  {
-   "code": "000881",
-   "name": "",
-   "score": 62.6,
-   "model_probability": null,
-   "probability_status": "uncalibrated",
-   "forecast_horizon": "next_trading_day",
-   "predicted_direction": "unknown",
-   "expected_return_range": null,
-   "ma20": 5.8375,
-   "ma60": 6.1037,
-   "ma120": 6.2776,
+   "ma20": 33.2165,
+   "ma60": 34.3727,
+   "ma120": 35.6146,
    "ma252": null,
-   "history_days": 170,
-   "history_last_date": "2026-12-21",
+   "history_days": 245,
+   "history_last_date": "2026-12-22",
    "data_quality": "sufficient",
    "supporting_engines": [
     "engine_v5"
@@ -303,13 +231,49 @@
    "contradicting_engines": [],
    "action": "watch",
    "evidence": [
-    "engine_v5=77.9"
+    "engine_v5=78.2"
    ],
    "data_ts": {
-    "engine_v5": "2026-12-22T08:06:44+08:00",
+    "engine_v5": "2026-12-22T16:04:31+08:00",
     "multidim": "2026-12-21T16:41:04+08:00",
-    "trend_strength": "2026-12-22T08:11:09+08:00",
-    "debate": "2026-12-22T08:50:31+08:00"
+    "trend_strength": "2026-12-22T16:08:53+08:00",
+    "debate": "2026-12-22T16:48:31+08:00"
+   },
+   "invalidation": [
+    "最新主快照/引擎超过 freshness 门槛",
+    "开盘跳空超过预设波动区间",
+    "资金/趋势/红队反转"
+   ]
+  },
+  {
+   "code": "002568",
+   "name": "",
+   "score": 62.5,
+   "model_probability": null,
+   "probability_status": "uncalibrated",
+   "forecast_horizon": "next_trading_day",
+   "predicted_direction": "unknown",
+   "expected_return_range": null,
+   "ma20": 18.3775,
+   "ma60": 17.9547,
+   "ma120": 18.0587,
+   "ma252": null,
+   "history_days": 171,
+   "history_last_date": "2026-12-22",
+   "data_quality": "sufficient",
+   "supporting_engines": [
+    "engine_v5"
+   ],
+   "contradicting_engines": [],
+   "action": "watch",
+   "evidence": [
+    "engine_v5=77.8"
+   ],
+   "data_ts": {
+    "engine_v5": "2026-12-22T16:04:31+08:00",
+    "multidim": "2026-12-21T16:41:04+08:00",
+    "trend_strength": "2026-12-22T16:08:53+08:00",
+    "debate": "2026-12-22T16:48:31+08:00"
    },
    "invalidation": [
     "最新主快照/引擎超过 freshness 门槛",
@@ -320,18 +284,18 @@
   {
    "code": "002145",
    "name": "",
-   "score": 62.6,
+   "score": 62.2,
    "model_probability": null,
    "probability_status": "uncalibrated",
    "forecast_horizon": "next_trading_day",
    "predicted_direction": "unknown",
    "expected_return_range": null,
-   "ma20": 3.7975,
-   "ma60": 3.9887,
-   "ma120": 4.2135,
+   "ma20": 3.841,
+   "ma60": 3.9787,
+   "ma120": 4.2111,
    "ma252": null,
-   "history_days": 170,
-   "history_last_date": "2026-12-21",
+   "history_days": 171,
+   "history_last_date": "2026-12-22",
    "data_quality": "sufficient",
    "supporting_engines": [
     "engine_v5"
@@ -339,13 +303,13 @@
    "contradicting_engines": [],
    "action": "watch",
    "evidence": [
-    "engine_v5=77.9"
+    "engine_v5=77.1"
    ],
    "data_ts": {
-    "engine_v5": "2026-12-22T08:06:44+08:00",
+    "engine_v5": "2026-12-22T16:04:31+08:00",
     "multidim": "2026-12-21T16:41:04+08:00",
-    "trend_strength": "2026-12-22T08:11:09+08:00",
-    "debate": "2026-12-22T08:50:31+08:00"
+    "trend_strength": "2026-12-22T16:08:53+08:00",
+    "debate": "2026-12-22T16:48:31+08:00"
    },
    "invalidation": [
     "最新主快照/引擎超过 freshness 门槛",
@@ -354,20 +318,20 @@
    ]
   },
   {
-   "code": "002031",
+   "code": "000881",
    "name": "",
-   "score": 62.5,
+   "score": 62.1,
    "model_probability": null,
    "probability_status": "uncalibrated",
    "forecast_horizon": "next_trading_day",
    "predicted_direction": "unknown",
    "expected_return_range": null,
-   "ma20": 4.7745,
-   "ma60": 5.0132,
-   "ma120": 5.1538,
-   "ma252": 6.1504,
-   "history_days": 719,
-   "history_last_date": "2026-12-21",
+   "ma20": 5.908,
+   "ma60": 6.1083,
+   "ma120": 6.2823,
+   "ma252": null,
+   "history_days": 171,
+   "history_last_date": "2026-12-22",
    "data_quality": "sufficient",
    "supporting_engines": [
     "engine_v5"
@@ -375,13 +339,13 @@
    "contradicting_engines": [],
    "action": "watch",
    "evidence": [
-    "engine_v5=77.7"
+    "engine_v5=77.0"
    ],
    "data_ts": {
-    "engine_v5": "2026-12-22T08:06:44+08:00",
+    "engine_v5": "2026-12-22T16:04:31+08:00",
     "multidim": "2026-12-21T16:41:04+08:00",
-    "trend_strength": "2026-12-22T08:11:09+08:00",
-    "debate": "2026-12-22T08:50:31+08:00"
+    "trend_strength": "2026-12-22T16:08:53+08:00",
+    "debate": "2026-12-22T16:48:31+08:00"
    },
    "invalidation": [
     "最新主快照/引擎超过 freshness 门槛",
@@ -390,20 +354,56 @@
    ]
   },
   {
-   "code": "000586",
+   "code": "000888",
    "name": "",
-   "score": 62.0,
+   "score": 62.1,
    "model_probability": null,
    "probability_status": "uncalibrated",
    "forecast_horizon": "next_trading_day",
    "predicted_direction": "unknown",
    "expected_return_range": null,
-   "ma20": 9.613,
-   "ma60": 10.5923,
-   "ma120": 11.5302,
-   "ma252": 13.8933,
+   "ma20": 12.6905,
+   "ma60": 10.6492,
+   "ma120": 10.1576,
+   "ma252": 11.2509,
+   "history_days": 720,
+   "history_last_date": "2026-12-22",
+   "data_quality": "sufficient",
+   "supporting_engines": [
+    "engine_v5"
+   ],
+   "contradicting_engines": [],
+   "action": "watch",
+   "evidence": [
+    "engine_v5=76.9"
+   ],
+   "data_ts": {
+    "engine_v5": "2026-12-22T16:04:31+08:00",
+    "multidim": "2026-12-21T16:41:04+08:00",
+    "trend_strength": "2026-12-22T16:08:53+08:00",
+    "debate": "2026-12-22T16:48:31+08:00"
+   },
+   "invalidation": [
+    "最新主快照/引擎超过 freshness 门槛",
+    "开盘跳空超过预设波动区间",
+    "资金/趋势/红队反转"
+   ]
+  },
+  {
+   "code": "002406",
+   "name": "",
+   "score": 61.8,
+   "model_probability": null,
+   "probability_status": "uncalibrated",
+   "forecast_horizon": "next_trading_day",
+   "predicted_direction": "unknown",
+   "expected_return_range": null,
+   "ma20": 6.354,
+   "ma60": 6.2467,
+   "ma120": 6.4255,
+   "ma252": 7.0053,
    "history_days": 852,
-   "history_last_date": "2026-12-21",
+   "history_last_date": "2026-12-22",
    "data_quality": "sufficient",
    "supporting_engines": [
     "engine_v5"
@@ -411,13 +411,13 @@
    "contradicting_engines": [],
    "action": "watch",
    "evidence": [
-    "engine_v5=76.6"
+    "engine_v5=76.3"
    ],
    "data_ts": {
-    "engine_v5": "2026-12-22T08:06:44+08:00",
+    "engine_v5": "2026-12-22T16:04:31+08:00",
     "multidim": "2026-12-21T16:41:04+08:00",
-    "trend_strength": "2026-12-22T08:11:09+08:00",
-    "debate": "2026-12-22T08:50:31+08:00"
+    "trend_strength": "2026-12-22T16:08:53+08:00",
+    "debate": "2026-12-22T16:48:31+08:00"
    },
    "invalidation": [
     "最新主快照/引擎超过 freshness 门槛",
@@ -426,20 +426,20 @@
    ]
   },
   {
-   "code": "002182",
+   "code": "002163",
    "name": "",
-   "score": 61.4,
+   "score": 61.8,
    "model_probability": null,
    "probability_status": "uncalibrated",
    "forecast_horizon": "next_trading_day",
    "predicted_direction": "unknown",
    "expected_return_range": null,
-   "ma20": 9.4995,
-   "ma60": 10.2473,
-   "ma120": 11.2813,
-   "ma252": 13.9588,
-   "history_days": 719,
-   "history_last_date": "2026-12-21",
+   "ma20": 6.239,
+   "ma60": 6.7033,
+   "ma120": 7.4598,
+   "ma252": 10.9194,
+   "history_days": 853,
+   "history_last_date": "2026-12-22",
    "data_quality": "sufficient",
    "supporting_engines": [
     "engine_v5"
@@ -447,13 +447,13 @@
    "contradicting_engines": [],
    "action": "watch",
    "evidence": [
-    "engine_v5=75.4"
+    "engine_v5=76.3"
    ],
    "data_ts": {
-    "engine_v5": "2026-12-22T08:06:44+08:00",
+    "engine_v5": "2026-12-22T16:04:31+08:00",
     "multidim": "2026-12-21T16:41:04+08:00",
-    "trend_strength": "2026-12-22T08:11:09+08:00",
-    "debate": "2026-12-22T08:50:31+08:00"
+    "trend_strength": "2026-12-22T16:08:53+08:00",
+    "debate": "2026-12-22T16:48:31+08:00"
    },
    "invalidation": [
     "最新主快照/引擎超过 freshness 门槛",
@@ -462,20 +462,20 @@
    ]
   },
   {
-   "code": "002467",
+   "code": "002530",
    "name": "",
-   "score": 61.2,
+   "score": 61.8,
    "model_probability": null,
    "probability_status": "uncalibrated",
    "forecast_horizon": "next_trading_day",
    "predicted_direction": "unknown",
    "expected_return_range": null,
-   "ma20": 5.202,
-   "ma60": 4.824,
-   "ma120": 4.7257,
-   "ma252": 5.6896,
-   "history_days": 851,
-   "history_last_date": "2026-12-21",
+   "ma20": 6.5805,
+   "ma60": 6.8128,
+   "ma120": 6.9451,
+   "ma252": 8.1753,
+   "history_days": 852,
+   "history_last_date": "2026-12-22",
    "data_quality": "sufficient",
    "supporting_engines": [
     "engine_v5"
@@ -483,13 +483,49 @@
    "contradicting_engines": [],
    "action": "watch",
    "evidence": [
-    "engine_v5=75.0"
+    "engine_v5=76.3"
    ],
    "data_ts": {
-    "engine_v5": "2026-12-22T08:06:44+08:00",
+    "engine_v5": "2026-12-22T16:04:31+08:00",
     "multidim": "2026-12-21T16:41:04+08:00",
-    "trend_strength": "2026-12-22T08:11:09+08:00",
-    "debate": "2026-12-22T08:50:31+08:00"
+    "trend_strength": "2026-12-22T16:08:53+08:00",
+    "debate": "2026-12-22T16:48:31+08:00"
+   },
+   "invalidation": [
+    "最新主快照/引擎超过 freshness 门槛",
+    "开盘跳空超过预设波动区间",
+    "资金/趋势/红队反转"
+   ]
+  },
+  {
+   "code": "002320",
+   "name": "",
+   "score": 61.8,
+   "model_probability": null,
+   "probability_status": "uncalibrated",
+   "forecast_horizon": "next_trading_day",
+   "predicted_direction": "unknown",
+   "expected_return_range": null,
+   "ma20": 5.3005,
+   "ma60": 5.5982,
+   "ma120": 6.1088,
+   "ma252": 7.8432,
+   "history_days": 852,
+   "history_last_date": "2026-12-22",
+   "data_quality": "sufficient",
+   "supporting_engines": [
+    "engine_v5"
+   ],
+   "contradicting_engines": [],
+   "action": "watch",
+   "evidence": [
+    "engine_v5=76.2"
+   ],
+   "data_ts": {
+    "engine_v5": "2026-12-22T16:04:31+08:00",
+    "multidim": "2026-12-21T16:41:04+08:00",
+    "trend_strength": "2026-12-22T16:08:53+08:00",
+    "debate": "2026-12-22T16:48:31+08:00"
    },
    "invalidation": [
     "最新主快照/引擎超过 freshness 门槛",
@@ -499,20 +535,20 @@
   }
  ],
  "market_direction": {
-  "direction": "up",
+  "direction": "down",
   "probability": {
-   "up": 0.659,
-   "down": 0.25,
-   "range": 0.091
+   "up": 0.15,
+   "down": 0.75,
+   "range": 0.1
   },
-  "heuristic_score": 22.46,
+  "heuristic_score": -41.63,
   "components": {
-   "a_share_index_avg_pct": 0.523,
-   "global_index_avg_pct": 1.053,
-   "breadth_pct": 72.73
+   "a_share_index_avg_pct": -2.242,
+   "global_index_avg_pct": -1.103,
+   "breadth_pct": -61.45
   },
-  "evidence_ts": "2026-12-22T05:14:57.147101+08:00",
-  "global_ts": "2026-12-22T07:25:46+08:00",
+  "evidence_ts": "2026-12-22T13:53:22.108939+08:00",
+  "global_ts": "2026-12-22T15:25:34+08:00",
   "method": "启发式方向概率，不是已完成样本外校准的确定预测; 已联动 cycle_deep 周期综合分",
   "change_conditions": [
    "A股主要指数转为同步下跌且上涨家数快速收窄 → 下调 up 概率",
@@ -523,14 +559,14 @@
   "cycle_deep_bias": "中性"
  },
  "evidence": {
-  "latest_ts": "2026-12-22T05:14:57.147101+08:00",
-  "market_now_ts": "2026-12-22T05:16:25+08:00",
-  "global_ts": "2026-12-22T07:25:46+08:00",
-  "engine_ts": "2026-12-22T08:06:44+08:00",
-  "trend_ts": "2026-12-22T08:11:09+08:00",
-  "debate_ts": "2026-12-22T08:50:31+08:00",
+  "latest_ts": "2026-12-22T13:53:22.108939+08:00",
+  "market_now_ts": "2026-12-22T13:54:19+08:00",
+  "global_ts": "2026-12-22T15:25:34+08:00",
+  "engine_ts": "2026-12-22T16:04:31+08:00",
+  "trend_ts": "2026-12-22T16:08:53+08:00",
+  "debate_ts": "2026-12-22T16:48:31+08:00",
   "cycle_deep_ts": null,
-  "manifest_ts": "2026-12-22T07:27:45+08:00"
+  "manifest_ts": "2026-12-22T15:27:47+08:00"
  },
  "meta": {
   "today": "today_action 只有在 market_snapshot 与 engines 均 fresh 时才允许 candidate；否则强制 watch_stale_data",
