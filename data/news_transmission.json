@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-22T15:25:29+08:00",
+ "ts": "2026-12-22T15:32:07+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
  "n_input": 367,
- "n_transmissions": 4,
+ "n_transmissions": 2,
  "n_rules": 16,
  "rules": [
   {
@@ -71,112 +71,17 @@
   }
  ],
  "flow_evidence": {
-  "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
-  "trade_date": "2026-12-21",
+  "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+  "trade_date": "2026-12-22",
   "status": "dated_rows_available",
   "n_dated_rows": 24
  },
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
  "transmissions": [
   {
-   "title": "特朗普女婿向欧洲下达最后通牒：若欧洲不能与俄罗斯达成相关协议 美国在俄乌冲突结束后将不会考虑向乌克兰提供安全保障",
-   "source": "财联社电报",
-   "time": "2026-12-22T14:58:26+08:00",
-   "url": "https://www.cls.cn/detail/2568831",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "军工",
-     "stocks": [
-      "603712"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空",
-     "stocks": [
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945",
-      "600029",
-      "603885",
-      "600115",
-      "002928",
-      "600009"
-     ]
-    },
-    {
-     "sector": "旅游",
-     "stocks": [
-      "000796"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
-    "trade_date": "2026-12-21",
-    "event_date": "2026-12-22",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "财联社12月22日电，欧洲央行管委卡扎克斯表示，大部分紧缩措施已经落地，后续政策仍将取决于通胀与经济数据表现。",
-   "source": "财联社电报",
-   "time": "2026-12-22T14:58:26+08:00",
-   "url": "https://www.cls.cn/detail/2568782",
-   "transmission_id": "rate_hike",
-   "label": "加息/紧缩",
-   "direct_bear": [],
-   "direct_bull": [],
-   "inverse_bull": [
-    {
-     "sector": "银行",
-     "stocks": [
-      "601328",
-      "601398",
-      "601288",
-      "601988",
-      "601939",
-      "601658",
-      "601166",
-      "601916",
-      "600036",
-      "600000"
-     ]
-    },
-    {
-     "sector": "保险",
-     "stocks": [
-      "601318",
-      "601601",
-      "601628",
-      "601319",
-      "601336"
-     ]
-    }
-   ],
-   "inverse_bear": [],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
-    "trade_date": "2026-12-21",
-    "event_date": "2026-12-22",
-    "matched_codes": []
-   }
-  },
-  {
    "title": "俄官员：欧洲计划与俄发生大规模冲突",
    "source": "今日头条",
-   "time": "2026-12-22T15:25:21+08:00",
+   "time": "2026-12-22T15:31:59+08:00",
    "url": "https://www.toutiao.com/trending/7721928820236763657/",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
@@ -216,8 +121,8 @@
    "hedge": [],
    "flow_evidence": {
     "status": "insufficient",
-    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
-    "trade_date": "2026-12-21",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-22",
     "event_date": "2026-12-22",
     "matched_codes": []
    }
@@ -225,7 +130,7 @@
   {
    "title": "假扮弱势群体、编造冲突剧情，五类短视频虚假人设乱象被整治",
    "source": "澎湃新闻",
-   "time": "2026-12-22T15:25:23+08:00",
+   "time": "2026-12-22T15:32:01+08:00",
    "url": "https://www.thepaper.cn/newsDetail_forward_34758899",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
@@ -265,8 +170,8 @@
    "hedge": [],
    "flow_evidence": {
     "status": "insufficient",
-    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
-    "trade_date": "2026-12-21",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-22",
     "event_date": "2026-12-22",
     "matched_codes": []
    }
