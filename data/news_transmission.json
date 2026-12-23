@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-23T14:59:54+08:00",
+ "ts": "2026-12-23T15:09:11+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
  "n_input": 372,
- "n_transmissions": 4,
+ "n_transmissions": 6,
  "n_rules": 16,
  "rules": [
   {
@@ -71,13 +71,101 @@
   }
  ],
  "flow_evidence": {
-  "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+  "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
   "trade_date": "2026-12-22",
   "status": "dated_rows_available",
   "n_dated_rows": 24
  },
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
  "transmissions": [
+  {
+   "title": "肯尼亚宣布本轮埃博拉疫情结束",
+   "source": "cls",
+   "time": "2026-12-23T15:00:31+08:00",
+   "url": "https://www.cls.cn/detail/2570158",
+   "transmission_id": "epidemic",
+   "label": "疫情",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "医药",
+     "stocks": [
+      "688137",
+      "688278",
+      "688806",
+      "300633",
+      "002030",
+      "688253",
+      "300760",
+      "920344",
+      "603087",
+      "600713"
+     ]
+    },
+    {
+     "sector": "医疗器械",
+     "stocks": [
+      "603880"
+     ]
+    },
+    {
+     "sector": "疫苗",
+     "stocks": [
+      "920575",
+      "301207",
+      "688276",
+      "300142",
+      "300841",
+      "300122",
+      "002007",
+      "300601",
+      "688739",
+      "688185"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000888"
+     ]
+    },
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "600009"
+     ]
+    },
+    {
+     "sector": "餐饮",
+     "stocks": [
+      "000721",
+      "002186",
+      "605108",
+      "002306"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
+    "trade_date": "2026-12-22",
+    "event_date": "2026-12-23",
+    "matched_codes": []
+   }
+  },
   {
    "title": "财联社12月23日电，俄罗斯国防部称，击中乌克兰切尔诺莫尔斯克港一艘载有军事货物的船只。",
    "source": "财联社电报",
@@ -86,14 +174,7 @@
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
    "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "黄金",
-     "stocks": [
-      "300056"
-     ]
-    }
-   ],
+   "direct_bull": [],
    "inverse_bull": [],
    "inverse_bear": [
     {
@@ -108,7 +189,7 @@
       "603885",
       "600115",
       "002928",
-      "000089"
+      "600009"
      ]
     },
     {
@@ -118,129 +199,10 @@
      ]
     }
    ],
-   "hedge": [
-    {
-     "sector": "黄金",
-     "stocks": [
-      "300056"
-     ]
-    }
-   ],
+   "hedge": [],
    "flow_evidence": {
     "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-22",
-    "event_date": "2026-12-23",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "俄乌冲突到底是谁在买单",
-   "source": "今日头条",
-   "time": "2026-12-23T14:59:44+08:00",
-   "url": "https://www.toutiao.com/trending/7722363265812008475/",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "黄金",
-     "stocks": [
-      "300056"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空",
-     "stocks": [
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945",
-      "600029",
-      "603885",
-      "600115",
-      "002928",
-      "000089"
-     ]
-    },
-    {
-     "sector": "旅游",
-     "stocks": [
-      "000888"
-     ]
-    }
-   ],
-   "hedge": [
-    {
-     "sector": "黄金",
-     "stocks": [
-      "300056"
-     ]
-    }
-   ],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-22",
-    "event_date": "2026-12-23",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "朝鲜：已就日本的军事妄动发出警告",
-   "source": "百度热搜",
-   "time": "2026-12-23T14:46:05+08:00",
-   "url": "https://www.baidu.com/s?wd=%E6%9C%9D%E9%B2%9C%EF%BC%9A%E5%B7%B2%E5%B0%B1%E6%97%A5%E6%9C%AC%E7%9A%84%E5%86%9B%E4%BA%8B%E5%A6%84%E5%8A%A8%E5%8F%91%E5%87%BA%E8%AD%A6%E5%91%8A",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "黄金",
-     "stocks": [
-      "300056"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空",
-     "stocks": [
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945",
-      "600029",
-      "603885",
-      "600115",
-      "002928",
-      "000089"
-     ]
-    },
-    {
-     "sector": "旅游",
-     "stocks": [
-      "000888"
-     ]
-    }
-   ],
-   "hedge": [
-    {
-     "sector": "黄金",
-     "stocks": [
-      "300056"
-     ]
-    }
-   ],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
     "trade_date": "2026-12-22",
     "event_date": "2026-12-23",
     "matched_codes": []
@@ -289,7 +251,140 @@
    "hedge": [],
    "flow_evidence": {
     "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
+    "trade_date": "2026-12-22",
+    "event_date": "2026-12-23",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "商品期货收盘，集运欧线主力合约涨超3%，液化气、多晶硅、LU燃油、焦炭、原油涨超1%。沪铝、沪金、沪银跌超2%。",
+   "source": "华尔街见闻",
+   "time": "2026-12-23T15:09:00+08:00",
+   "url": "https://wallstreetcn.com/livenews/3219551",
+   "transmission_id": "oil_up",
+   "label": "油价上涨",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "油服工程",
+     "stocks": [
+      "600583"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空机场",
+     "stocks": [
+      "600004",
+      "600009",
+      "600515",
+      "000089",
+      "600897",
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945"
+     ]
+    },
+    {
+     "sector": "化工",
+     "stocks": [
+      "001369"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
+    "trade_date": "2026-12-22",
+    "event_date": "2026-12-23",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "俄乌冲突到底是谁在买单",
+   "source": "今日头条",
+   "time": "2026-12-23T14:51:54+08:00",
+   "url": "https://www.toutiao.com/trending/7722363265812008475/",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "600009"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000888"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
+    "trade_date": "2026-12-22",
+    "event_date": "2026-12-23",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "朝鲜：已就日本的军事妄动发出警告",
+   "source": "百度热搜",
+   "time": "2026-12-23T14:46:05+08:00",
+   "url": "https://www.baidu.com/s?wd=%E6%9C%9D%E9%B2%9C%EF%BC%9A%E5%B7%B2%E5%B0%B1%E6%97%A5%E6%9C%AC%E7%9A%84%E5%86%9B%E4%BA%8B%E5%A6%84%E5%8A%A8%E5%8F%91%E5%87%BA%E8%AD%A6%E5%91%8A",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "600009"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000888"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
     "trade_date": "2026-12-22",
     "event_date": "2026-12-23",
     "matched_codes": []
