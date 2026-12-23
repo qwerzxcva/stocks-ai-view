@@ -17,8 +17,8 @@
         "dimensions": 9
       },
       "produced_by": "scripts/decision_engine.py",
-      "sha256": "58cc4106e6342cce781e92f6f5eeaf156f2c179e4dcc65935cbb2fdb0d091e55",
-      "ts": "2026-12-23T23:45:08+08:00",
+      "sha256": "bd4691cc0821777c054b3e4f29600a1076adad0c1cf5312e4802863159e16e9d",
+      "ts": "2026-12-24T00:59:41+08:00",
       "version": "decision v2"
     },
     "engine_fusion": {
@@ -42,8 +42,8 @@
         ]
       },
       "produced_by": "scripts/engine_fusion.py",
-      "sha256": "3a71fcb9a237318bb5e639a0e4072c973137a576dfc5ea11619a5b03e5c4ee67",
-      "ts": "2026-12-23T23:46:17",
+      "sha256": "ad9bce48346ba67a12198665ecb63ccabf650405b11f0df01d80250d57c08c9e",
+      "ts": "2026-12-24T01:00:58",
       "version": "engine_fusion_v1"
     },
     "engine_spec": {
@@ -65,12 +65,12 @@
         "weight_policy": "{'file': 'data/engine_weights.json', 'wr"
       },
       "produced_by": "scripts/engine_spec.py",
-      "sha256": "e16634aa1216be324ed3aae0a3d768590e9de686ab0748692de9289aa5a72e74",
+      "sha256": "60b7adb9fa820b953bc6af52edfb98dea40b65e5dccb065aadf91f59f0c0f04b",
       "ts": "",
       "version": "3.3.0"
     },
     "market_phase": {
-      "age_hours": 1337.5,
+      "age_hours": 0.8,
       "baseline": {
         "n_daily": 0,
         "n_phases": 90
@@ -84,12 +84,12 @@
         "phase_labels": []
       },
       "produced_by": "scripts/phase_runner.py",
-      "sha256": "e85e55b5193bdd969be8f0cd7257af6b574ca692db58ae0da690a292335a2065",
-      "ts": "2026-10-29T06:37:01",
+      "sha256": "5f83d0420ef597e10cef10f4f2f0a5b96b6166b615cc2533b27e027316807764",
+      "ts": "2026-12-24T00:31:18",
       "version": "market_phase_v1"
     },
     "strategy_card": {
-      "age_hours": 1680.7,
+      "age_hours": 0.3,
       "baseline": {
         "alpha_pp": 6.7,
         "baseline_5d": 48.8,
@@ -105,17 +105,17 @@
         "strategy": "B规则(低位+温和量+涨0-5%)+5日持有"
       },
       "produced_by": "scripts/strategy_card.py",
-      "sha256": "a5069c2b6f6a6ae0cb1ba2e215da6e8dbdad5b94411db4f37a3707b9f4c81d15",
-      "ts": "2026-10-14T23:23:50",
+      "sha256": "3dc1d1b844fa7130938cc86cf68f8ec3eec27c6dd236994d0e63fadf5ae1e587",
+      "ts": "2026-12-24T01:00:56",
       "version": "strategy_card_v1"
     },
     "walkforward": {
-      "age_hours": 1684.3,
+      "age_hours": 0.3,
       "baseline": {
-        "mean_is_win": 47.2,
-        "mean_oos_win": 48.62,
-        "n_folds_valid": 45,
-        "oos_vs_is_decay": -1.42
+        "mean_is_win": 48.36,
+        "mean_oos_win": 48.53,
+        "n_folds_valid": 46,
+        "oos_vs_is_decay": -0.17
       },
       "consumers": [
         "SignalCalibration.kt"
@@ -123,7 +123,7 @@
       "file": "data/walkforward.json",
       "max_age_hours": 168,
       "params": {
-        "end": "2026-10-14",
+        "end": "2026-10-26",
         "horizon_days": 5,
         "start": "2023-11-20",
         "step_days": 20,
@@ -131,8 +131,8 @@
         "train_days": 120
       },
       "produced_by": "scripts/walkforward.py",
-      "sha256": "74be1af291abe437e4ddfffbea1ace3597471976012f431da2c835ba2434be51",
-      "ts": "2026-10-14T19:45:52",
+      "sha256": "ddb394113b389165f3e16fc5f31fa8aabdcd7ed6a814d88d6b89149a05577c1a",
+      "ts": "2026-12-24T01:03:05",
       "version": "walkforward_v1"
     },
     "weight_calibration": {
@@ -162,9 +162,9 @@
           "Donchian20",
           "Choppiness",
           "UltimateOsc",
-          "MA5/MA20",
           "CMO",
           "BOLL/Keltner",
+          "MA5/MA20",
           "SuperTrend",
           "VWMA",
           "MACD",
@@ -180,12 +180,12 @@
         "preferred_horizon": 5
       },
       "produced_by": "scripts/weight_calibrator_v3.py",
-      "sha256": "e0a3700d23cc4561e62d58ef8cd7fad2eee9e104e5adc5736950e172bec6cf58",
-      "ts": "2026-12-24T00:03:23+08:00",
+      "sha256": "1c42aa02cb3eb767173cf33465c275909f83d64ecaded3791fabcae402dc6def",
+      "ts": "2026-12-24T01:18:08+08:00",
       "version": "weight_calibrator_v3"
     }
   },
-  "generated_at": "2026-12-24T00:04:43+08:00",
+  "generated_at": "2026-12-24T01:19:09+08:00",
   "generator": "scripts/build_engine_manifest.py",
   "schema": 1
 }
