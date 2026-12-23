@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-23T11:19:36+08:00",
+ "ts": "2026-12-23T14:59:54+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
- "n_input": 371,
- "n_transmissions": 2,
+ "n_input": 372,
+ "n_transmissions": 4,
  "n_rules": 16,
  "rules": [
   {
@@ -79,20 +79,14 @@
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
  "transmissions": [
   {
-   "title": "朝鲜：已就日本的军事妄动发出警告",
-   "source": "百度热搜",
-   "time": "2026-12-23T11:19:28+08:00",
-   "url": "https://www.baidu.com/s?wd=%E6%9C%9D%E9%B2%9C%EF%BC%9A%E5%B7%B2%E5%B0%B1%E6%97%A5%E6%9C%AC%E7%9A%84%E5%86%9B%E4%BA%8B%E5%A6%84%E5%8A%A8%E5%8F%91%E5%87%BA%E8%AD%A6%E5%91%8A",
+   "title": "财联社12月23日电，俄罗斯国防部称，击中乌克兰切尔诺莫尔斯克港一艘载有军事货物的船只。",
+   "source": "财联社电报",
+   "time": "2026-12-23T14:54:38+08:00",
+   "url": "https://www.cls.cn/detail/2570134",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
    "direct_bear": [],
    "direct_bull": [
-    {
-     "sector": "军工",
-     "stocks": [
-      "002338"
-     ]
-    },
     {
      "sector": "黄金",
      "stocks": [
@@ -114,7 +108,13 @@
       "603885",
       "600115",
       "002928",
-      "600897"
+      "000089"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000888"
      ]
     }
    ],
@@ -135,24 +135,157 @@
    }
   },
   {
-   "title": "美国国会通过《2026 年出口管制现代化法案》，意味着什么？",
-   "source": "知乎热榜",
-   "time": "2026-12-23T11:19:25+08:00",
-   "url": "https://www.zhihu.com/question/2118996238175691929",
-   "transmission_id": "export_control",
-   "label": "出口管制/制裁",
+   "title": "俄乌冲突到底是谁在买单",
+   "source": "今日头条",
+   "time": "2026-12-23T14:59:44+08:00",
+   "url": "https://www.toutiao.com/trending/7722363265812008475/",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
    "direct_bear": [],
-   "direct_bull": [],
-   "inverse_bull": [
+   "direct_bull": [
     {
-     "sector": "半导体设备",
+     "sector": "黄金",
      "stocks": [
-      "301717",
-      "301421"
+      "300056"
      ]
     }
    ],
-   "inverse_bear": [],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "000089"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000888"
+     ]
+    }
+   ],
+   "hedge": [
+    {
+     "sector": "黄金",
+     "stocks": [
+      "300056"
+     ]
+    }
+   ],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-22",
+    "event_date": "2026-12-23",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "朝鲜：已就日本的军事妄动发出警告",
+   "source": "百度热搜",
+   "time": "2026-12-23T14:46:05+08:00",
+   "url": "https://www.baidu.com/s?wd=%E6%9C%9D%E9%B2%9C%EF%BC%9A%E5%B7%B2%E5%B0%B1%E6%97%A5%E6%9C%AC%E7%9A%84%E5%86%9B%E4%BA%8B%E5%A6%84%E5%8A%A8%E5%8F%91%E5%87%BA%E8%AD%A6%E5%91%8A",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "黄金",
+     "stocks": [
+      "300056"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "000089"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000888"
+     ]
+    }
+   ],
+   "hedge": [
+    {
+     "sector": "黄金",
+     "stocks": [
+      "300056"
+     ]
+    }
+   ],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-22",
+    "event_date": "2026-12-23",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "布伦特原油期货跌幅扩大至1%",
+   "source": "财联社电报",
+   "time": "2026-12-23T14:54:38+08:00",
+   "url": "https://www.cls.cn/detail/2570110",
+   "transmission_id": "oil_up",
+   "label": "油价上涨",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "油服工程",
+     "stocks": [
+      "600583"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空机场",
+     "stocks": [
+      "600004",
+      "600009",
+      "600515",
+      "000089",
+      "600897",
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945"
+     ]
+    },
+    {
+     "sector": "化工",
+     "stocks": [
+      "001369"
+     ]
+    }
+   ],
    "hedge": [],
    "flow_evidence": {
     "status": "insufficient",
@@ -160,8 +293,7 @@
     "trade_date": "2026-12-22",
     "event_date": "2026-12-23",
     "matched_codes": []
-   },
-   "note": "制裁对本土供应链是国产替代逻辑, 双向: 依赖进口的环节 bear"
+   }
   }
  ]
 }
