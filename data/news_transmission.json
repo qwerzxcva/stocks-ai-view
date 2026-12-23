@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-23T05:55:37+08:00",
+ "ts": "2026-12-23T11:19:36+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
  "n_input": 371,
  "n_transmissions": 2,
@@ -79,59 +79,29 @@
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
  "transmissions": [
   {
-   "title": "流感季又到了，家里有老人和孩子，应该如何制定不同人群的防护策略？",
-   "source": "知乎热榜",
-   "time": "2026-12-23T05:55:25+08:00",
-   "url": "https://www.zhihu.com/question/2118465902039545688",
-   "transmission_id": "epidemic",
-   "label": "疫情",
+   "title": "朝鲜：已就日本的军事妄动发出警告",
+   "source": "百度热搜",
+   "time": "2026-12-23T11:19:28+08:00",
+   "url": "https://www.baidu.com/s?wd=%E6%9C%9D%E9%B2%9C%EF%BC%9A%E5%B7%B2%E5%B0%B1%E6%97%A5%E6%9C%AC%E7%9A%84%E5%86%9B%E4%BA%8B%E5%A6%84%E5%8A%A8%E5%8F%91%E5%87%BA%E8%AD%A6%E5%91%8A",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
    "direct_bear": [],
    "direct_bull": [
     {
-     "sector": "医药",
+     "sector": "军工",
      "stocks": [
-      "688137",
-      "688278",
-      "688806",
-      "300633",
-      "002030",
-      "688253",
-      "300760",
-      "920344",
-      "603087",
-      "600713"
+      "002338"
      ]
     },
     {
-     "sector": "医疗器械",
+     "sector": "黄金",
      "stocks": [
-      "688139"
-     ]
-    },
-    {
-     "sector": "疫苗",
-     "stocks": [
-      "920575",
-      "301207",
-      "688276",
-      "300142",
-      "300841",
-      "300122",
-      "002007",
-      "300601",
-      "688739",
-      "688185"
+      "300056"
      ]
     }
    ],
    "inverse_bull": [],
    "inverse_bear": [
-    {
-     "sector": "旅游",
-     "stocks": [
-      "000796"
-     ]
-    },
     {
      "sector": "航空",
      "stocks": [
@@ -144,20 +114,18 @@
       "603885",
       "600115",
       "002928",
-      "600009"
-     ]
-    },
-    {
-     "sector": "餐饮",
-     "stocks": [
-      "000721",
-      "002186",
-      "605108",
-      "002306"
+      "600897"
      ]
     }
    ],
-   "hedge": [],
+   "hedge": [
+    {
+     "sector": "黄金",
+     "stocks": [
+      "300056"
+     ]
+    }
+   ],
    "flow_evidence": {
     "status": "insufficient",
     "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
@@ -167,45 +135,24 @@
    }
   },
   {
-   "title": "假扮弱势群体、编造冲突剧情，五类短视频虚假人设乱象被整治",
-   "source": "澎湃新闻",
-   "time": "2026-12-23T05:55:30+08:00",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34758899",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
+   "title": "美国国会通过《2026 年出口管制现代化法案》，意味着什么？",
+   "source": "知乎热榜",
+   "time": "2026-12-23T11:19:25+08:00",
+   "url": "https://www.zhihu.com/question/2118996238175691929",
+   "transmission_id": "export_control",
+   "label": "出口管制/制裁",
    "direct_bear": [],
-   "direct_bull": [
+   "direct_bull": [],
+   "inverse_bull": [
     {
-     "sector": "军工",
+     "sector": "半导体设备",
      "stocks": [
-      "603712"
+      "301717",
+      "301421"
      ]
     }
    ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空",
-     "stocks": [
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945",
-      "600029",
-      "603885",
-      "600115",
-      "002928",
-      "600009"
-     ]
-    },
-    {
-     "sector": "旅游",
-     "stocks": [
-      "000796"
-     ]
-    }
-   ],
+   "inverse_bear": [],
    "hedge": [],
    "flow_evidence": {
     "status": "insufficient",
@@ -213,7 +160,8 @@
     "trade_date": "2026-12-22",
     "event_date": "2026-12-23",
     "matched_codes": []
-   }
+   },
+   "note": "制裁对本土供应链是国产替代逻辑, 双向: 依赖进口的环节 bear"
   }
  ]
 }
