@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-25T00:15:36+08:00",
+ "ts": "2026-12-25T01:26:00+08:00",
  "date": "2026-12-25",
  "session": "盘前",
  "generated_by": "build_today_picks.py",
@@ -334,6 +334,28 @@
     ]
    },
    {
+    "code": "002896",
+    "name": "",
+    "price": 63.4,
+    "date": "2026-12-24",
+    "score": 74.0,
+    "resonance": 1.0,
+    "bull": 11,
+    "bear": 1,
+    "edge_pp": -6.34,
+    "p_up": 43.7,
+    "bear_aligned": false,
+    "engine": "engine_v5",
+    "buyable": null,
+    "buyability_reason": "实时可成交状态缺失，需盘前/盘口复核",
+    "why": [
+     "趋势多头, 线值 52.99",
+     "MA5=60.26 MA20=56.81 偏离+6.08%",
+     "DIF=+1.394 前值+1.021 走强",
+     "RSV=87.7 (9日)"
+    ]
+   },
+   {
     "code": "002268",
     "name": "",
     "price": 27.15,
@@ -662,28 +684,6 @@
      "DIF=+0.125 前值+0.096 走强",
      "RSV=83.5 (9日)"
     ]
-   },
-   {
-    "code": "000528",
-    "name": "",
-    "price": 8.07,
-    "date": "2026-12-24",
-    "score": 71.7,
-    "resonance": 1.0,
-    "bull": 13,
-    "bear": 2,
-    "edge_pp": -6.21,
-    "p_up": 43.8,
-    "bear_aligned": false,
-    "engine": "engine_v5",
-    "buyable": null,
-    "buyability_reason": "实时可成交状态缺失，需盘前/盘口复核",
-    "why": [
-     "趋势多头, 线值 8.07",
-     "MA5=7.83 MA20=7.72 偏离+1.31%",
-     "DIF=+0.008 前值-0.019 走强",
-     "RSV=90.0 (9日)"
-    ]
    }
   ],
   "values": [
@@ -886,17 +886,17 @@
  "winrate": {
   "horizons": {
    "1": {
-    "n": 67159,
+    "n": 67168,
     "bull_win_rate": 44.7,
     "bull_ci": [
      44.33,
-     45.09
+     45.1
     ],
     "bear_win_rate": 55.7,
     "avg_ret_pct": -0.04
    },
    "3": {
-    "n": 66701,
+    "n": 66708,
     "bull_win_rate": 44.3,
     "bull_ci": [
      43.94,
@@ -906,7 +906,7 @@
     "avg_ret_pct": -0.01
    },
    "5": {
-    "n": 66035,
+    "n": 66039,
     "bull_win_rate": 43.9,
     "bull_ci": [
      43.56,
@@ -916,10 +916,10 @@
     "avg_ret_pct": 0.05
    },
    "10": {
-    "n": 65882,
-    "bull_win_rate": 43.7,
+    "n": 65928,
+    "bull_win_rate": 43.8,
     "bull_ci": [
-     43.36,
+     43.37,
      44.14
     ],
     "bear_win_rate": 56.2,
@@ -928,10 +928,10 @@
   },
   "top_indicators": [
    {
-    "bull_n": 62962,
+    "bull_n": 62971,
     "bull_win_rate": 43.7,
     "bull_win_rate_ci": [
-     43.28,
+     43.29,
      44.06
     ],
     "bear_n": 4197,
@@ -944,10 +944,10 @@
     "name": "SuperTrend"
    },
    {
-    "bull_n": 62299,
+    "bull_n": 62308,
     "bull_win_rate": 43.7,
     "bull_win_rate_ci": [
-     43.34,
+     43.35,
      44.12
     ],
     "bear_n": 3554,
@@ -960,23 +960,23 @@
     "name": "MA5/MA20"
    },
    {
-    "bull_n": 13564,
+    "bull_n": 13569,
     "bull_win_rate": 42.6,
     "bull_win_rate_ci": [
-     41.78,
-     43.45
+     41.8,
+     43.46
     ],
-    "bear_n": 21273,
+    "bear_n": 21275,
     "bear_win_rate": 57.1,
     "bear_win_rate_ci": [
-     56.4,
-     57.73
+     56.41,
+     57.74
     ],
     "evidence": "ok",
     "name": "RSI"
    },
    {
-    "bull_n": 61022,
+    "bull_n": 61031,
     "bull_win_rate": 43.7,
     "bull_win_rate_ci": [
      43.32,
@@ -992,11 +992,11 @@
     "name": "MACD"
    },
    {
-    "bull_n": 63217,
+    "bull_n": 63226,
     "bull_win_rate": 43.5,
     "bull_win_rate_ci": [
      43.15,
-     43.92
+     43.93
     ],
     "bear_n": 3942,
     "bear_win_rate": 55.7,
@@ -1008,8 +1008,8 @@
     "name": "KDJ(RSV)"
    }
   ],
-  "n_pred_files": 920,
-  "n_records": 77800
+  "n_pred_files": 921,
+  "n_records": 77850
  },
  "review": {
   "prev_snapshot": "engine_v5_2026-10-13.json",
@@ -1113,8 +1113,8 @@
   ]
  },
  "entry_plans": {
-  "n_candidates": 48,
-  "n_tradable": 45,
+  "n_candidates": 45,
+  "n_tradable": 42,
   "n_rejected": 3,
   "method": "entry zone = min(prev_close, vwap) - 0.5*ATR .. max(prev_close, vwap) + 0.3*ATR; stop = entry - 1.2*ATR; target = entry + 2.4*ATR",
   "rejected": [
@@ -1157,7 +1157,7 @@
     "code": "002448",
     "name": "中原内配",
     "group": "values",
-    "score": 0.6114,
+    "score": 0.6175,
     "also_in": null,
     "price": 9.95,
     "prev_close": 9.54,
@@ -1190,7 +1190,7 @@
     "code": "002559",
     "name": "亚威股份",
     "group": "values",
-    "score": 0.6068,
+    "score": 0.6125,
     "also_in": null,
     "price": 7.97,
     "prev_close": 7.82,
@@ -1203,72 +1203,6 @@
     "engine_v5_bull_bear": "14/0",
     "ban_pick_verdict": null,
     "pos240_pct": 15.1,
-    "overseas_bias": null,
-    "vetoes": [],
-    "actionable": true
-   },
-   {
-    "entry_zone": [
-     5.15,
-     5.46
-    ],
-    "entry_ref": 5.3,
-    "stop_loss": 5.01,
-    "target": 5.89,
-    "risk_pct": 5.47,
-    "reward_pct": 11.13,
-    "rr_ratio": 2.03,
-    "atr": 0.245,
-    "atr_pct": 4.58,
-    "code": "002366",
-    "name": "融发核电",
-    "group": "values",
-    "score": 0.5864,
-    "also_in": null,
-    "price": 5.35,
-    "prev_close": 5.27,
-    "chg_pct": 1.52,
-    "turnover": 5.49,
-    "pe": -143.35,
-    "amplitude": 4.93,
-    "time": "20261224161421",
-    "engine_v5_score": 71.9,
-    "engine_v5_bull_bear": "14/0",
-    "ban_pick_verdict": null,
-    "pos240_pct": 38.0,
-    "overseas_bias": null,
-    "vetoes": [],
-    "actionable": true
-   },
-   {
-    "entry_zone": [
-     18.63,
-     20.47
-    ],
-    "entry_ref": 19.55,
-    "stop_loss": 18.02,
-    "target": 22.61,
-    "risk_pct": 7.83,
-    "reward_pct": 15.65,
-    "rr_ratio": 2.0,
-    "atr": 1.277,
-    "atr_pct": 6.36,
-    "code": "002922",
-    "name": "伊戈尔",
-    "group": "values",
-    "score": 0.5364,
-    "also_in": null,
-    "price": 20.07,
-    "prev_close": 19.27,
-    "chg_pct": 4.15,
-    "turnover": 6.42,
-    "pe": 38.11,
-    "amplitude": 6.8,
-    "time": "20261224161421",
-    "engine_v5_score": null,
-    "engine_v5_bull_bear": null,
-    "ban_pick_verdict": null,
-    "pos240_pct": null,
     "overseas_bias": null,
     "vetoes": [],
     "actionable": true
@@ -1289,7 +1223,7 @@
     "code": "002107",
     "name": "沃华医药",
     "group": "values",
-    "score": 0.5091,
+    "score": 0.515,
     "also_in": null,
     "price": 5.61,
     "prev_close": 5.52,
@@ -1322,7 +1256,7 @@
     "code": "002787",
     "name": "华源控股",
     "group": "values",
-    "score": 0.5045,
+    "score": 0.495,
     "also_in": null,
     "price": 15.66,
     "prev_close": 15.01,
@@ -1355,7 +1289,7 @@
     "code": "000590",
     "name": "古汉医药",
     "group": "values",
-    "score": 0.4932,
+    "score": 0.4925,
     "also_in": null,
     "price": 7.12,
     "prev_close": 6.89,
@@ -1388,7 +1322,7 @@
     "code": "002526",
     "name": "山东矿机",
     "group": "values",
-    "score": 0.4159,
+    "score": 0.4175,
     "also_in": null,
     "price": 2.79,
     "prev_close": 2.7,
@@ -1440,39 +1374,6 @@
    },
    {
     "entry_zone": [
-     21.41,
-     23.22
-    ],
-    "entry_ref": 22.31,
-    "stop_loss": 20.81,
-    "target": 25.31,
-    "risk_pct": 6.72,
-    "reward_pct": 13.45,
-    "rr_ratio": 2.0,
-    "atr": 1.251,
-    "atr_pct": 5.5,
-    "code": "002933",
-    "name": "新兴装备",
-    "group": "values",
-    "score": 0.3909,
-    "also_in": null,
-    "price": 22.76,
-    "prev_close": 22.04,
-    "chg_pct": 3.27,
-    "turnover": 3.68,
-    "pe": 101.11,
-    "amplitude": 10.07,
-    "time": "20261224161430",
-    "engine_v5_score": null,
-    "engine_v5_bull_bear": null,
-    "ban_pick_verdict": null,
-    "pos240_pct": null,
-    "overseas_bias": null,
-    "vetoes": [],
-    "actionable": true
-   },
-   {
-    "entry_zone": [
      62.28,
      65.93
     ],
@@ -1487,7 +1388,7 @@
     "code": "000408",
     "name": "藏格矿业",
     "group": "values",
-    "score": 0.3818,
+    "score": 0.395,
     "also_in": null,
     "price": 64.64,
     "prev_close": 63.06,
@@ -1520,7 +1421,7 @@
     "code": "001312",
     "name": "福恩股份",
     "group": "values",
-    "score": 0.3773,
+    "score": 0.38,
     "also_in": null,
     "price": 15.6,
     "prev_close": 15.43,
@@ -1533,6 +1434,39 @@
     "engine_v5_bull_bear": null,
     "ban_pick_verdict": null,
     "pos240_pct": 24.4,
+    "overseas_bias": null,
+    "vetoes": [],
+    "actionable": true
+   },
+   {
+    "entry_zone": [
+     6.09,
+     6.38
+    ],
+    "entry_ref": 6.23,
+    "stop_loss": 5.99,
+    "target": 6.71,
+    "risk_pct": 3.85,
+    "reward_pct": 7.7,
+    "rr_ratio": 2.0,
+    "atr": 0.2,
+    "atr_pct": 3.2,
+    "code": "002543",
+    "name": "万和电气",
+    "group": "values",
+    "score": 0.365,
+    "also_in": null,
+    "price": 6.25,
+    "prev_close": 6.19,
+    "chg_pct": 0.97,
+    "turnover": 1.4,
+    "pe": -19.55,
+    "amplitude": 6.79,
+    "time": "20261224161433",
+    "engine_v5_score": null,
+    "engine_v5_bull_bear": null,
+    "ban_pick_verdict": null,
+    "pos240_pct": 18.3,
     "overseas_bias": null,
     "vetoes": [],
     "actionable": true
@@ -1553,7 +1487,7 @@
     "code": "000950",
     "name": "重药控股",
     "group": "values",
-    "score": 0.3568,
+    "score": 0.3625,
     "also_in": null,
     "price": 4.71,
     "prev_close": 4.65,
@@ -1586,7 +1520,7 @@
     "code": "002235",
     "name": "安妮股份",
     "group": "values",
-    "score": 0.3568,
+    "score": 0.36,
     "also_in": null,
     "price": 6.6,
     "prev_close": 6.5,
@@ -1599,39 +1533,6 @@
     "engine_v5_bull_bear": null,
     "ban_pick_verdict": null,
     "pos240_pct": 23.0,
-    "overseas_bias": null,
-    "vetoes": [],
-    "actionable": true
-   },
-   {
-    "entry_zone": [
-     6.09,
-     6.38
-    ],
-    "entry_ref": 6.23,
-    "stop_loss": 5.99,
-    "target": 6.71,
-    "risk_pct": 3.85,
-    "reward_pct": 7.7,
-    "rr_ratio": 2.0,
-    "atr": 0.2,
-    "atr_pct": 3.2,
-    "code": "002543",
-    "name": "万和电气",
-    "group": "values",
-    "score": 0.3568,
-    "also_in": null,
-    "price": 6.25,
-    "prev_close": 6.19,
-    "chg_pct": 0.97,
-    "turnover": 1.4,
-    "pe": -19.55,
-    "amplitude": 6.79,
-    "time": "20261224161433",
-    "engine_v5_score": null,
-    "engine_v5_bull_bear": null,
-    "ban_pick_verdict": null,
-    "pos240_pct": 18.3,
     "overseas_bias": null,
     "vetoes": [],
     "actionable": true
@@ -1652,7 +1553,7 @@
     "code": "002693",
     "name": "双成药业",
     "group": "values",
-    "score": 0.3227,
+    "score": 0.3325,
     "also_in": null,
     "price": 8.18,
     "prev_close": 8.04,
@@ -1685,7 +1586,7 @@
     "code": "001322",
     "name": "箭牌家居",
     "group": "values",
-    "score": 0.3182,
+    "score": 0.325,
     "also_in": null,
     "price": 5.8,
     "prev_close": 5.66,
@@ -1718,7 +1619,7 @@
     "code": "002289",
     "name": "宇顺电子",
     "group": "values",
-    "score": 0.4023,
+    "score": 0.4025,
     "also_in": null,
     "price": 22.7,
     "prev_close": 22.49,
@@ -1836,39 +1737,6 @@
    },
    {
     "entry_zone": [
-     24.35,
-     25.78
-    ],
-    "entry_ref": 25.07,
-    "stop_loss": 24.27,
-    "target": 26.67,
-    "risk_pct": 3.19,
-    "reward_pct": 6.38,
-    "rr_ratio": 2.0,
-    "atr": 0.667,
-    "atr_pct": 2.64,
-    "code": "002997",
-    "name": "瑞鹄模具",
-    "group": "signals",
-    "score": 75.3,
-    "also_in": null,
-    "price": 25.27,
-    "prev_close": 24.68,
-    "chg_pct": 2.39,
-    "turnover": 1.66,
-    "pe": 13.83,
-    "amplitude": 4.21,
-    "time": "20261224161445",
-    "engine_v5_score": null,
-    "engine_v5_bull_bear": null,
-    "ban_pick_verdict": null,
-    "pos240_pct": null,
-    "overseas_bias": null,
-    "vetoes": [],
-    "actionable": true
-   },
-   {
-    "entry_zone": [
      3.95,
      4.18
     ],
@@ -1894,39 +1762,6 @@
     "time": "20261224161457",
     "engine_v5_score": 75.1,
     "engine_v5_bull_bear": "13/1",
-    "ban_pick_verdict": null,
-    "pos240_pct": null,
-    "overseas_bias": null,
-    "vetoes": [],
-    "actionable": true
-   },
-   {
-    "entry_zone": [
-     11.53,
-     12.63
-    ],
-    "entry_ref": 12.08,
-    "stop_loss": 11.55,
-    "target": 13.15,
-    "risk_pct": 4.39,
-    "reward_pct": 8.86,
-    "rr_ratio": 2.02,
-    "atr": 0.445,
-    "atr_pct": 3.59,
-    "code": "002987",
-    "name": "京北方",
-    "group": "signals",
-    "score": 74.8,
-    "also_in": null,
-    "price": 12.38,
-    "prev_close": 11.75,
-    "chg_pct": 5.36,
-    "turnover": 6.27,
-    "pe": 43.26,
-    "amplitude": 5.36,
-    "time": "20261224161448",
-    "engine_v5_score": null,
-    "engine_v5_bull_bear": null,
     "ban_pick_verdict": null,
     "pos240_pct": null,
     "overseas_bias": null,
@@ -2125,39 +1960,6 @@
     "time": "20261224161500",
     "engine_v5_score": 74.0,
     "engine_v5_bull_bear": "14/2",
-    "ban_pick_verdict": null,
-    "pos240_pct": null,
-    "overseas_bias": null,
-    "vetoes": [],
-    "actionable": true
-   },
-   {
-    "entry_zone": [
-     58.19,
-     64.67
-    ],
-    "entry_ref": 61.43,
-    "stop_loss": 56.84,
-    "target": 70.61,
-    "risk_pct": 7.47,
-    "reward_pct": 14.94,
-    "rr_ratio": 2.0,
-    "atr": 3.825,
-    "atr_pct": 6.03,
-    "code": "002896",
-    "name": "中大力德",
-    "group": "signals",
-    "score": 74.0,
-    "also_in": null,
-    "price": 63.4,
-    "prev_close": 60.1,
-    "chg_pct": 5.49,
-    "turnover": 7.53,
-    "pe": 217.05,
-    "amplitude": 7.09,
-    "time": "20261224161442",
-    "engine_v5_score": null,
-    "engine_v5_bull_bear": null,
     "ban_pick_verdict": null,
     "pos240_pct": null,
     "overseas_bias": null,
@@ -2496,6 +2298,107 @@
    },
    {
     "entry_zone": [
+     5.15,
+     5.46
+    ],
+    "entry_ref": 5.3,
+    "stop_loss": 5.01,
+    "target": 5.89,
+    "risk_pct": 5.47,
+    "reward_pct": 11.13,
+    "rr_ratio": 2.03,
+    "atr": 0.245,
+    "atr_pct": 4.58,
+    "code": "002366",
+    "name": "融发核电",
+    "group": "signals",
+    "score": 71.9,
+    "also_in": [
+     "values"
+    ],
+    "price": 5.35,
+    "prev_close": 5.27,
+    "chg_pct": 1.52,
+    "turnover": 5.49,
+    "pe": -143.35,
+    "amplitude": 4.93,
+    "time": "20261224161421",
+    "engine_v5_score": 71.9,
+    "engine_v5_bull_bear": "14/0",
+    "ban_pick_verdict": null,
+    "pos240_pct": 38.0,
+    "overseas_bias": null,
+    "vetoes": [],
+    "actionable": true
+   },
+   {
+    "entry_zone": [
+     8.97,
+     9.53
+    ],
+    "entry_ref": 9.25,
+    "stop_loss": 8.89,
+    "target": 9.98,
+    "risk_pct": 3.89,
+    "reward_pct": 7.89,
+    "rr_ratio": 2.03,
+    "atr": 0.304,
+    "atr_pct": 3.25,
+    "code": "002284",
+    "name": "亚太股份",
+    "group": "signals",
+    "score": 71.8,
+    "also_in": null,
+    "price": 9.34,
+    "prev_close": 9.12,
+    "chg_pct": 2.41,
+    "turnover": 1.96,
+    "pe": 11.66,
+    "amplitude": 3.95,
+    "time": "20261224161415",
+    "engine_v5_score": 71.8,
+    "engine_v5_bull_bear": "14/0",
+    "ban_pick_verdict": null,
+    "pos240_pct": null,
+    "overseas_bias": null,
+    "vetoes": [],
+    "actionable": true
+   },
+   {
+    "entry_zone": [
+     7.81,
+     8.23
+    ],
+    "entry_ref": 8.02,
+    "stop_loss": 7.82,
+    "target": 8.42,
+    "risk_pct": 2.49,
+    "reward_pct": 4.99,
+    "rr_ratio": 2.0,
+    "atr": 0.165,
+    "atr_pct": 2.04,
+    "code": "000528",
+    "name": "柳    工",
+    "group": "signals",
+    "score": 71.7,
+    "also_in": null,
+    "price": 8.07,
+    "prev_close": 7.89,
+    "chg_pct": 2.28,
+    "turnover": 2.14,
+    "pe": 11.17,
+    "amplitude": 3.3,
+    "time": "20261224161454",
+    "engine_v5_score": 71.7,
+    "engine_v5_bull_bear": "13/2",
+    "ban_pick_verdict": null,
+    "pos240_pct": null,
+    "overseas_bias": null,
+    "vetoes": [],
+    "actionable": true
+   },
+   {
+    "entry_zone": [
      17.43,
      18.83
     ],
@@ -2629,10 +2532,10 @@
   ]
  },
  "engines": {
-  "engine_v5": "2026-12-24T23:32:26+08:00",
-  "ai_pick_v4": "2026-12-24T23:32:57+08:00",
-  "ban_pick": "2026-12-24T23:56:20+08:00",
-  "reflect_latest": "2026-12-24T23:59:31+08:00",
+  "engine_v5": "2026-12-25T00:47:41+08:00",
+  "ai_pick_v4": "2026-12-25T00:48:05+08:00",
+  "ban_pick": "2026-12-25T01:07:51+08:00",
+  "reflect_latest": "2026-12-25T01:10:09+08:00",
   "overseas_impact": "2026-10-16T18:23:35+08:00"
  },
  "disclaimer": "Rule engines on public data. Research reference only, not investment advice. Win rates are historical, not predictive."
