@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-24T11:13:31+08:00",
+ "ts": "2026-12-24T15:11:38+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
  "n_input": 376,
- "n_transmissions": 2,
+ "n_transmissions": 4,
  "n_rules": 16,
  "rules": [
   {
@@ -79,18 +79,48 @@
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
  "transmissions": [
   {
-   "title": "美高官被曝在海湖庄园爆发激烈冲突",
-   "source": "百度热搜",
-   "time": "2026-12-24T11:13:23+08:00",
-   "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E9%AB%98%E5%AE%98%E8%A2%AB%E6%9B%9D%E5%9C%A8%E6%B5%B7%E6%B9%96%E5%BA%84%E5%9B%AD%E7%88%86%E5%8F%91%E6%BF%80%E7%83%88%E5%86%B2%E7%AA%81",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
+   "title": "所谓经济寒冬论是流感病毒",
+   "source": "微博热搜",
+   "time": "2026-12-24T15:05:30+08:00",
+   "url": "https://s.weibo.com/weibo?q=%23%E6%89%80%E8%B0%93%E7%BB%8F%E6%B5%8E%E5%AF%92%E5%86%AC%E8%AE%BA%E6%98%AF%E6%B5%81%E6%84%9F%E7%97%85%E6%AF%92%23&t=31&band_rank=13&Refer=top",
+   "transmission_id": "epidemic",
+   "label": "疫情",
    "direct_bear": [],
    "direct_bull": [
     {
-     "sector": "军工",
+     "sector": "医药",
      "stocks": [
-      "002935"
+      "688137",
+      "688278",
+      "688806",
+      "300633",
+      "002030",
+      "688253",
+      "300760",
+      "920344",
+      "603087",
+      "600713"
+     ]
+    },
+    {
+     "sector": "医疗器械",
+     "stocks": [
+      "603976"
+     ]
+    },
+    {
+     "sector": "疫苗",
+     "stocks": [
+      "920575",
+      "301207",
+      "688276",
+      "300142",
+      "300841",
+      "300122",
+      "002007",
+      "300601",
+      "688739",
+      "688185"
      ]
     }
    ],
@@ -112,9 +142,12 @@
      ]
     },
     {
-     "sector": "旅游",
+     "sector": "餐饮",
      "stocks": [
-      "000888"
+      "000721",
+      "002186",
+      "605108",
+      "002306"
      ]
     }
    ],
@@ -128,10 +161,82 @@
    }
   },
   {
-   "title": "商品期货开盘，焦煤主力合约涨近3%，焦炭、沪银涨超1%。原油跌超4%，LU燃油、纯苯、燃料油、苯乙烯、液化气、沥青跌超3%。",
+   "title": "布伦特原油期货价格跌超1%",
+   "source": "财联社电报",
+   "time": "2026-12-24T14:44:25+08:00",
+   "url": "https://www.cls.cn/detail/2571515",
+   "transmission_id": "oil_up",
+   "label": "油价上涨",
+   "direct_bear": [],
+   "direct_bull": [],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空机场",
+     "stocks": [
+      "600004",
+      "600009",
+      "600515",
+      "000089",
+      "600897",
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
+    "trade_date": "2026-12-22",
+    "event_date": "2026-12-24",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "布伦特原油日内跌幅达1.0%，报87.55美元/桶。",
    "source": "华尔街见闻",
-   "time": "2026-12-24T11:13:19+08:00",
-   "url": "https://wallstreetcn.com/livenews/3220070",
+   "time": "2026-12-24T14:42:10+08:00",
+   "url": "https://wallstreetcn.com/livenews/3220177",
+   "transmission_id": "oil_up",
+   "label": "油价上涨",
+   "direct_bear": [],
+   "direct_bull": [],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空机场",
+     "stocks": [
+      "600004",
+      "600009",
+      "600515",
+      "000089",
+      "600897",
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
+    "trade_date": "2026-12-22",
+    "event_date": "2026-12-24",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "国内商品期货收盘 原油跌超5%",
+   "source": "cls",
+   "time": "2026-12-24T15:00:44+08:00",
+   "url": "https://www.cls.cn/detail/2571688",
    "transmission_id": "oil_down",
    "label": "油价下跌",
    "direct_bear": [],
