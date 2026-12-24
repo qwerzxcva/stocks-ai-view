@@ -17,8 +17,8 @@
         "dimensions": 9
       },
       "produced_by": "scripts/decision_engine.py",
-      "sha256": "40d365e845f896f4e392107345ca30c9b2075014423681d38d0473e020fe6c85",
-      "ts": "2026-12-25T01:07:19+08:00",
+      "sha256": "fb4edf5f844e5959b8d3c521597a16dd6d21871e1ae6852101110fac1cf439f5",
+      "ts": "2026-12-25T06:51:40+08:00",
       "version": "decision v2"
     },
     "engine_fusion": {
@@ -42,8 +42,8 @@
         ]
       },
       "produced_by": "scripts/engine_fusion.py",
-      "sha256": "47f4f77db900cb14588b053d56bc58c9d2b841f8b04e4acc3a8bd303d985093c",
-      "ts": "2026-12-25T01:08:31",
+      "sha256": "8485d1a3076cf368e7e133e2bf6db868d90a07fb6207e19d8589c467d880f4b2",
+      "ts": "2026-12-25T06:53:06",
       "version": "engine_fusion_v1"
     },
     "engine_spec": {
@@ -65,12 +65,12 @@
         "weight_policy": "{'file': 'data/engine_weights.json', 'wr"
       },
       "produced_by": "scripts/engine_spec.py",
-      "sha256": "d8d2008960f549d3a810c7906e9a24e591c1e385e6f87bb61b996eaf59d42cec",
+      "sha256": "3b09f284740bbac54b1ae034f45e20dc1b00b46440908ad12197bffa077fdc45",
       "ts": "",
       "version": "3.3.0"
     },
     "market_phase": {
-      "age_hours": 1362.8,
+      "age_hours": 0.8,
       "baseline": {
         "n_daily": 0,
         "n_phases": 90
@@ -84,12 +84,12 @@
         "phase_labels": []
       },
       "produced_by": "scripts/phase_runner.py",
-      "sha256": "e85e55b5193bdd969be8f0cd7257af6b574ca692db58ae0da690a292335a2065",
-      "ts": "2026-10-29T06:37:01",
+      "sha256": "8e81e7b0bde0a4ccb56c90091d81d8318605a7ae0881ecaab8ebe7225c01741b",
+      "ts": "2026-12-25T06:23:18",
       "version": "market_phase_v1"
     },
     "strategy_card": {
-      "age_hours": 1706.1,
+      "age_hours": 0.3,
       "baseline": {
         "alpha_pp": 6.7,
         "baseline_5d": 48.8,
@@ -105,17 +105,17 @@
         "strategy": "B规则(低位+温和量+涨0-5%)+5日持有"
       },
       "produced_by": "scripts/strategy_card.py",
-      "sha256": "a5069c2b6f6a6ae0cb1ba2e215da6e8dbdad5b94411db4f37a3707b9f4c81d15",
-      "ts": "2026-10-14T23:23:50",
+      "sha256": "663ac30fdf09fec8ce2e8ea1c3eb83672c424ae71fd832993bd8b921aa0b62ba",
+      "ts": "2026-12-25T06:53:04",
       "version": "strategy_card_v1"
     },
     "walkforward": {
-      "age_hours": 1709.7,
+      "age_hours": 0.3,
       "baseline": {
-        "mean_is_win": 47.2,
-        "mean_oos_win": 48.62,
-        "n_folds_valid": 45,
-        "oos_vs_is_decay": -1.42
+        "mean_is_win": 48.36,
+        "mean_oos_win": 48.53,
+        "n_folds_valid": 46,
+        "oos_vs_is_decay": -0.17
       },
       "consumers": [
         "SignalCalibration.kt"
@@ -123,7 +123,7 @@
       "file": "data/walkforward.json",
       "max_age_hours": 168,
       "params": {
-        "end": "2026-10-14",
+        "end": "2026-10-26",
         "horizon_days": 5,
         "start": "2023-11-20",
         "step_days": 20,
@@ -131,8 +131,8 @@
         "train_days": 120
       },
       "produced_by": "scripts/walkforward.py",
-      "sha256": "74be1af291abe437e4ddfffbea1ace3597471976012f431da2c835ba2434be51",
-      "ts": "2026-10-14T19:45:52",
+      "sha256": "f011e7a34b5753fe09994b88706b219a660cd76e125ec39d8a2b2f84353ea10e",
+      "ts": "2026-12-25T06:55:27",
       "version": "walkforward_v1"
     },
     "weight_calibration": {
@@ -180,12 +180,12 @@
         "preferred_horizon": 5
       },
       "produced_by": "scripts/weight_calibrator_v3.py",
-      "sha256": "50539d2dd2501c9b27442677563c059bd614ed56667c3c3a4fd191cc7861c664",
-      "ts": "2026-12-25T01:25:36+08:00",
+      "sha256": "bf5eb9157249f9d9b2171b5fefd2911a8b44ded6dd39f892e809b643e9c1d9f4",
+      "ts": "2026-12-25T07:10:29+08:00",
       "version": "weight_calibrator_v3"
     }
   },
-  "generated_at": "2026-12-25T01:26:55+08:00",
+  "generated_at": "2026-12-25T07:11:39+08:00",
   "generator": "scripts/build_engine_manifest.py",
   "schema": 1
 }
