@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-24T15:52:41+08:00",
+  "ts": "2026-12-24T17:11:07+08:00",
   "engine": "ai_pick v4 (移植自 jiegengxiangjianxue1/stocks-algo)",
   "date": "2026-12-24",
   "data_date": "2026-12-24",
@@ -7,12 +7,12 @@
   "provenance": {
     "source": "bulk day_qfq",
     "confidence": "high",
-    "snapshot_ts": "2026-12-24T15:52:41+08:00"
+    "snapshot_ts": "2026-12-24T17:11:07+08:00"
   },
-  "n_scanned": 1412,
+  "n_scanned": 1529,
   "n_candidates": 18,
   "global": {
-    "global_score": 1.85,
+    "global_score": 2.3,
     "global_mood": "neutral",
     "pos_weight": 0.25,
     "suggest": "全球中性: 维持半仓纪律"
@@ -75,11 +75,11 @@
       "price": 20.07,
       "ret_pct": 4.15,
       "vratio": 1.62,
-      "pos240_pct": 18.4,
+      "pos240_pct": 17.2,
       "close_pos": 0.519,
       "mom60_pct": 0.6,
       "zt_genes": 0,
-      "score": 0.5273,
+      "score": 0.5364,
       "pattern_bonus": 0
     },
     {
@@ -218,21 +218,6 @@
       "pattern_bonus": 0
     },
     {
-      "code": "002543",
-      "symbol": "sz002543",
-      "date": "2026-12-24",
-      "name": "万和电气",
-      "price": 6.25,
-      "ret_pct": 0.97,
-      "vratio": 1.84,
-      "pos240_pct": 18.3,
-      "close_pos": 0.405,
-      "mom60_pct": -23.59,
-      "zt_genes": 0,
-      "score": 0.3659,
-      "pattern_bonus": 0
-    },
-    {
       "code": "000950",
       "symbol": "sz000950",
       "date": "2026-12-24",
@@ -259,6 +244,21 @@
       "close_pos": 0.468,
       "mom60_pct": -9.84,
       "zt_genes": 1,
+      "score": 0.3568,
+      "pattern_bonus": 0
+    },
+    {
+      "code": "002543",
+      "symbol": "sz002543",
+      "date": "2026-12-24",
+      "name": "万和电气",
+      "price": 6.25,
+      "ret_pct": 0.97,
+      "vratio": 1.84,
+      "pos240_pct": 18.3,
+      "close_pos": 0.405,
+      "mom60_pct": -23.59,
+      "zt_genes": 0,
       "score": 0.3568,
       "pattern_bonus": 0
     },
@@ -294,7 +294,7 @@
     }
   ],
   "meta": {
-    "source": "bulk day_qfq_*.csv (5635 只)",
+    "source": "bulk day_qfq_*.csv (5636 只)",
     "formula": "量比0.20 + 60日RPS0.20 + 240日低位0.20 + 涨停基因0.15 + 收盘位置0.15 + 换手温和0.10",
     "hard_rules": "未涨停 + 涨幅0.5-5% + 240日位<60% + 量比1.5-2.5",
     "pattern_bonus": "停机坪/高而窄旗形+0.08, 无大幅回撤+0.04",
