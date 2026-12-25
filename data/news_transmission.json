@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-25T23:14:03+08:00",
+ "ts": "2026-12-26T05:49:57+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
- "n_input": 367,
- "n_transmissions": 6,
+ "n_input": 366,
+ "n_transmissions": 10,
  "n_rules": 16,
  "rules": [
   {
@@ -79,9 +79,198 @@
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
  "transmissions": [
   {
+   "title": "德国梅前州暴发禽流感 扑杀约25万只家禽",
+   "source": "cls",
+   "time": "2026-12-26T05:42:52+08:00",
+   "url": "https://www.cls.cn/detail/2573376",
+   "transmission_id": "epidemic",
+   "label": "疫情",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "医药",
+     "stocks": [
+      "688137",
+      "688278",
+      "688806",
+      "300633",
+      "002030",
+      "688253",
+      "300760",
+      "920344",
+      "603087",
+      "600713"
+     ]
+    },
+    {
+     "sector": "医疗器械",
+     "stocks": [
+      "300341"
+     ]
+    },
+    {
+     "sector": "疫苗",
+     "stocks": [
+      "920575",
+      "301207",
+      "688276",
+      "300142",
+      "300841",
+      "300122",
+      "002007",
+      "300601",
+      "688739",
+      "688185"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000888"
+     ]
+    },
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "002389"
+     ]
+    },
+    {
+     "sector": "餐饮",
+     "stocks": [
+      "000721",
+      "002186",
+      "605108",
+      "002306",
+      "600258"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-25",
+    "event_date": "2026-12-26",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "报道：伊朗战争迫使航司绕飞，行业年度燃油账单激增1200亿美元",
+   "source": "华尔街见闻",
+   "time": "2026-12-26T05:49:44+08:00",
+   "url": "https://wallstreetcn.com/livenews/3221090",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "军工",
+     "stocks": [
+      "002338",
+      "000026"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "002389"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000888"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-25",
+    "event_date": "2026-12-26",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "美国联邦众议员Ro Khanna：古巴对美国不构成威胁，不需要再打一场战争。",
+   "source": "华尔街见闻",
+   "time": "2026-12-26T05:49:44+08:00",
+   "url": "https://wallstreetcn.com/livenews/3221079",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "军工",
+     "stocks": [
+      "002338",
+      "000026"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "002389"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000888"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-25",
+    "event_date": "2026-12-26",
+    "matched_codes": []
+   }
+  },
+  {
    "title": "外交部：日方把侵略扩张包装为所谓为国捐躯，根本目的是为“再军事化”开道",
    "source": "澎湃新闻",
-   "time": "2026-12-25T23:13:36+08:00",
+   "time": "2026-12-26T05:49:50+08:00",
    "url": "https://www.thepaper.cn/newsDetail_forward_34785431",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
@@ -124,14 +313,14 @@
     "status": "insufficient",
     "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
     "trade_date": "2026-12-25",
-    "event_date": "2026-12-25",
+    "event_date": "2026-12-26",
     "matched_codes": []
    }
   },
   {
    "title": "当战争进入“三无”时代｜低成本无人机改写规则，战争为何愈发难收场？",
    "source": "澎湃新闻",
-   "time": "2026-12-25T23:13:36+08:00",
+   "time": "2026-12-26T05:49:50+08:00",
    "url": "https://www.thepaper.cn/newsDetail_forward_34653413",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
@@ -174,14 +363,14 @@
     "status": "insufficient",
     "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
     "trade_date": "2026-12-25",
-    "event_date": "2026-12-25",
+    "event_date": "2026-12-26",
     "matched_codes": []
    }
   },
   {
    "title": "古巴如何应对美方军事干预？专家：可从3个方面入手",
    "source": "凤凰网",
-   "time": "2026-12-25T22:43:42+08:00",
+   "time": "2026-12-26T05:49:51+08:00",
    "url": "https://original.ifeng.com/c/8z9L1eQ4dcq",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
@@ -224,14 +413,14 @@
     "status": "insufficient",
     "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
     "trade_date": "2026-12-25",
-    "event_date": "2026-12-25",
+    "event_date": "2026-12-26",
     "matched_codes": []
    }
   },
   {
    "title": "外交部回应美芯片出口管制法案",
    "source": "抖音热点",
-   "time": "2026-12-25T22:43:57+08:00",
+   "time": "2026-12-26T05:49:48+08:00",
    "url": "https://www.douyin.com/hot/2834166",
    "transmission_id": "export_control",
    "label": "出口管制/制裁",
@@ -251,7 +440,7 @@
     "status": "insufficient",
     "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
     "trade_date": "2026-12-25",
-    "event_date": "2026-12-25",
+    "event_date": "2026-12-26",
     "matched_codes": []
    },
    "note": "制裁对本土供应链是国产替代逻辑, 双向: 依赖进口的环节 bear"
@@ -259,7 +448,7 @@
   {
    "title": "美国会通过芯片出口管制法案有何影响",
    "source": "今日头条",
-   "time": "2026-12-25T22:47:34+08:00",
+   "time": "2026-12-26T05:49:48+08:00",
    "url": "https://www.toutiao.com/trending/7722914200573447722/",
    "transmission_id": "export_control",
    "label": "出口管制/制裁",
@@ -279,7 +468,35 @@
     "status": "insufficient",
     "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
     "trade_date": "2026-12-25",
-    "event_date": "2026-12-25",
+    "event_date": "2026-12-26",
+    "matched_codes": []
+   },
+   "note": "制裁对本土供应链是国产替代逻辑, 双向: 依赖进口的环节 bear"
+  },
+  {
+   "title": "商务部回应美拟签署出口管制法案",
+   "source": "百度热搜",
+   "time": "2026-12-26T05:49:49+08:00",
+   "url": "https://www.baidu.com/s?wd=%E5%95%86%E5%8A%A1%E9%83%A8%E5%9B%9E%E5%BA%94%E7%BE%8E%E6%8B%9F%E7%AD%BE%E7%BD%B2%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88",
+   "transmission_id": "export_control",
+   "label": "出口管制/制裁",
+   "direct_bear": [],
+   "direct_bull": [],
+   "inverse_bull": [
+    {
+     "sector": "自主可控",
+     "stocks": [
+      "002414"
+     ]
+    }
+   ],
+   "inverse_bear": [],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-25",
+    "event_date": "2026-12-26",
     "matched_codes": []
    },
    "note": "制裁对本土供应链是国产替代逻辑, 双向: 依赖进口的环节 bear"
@@ -287,7 +504,7 @@
   {
    "title": "人民锐评：美国的出口管制，中国的突破阶梯",
    "source": "澎湃新闻",
-   "time": "2026-12-25T23:13:36+08:00",
+   "time": "2026-12-26T05:49:50+08:00",
    "url": "https://www.thepaper.cn/newsDetail_forward_34783709",
    "transmission_id": "export_control",
    "label": "出口管制/制裁",
@@ -307,7 +524,7 @@
     "status": "insufficient",
     "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
     "trade_date": "2026-12-25",
-    "event_date": "2026-12-25",
+    "event_date": "2026-12-26",
     "matched_codes": []
    },
    "note": "制裁对本土供应链是国产替代逻辑, 双向: 依赖进口的环节 bear"

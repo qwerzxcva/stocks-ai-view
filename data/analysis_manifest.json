@@ -1,20 +1,24 @@
 {
- "ts": "2026-12-26T01:36:43+08:00",
+ "ts": "2026-12-26T05:51:59+08:00",
  "engine": "build_analysis_manifest.py",
- "trading_date": "20261225",
+ "trading_date": "20261226",
  "session_state": "unknown",
  "pipeline_status": "partial",
- "stale_count": 7,
+ "stale_count": 11,
  "missing_count": 0,
  "no_timestamp_count": 0,
  "stale_files": [
   "latest.json",
-  "market_now.json",
-  "global_markets.json",
-  "global_kline.json",
+  "overseas_linkage.json",
+  "overseas_impact.json",
   "premarket_picks.json",
   "midday_picks.json",
-  "multidim.json"
+  "multidim.json",
+  "horizon_features.json",
+  "reflect_latest.json",
+  "winrate_matrix.json",
+  "kline_sim.json",
+  "walkforward.json"
  ],
  "missing_files": [],
  "no_timestamp_files": [],
@@ -23,18 +27,18 @@
    "status": "stale",
    "files": {
     "latest.json": {
-     "ts": "2026-12-25T23:11:37.619118+08:00",
-     "age_hours": 2.42,
+     "ts": "2026-12-26T02:44:00.253349+08:00",
+     "age_hours": 3.13,
      "threshold_hours": 2,
      "status": "stale",
-     "size_bytes": 67571
+     "size_bytes": 74472
     },
     "market_now.json": {
-     "ts": "2026-12-25T23:12:26+08:00",
-     "age_hours": 2.4,
+     "ts": "2026-12-26T04:32:09+08:00",
+     "age_hours": 1.33,
      "threshold_hours": 2,
-     "status": "stale",
-     "size_bytes": 28236
+     "status": "fresh",
+     "size_bytes": 28231
     }
    }
   },
@@ -42,32 +46,32 @@
    "status": "stale",
    "files": {
     "global_markets.json": {
-     "ts": "2026-12-25T23:14:08+08:00",
-     "age_hours": 2.38,
+     "ts": "2026-12-26T05:50:03+08:00",
+     "age_hours": 0.03,
      "threshold_hours": 2,
-     "status": "stale",
-     "size_bytes": 11982
+     "status": "fresh",
+     "size_bytes": 12094
     },
     "global_kline.json": {
-     "ts": "2026-12-25T23:14:30+08:00",
-     "age_hours": 2.37,
+     "ts": "2026-12-26T05:50:26+08:00",
+     "age_hours": 0.03,
      "threshold_hours": 2,
-     "status": "stale",
-     "size_bytes": 779692
+     "status": "fresh",
+     "size_bytes": 633666
     },
     "overseas_linkage.json": {
      "ts": "2026-12-26T01:11:02+08:00",
-     "age_hours": 0.43,
+     "age_hours": 4.68,
      "threshold_hours": 2,
-     "status": "fresh",
+     "status": "stale",
      "size_bytes": 24894
     },
     "overseas_impact.json": {
-     "ts": "2026-12-26T01:36:43+08:00",
-     "age_hours": 0.0,
+     "ts": "2026-10-16T18:23:35+08:00",
+     "age_hours": 1691.47,
      "threshold_hours": 2,
-     "status": "fresh",
-     "size_bytes": 8082
+     "status": "stale",
+     "size_bytes": 7065
     }
    }
   },
@@ -75,46 +79,46 @@
    "status": "fresh",
    "files": {
     "hot_news.json": {
-     "ts": "2026-12-25T23:13:38+08:00",
-     "age_hours": 2.38,
+     "ts": "2026-12-26T05:49:52+08:00",
+     "age_hours": 0.04,
      "threshold_hours": 4,
      "status": "fresh",
-     "size_bytes": 111243
+     "size_bytes": 111670
     },
     "news_extra.json": {
-     "ts": "2026-12-25T23:13:30+08:00",
-     "age_hours": 2.39,
+     "ts": "2026-12-26T05:49:43+08:00",
+     "age_hours": 0.04,
      "threshold_hours": 4,
      "status": "fresh",
-     "size_bytes": 15035
+     "size_bytes": 14134
     },
     "hot_themes.json": {
-     "ts": "2026-12-25T23:14:03+08:00",
-     "age_hours": 2.38,
+     "ts": "2026-12-26T05:49:57+08:00",
+     "age_hours": 0.03,
      "threshold_hours": 4,
      "status": "fresh",
-     "size_bytes": 8707
+     "size_bytes": 7469
     },
     "mainline.json": {
-     "ts": "2026-12-25T23:14:03+08:00",
-     "age_hours": 2.38,
+     "ts": "2026-12-26T05:49:57+08:00",
+     "age_hours": 0.03,
      "threshold_hours": 4,
      "status": "fresh",
-     "size_bytes": 5799
+     "size_bytes": 5007
     },
     "recent_mainlines.json": {
-     "ts": "2026-12-26T01:36:24+08:00",
-     "age_hours": 0.01,
+     "ts": "2026-12-26T05:49:57+08:00",
+     "age_hours": 0.03,
      "threshold_hours": 4,
      "status": "fresh",
-     "size_bytes": 24473
+     "size_bytes": 23688
     },
     "hot_impact.json": {
-     "ts": "2026-12-25T23:12:02.845241+08:00",
-     "age_hours": 2.41,
+     "ts": "2026-12-26T04:31:58.417872+08:00",
+     "age_hours": 1.33,
      "threshold_hours": 4,
      "status": "fresh",
-     "size_bytes": 11348
+     "size_bytes": 6913
     }
    }
   },
@@ -123,35 +127,35 @@
    "files": {
     "premarket_picks.json": {
      "ts": "2026-12-25T11:41:51+08:00",
-     "age_hours": 13.91,
+     "age_hours": 18.17,
      "threshold_hours": 8,
      "status": "stale",
      "size_bytes": 13125
     },
     "midday_picks.json": {
      "ts": "2026-12-25T11:43:53+08:00",
-     "age_hours": 13.88,
+     "age_hours": 18.14,
      "threshold_hours": 8,
      "status": "stale",
      "size_bytes": 1336
     },
     "ai_pick_v4.json": {
      "ts": "2026-12-26T00:54:32+08:00",
-     "age_hours": 0.7,
+     "age_hours": 4.96,
      "threshold_hours": 8,
      "status": "fresh",
      "size_bytes": 6075
     },
     "today_picks.json": {
      "ts": "2026-12-26T01:36:24+08:00",
-     "age_hours": 0.01,
+     "age_hours": 4.26,
      "threshold_hours": 8,
      "status": "fresh",
      "size_bytes": 52320
     },
     "prediction_bundle.json": {
      "ts": "2026-12-26T01:36:24+08:00",
-     "age_hours": 0.01,
+     "age_hours": 4.26,
      "threshold_hours": 8,
      "status": "fresh",
      "size_bytes": 17860
@@ -163,106 +167,106 @@
    "files": {
     "engine_v5.json": {
      "ts": "2026-12-26T00:54:10+08:00",
-     "age_hours": 0.71,
+     "age_hours": 4.96,
      "threshold_hours": 8,
      "status": "fresh",
      "size_bytes": 240446
     },
     "multidim.json": {
      "ts": "2026-12-25T06:51:39+08:00",
-     "age_hours": 18.75,
+     "age_hours": 23.01,
      "threshold_hours": 8,
      "status": "stale",
      "size_bytes": 49190
     },
     "decision.json": {
      "ts": "2026-12-26T01:18:02+08:00",
-     "age_hours": 0.31,
+     "age_hours": 4.57,
      "threshold_hours": 8,
      "status": "fresh",
      "size_bytes": 21295
     },
     "trend_strength.json": {
      "ts": "2026-12-26T00:56:58+08:00",
-     "age_hours": 0.66,
+     "age_hours": 4.92,
      "threshold_hours": 8,
      "status": "fresh",
      "size_bytes": 216269
     },
     "auction_engine.json": {
      "ts": "2026-12-26T01:10:42+08:00",
-     "age_hours": 0.43,
+     "age_hours": 4.69,
      "threshold_hours": 8,
      "status": "fresh",
      "size_bytes": 19202
     },
     "bull_bear_debate.json": {
      "ts": "2026-12-26T01:36:24+08:00",
-     "age_hours": 0.01,
+     "age_hours": 4.26,
      "threshold_hours": 8,
      "status": "fresh",
      "size_bytes": 59132
     },
     "pool_audit.json": {
      "ts": "2026-12-26T01:36:43+08:00",
-     "age_hours": 0.0,
+     "age_hours": 4.25,
      "threshold_hours": 8,
      "status": "fresh",
      "size_bytes": 5032
     },
     "horizon_features.json": {
      "ts": "2026-12-25T18:10:59.037324+08:00",
-     "age_hours": 7.43,
+     "age_hours": 11.68,
      "threshold_hours": 8,
-     "status": "fresh",
+     "status": "stale",
      "size_bytes": 3127315
     }
    }
   },
   "review": {
-   "status": "fresh",
+   "status": "stale",
    "files": {
     "daily_brief.json": {
-     "ts": "2026-12-25T21:39:13+08:00",
-     "age_hours": 3.96,
+     "ts": "2026-12-26T03:50:04+08:00",
+     "age_hours": 2.03,
      "threshold_hours": 30,
      "status": "fresh",
-     "size_bytes": 9108
+     "size_bytes": 9170
     },
     "ai_review.json": {
-     "ts": "2026-12-26T00:23:01+08:00",
-     "age_hours": 1.23,
+     "ts": "2026-12-26T01:36:51+08:00",
+     "age_hours": 4.25,
      "threshold_hours": 30,
      "status": "fresh",
-     "size_bytes": 4043
+     "size_bytes": 4003
     },
     "reflect_latest.json": {
-     "ts": "2026-12-26T01:20:37+08:00",
-     "age_hours": 0.27,
+     "ts": "2026-10-17T10:58:26+08:00",
+     "age_hours": 1674.89,
      "threshold_hours": 30,
-     "status": "fresh",
-     "size_bytes": 18769
+     "status": "stale",
+     "size_bytes": 16203
     },
     "winrate_matrix.json": {
-     "ts": "2026-12-26T01:20:38+08:00",
-     "age_hours": 0.27,
+     "ts": "2026-12-20T05:01:28+08:00",
+     "age_hours": 144.84,
      "threshold_hours": 30,
-     "status": "fresh",
-     "size_bytes": 1434
+     "status": "stale",
+     "size_bytes": 1431
     },
     "kline_sim.json": {
-     "ts": "2026-12-26T01:19:16+08:00",
-     "age_hours": 0.29,
+     "ts": "2026-12-20T05:01:29+08:00",
+     "age_hours": 144.84,
      "threshold_hours": 30,
-     "status": "fresh",
-     "size_bytes": 6551
+     "status": "stale",
+     "size_bytes": 1791
     },
     "walkforward.json": {
-     "ts": "2026-12-26T01:20:58",
-     "age_hours": 0.26,
+     "ts": "2026-10-14T19:45:52",
+     "age_hours": 1738.1,
      "threshold_hours": 30,
-     "status": "fresh",
-     "size_bytes": 20280
+     "status": "stale",
+     "size_bytes": 19780
     }
    }
   }
