@@ -1,10 +1,10 @@
 {
- "ts": "2026-12-26T16:21:39+08:00",
+ "ts": "2026-12-26T17:41:34+08:00",
  "engine": "weight_calibrator_v3 (分层 + 相对权重 + 市况适配)",
  "min_n": 5000,
  "horizons": {
   "1": {
-   "n": 67418,
+   "n": 67335,
    "bull_win_rate": 44.7,
    "bull_ci": [
     44.32,
@@ -15,11 +15,11 @@
     53.65,
     57.73
    ],
-   "avg_ret_pct": -0.05,
+   "avg_ret_pct": -0.04,
    "raw_win_rate": 44.5
   },
   "3": {
-   "n": 66856,
+   "n": 66811,
    "bull_win_rate": 44.3,
    "bull_ci": [
     43.92,
@@ -34,11 +34,11 @@
    "raw_win_rate": 44.1
   },
   "5": {
-   "n": 66439,
-   "bull_win_rate": 43.8,
+   "n": 66412,
+   "bull_win_rate": 43.9,
    "bull_ci": [
-    43.42,
-    44.19
+    43.52,
+    44.29
    ],
    "bear_win_rate": 56.7,
    "bear_ci": [
@@ -49,11 +49,11 @@
    "raw_win_rate": 43.7
   },
   "10": {
-   "n": 65928,
-   "bull_win_rate": 43.8,
+   "n": 65846,
+   "bull_win_rate": 43.7,
    "bull_ci": [
-    43.41,
-    44.19
+    43.31,
+    44.09
    ],
    "bear_win_rate": 56.2,
    "bear_ci": [
@@ -61,28 +61,28 @@
     58.23
    ],
    "avg_ret_pct": 0.28,
-   "raw_win_rate": 43.7
+   "raw_win_rate": 43.6
   }
  },
  "indicators": [
   {
    "indicator": "Donchian20",
-   "quality": 51.1,
+   "quality": 51.0,
    "n": 20586,
    "bull_win_rate": 45.1,
    "bull_ci": [
     44.42,
     45.78
    ],
-   "bear_win_rate": 57.1,
-   "bear_n": 4414,
+   "bear_win_rate": 56.9,
+   "bear_n": 4386,
    "edge": -4.9,
    "rel_weight": 0.5
   },
   {
    "indicator": "Choppiness",
    "quality": 42.8,
-   "n": 24228,
+   "n": 24217,
    "bull_win_rate": 44.1,
    "bull_ci": [
     43.48,
@@ -96,21 +96,35 @@
   {
    "indicator": "UltimateOsc",
    "quality": 51.1,
-   "n": 55999,
+   "n": 55924,
    "bull_win_rate": 43.8,
    "bull_ci": [
     43.39,
     44.21
    ],
    "bear_win_rate": 58.4,
-   "bear_n": 5779,
+   "bear_n": 5778,
+   "edge": -6.2,
+   "rel_weight": 0.3
+  },
+  {
+   "indicator": "CMO",
+   "quality": 48.4,
+   "n": 57322,
+   "bull_win_rate": 43.8,
+   "bull_ci": [
+    43.39,
+    44.21
+   ],
+   "bear_win_rate": 53.0,
+   "bear_n": 1301,
    "edge": -6.2,
    "rel_weight": 0.3
   },
   {
    "indicator": "MA5/MA20",
    "quality": 51.0,
-   "n": 62558,
+   "n": 62475,
    "bull_win_rate": 43.7,
    "bull_ci": [
     43.31,
@@ -124,35 +138,21 @@
   {
    "indicator": "MACD",
    "quality": 50.8,
-   "n": 61272,
+   "n": 61196,
    "bull_win_rate": 43.7,
    "bull_ci": [
     43.31,
     44.09
    ],
-   "bear_win_rate": 57.9,
-   "bear_n": 6146,
-   "edge": -6.3,
-   "rel_weight": 0.285
-  },
-  {
-   "indicator": "CMO",
-   "quality": 48.4,
-   "n": 57394,
-   "bull_win_rate": 43.7,
-   "bull_ci": [
-    43.29,
-    44.11
-   ],
-   "bear_win_rate": 53.0,
-   "bear_n": 1301,
+   "bear_win_rate": 57.8,
+   "bear_n": 6139,
    "edge": -6.3,
    "rel_weight": 0.285
   },
   {
    "indicator": "BOLL/Keltner",
    "quality": 46.9,
-   "n": 59422,
+   "n": 59358,
    "bull_win_rate": 43.7,
    "bull_ci": [
     43.3,
@@ -165,22 +165,22 @@
   },
   {
    "indicator": "SuperTrend",
-   "quality": 50.8,
-   "n": 63221,
+   "quality": 50.7,
+   "n": 63150,
    "bull_win_rate": 43.6,
    "bull_ci": [
     43.21,
     43.99
    ],
-   "bear_win_rate": 58.0,
-   "bear_n": 4197,
+   "bear_win_rate": 57.8,
+   "bear_n": 4185,
    "edge": -6.4,
    "rel_weight": 0.269
   },
   {
    "indicator": "VWMA",
    "quality": 50.7,
-   "n": 63992,
+   "n": 63909,
    "bull_win_rate": 43.6,
    "bull_ci": [
     43.22,
@@ -194,7 +194,7 @@
   {
    "indicator": "Vortex",
    "quality": 50.5,
-   "n": 63583,
+   "n": 63500,
    "bull_win_rate": 43.6,
    "bull_ci": [
     43.21,
@@ -208,91 +208,91 @@
   {
    "indicator": "A/D Line",
    "quality": 50.1,
-   "n": 59085,
+   "n": 59010,
    "bull_win_rate": 43.6,
    "bull_ci": [
     43.2,
     44.0
    ],
    "bear_win_rate": 56.6,
-   "bear_n": 8333,
+   "bear_n": 8325,
    "edge": -6.4,
    "rel_weight": 0.269
   },
   {
    "indicator": "Pivot",
    "quality": 49.9,
-   "n": 52399,
+   "n": 52318,
    "bull_win_rate": 43.6,
    "bull_ci": [
     43.18,
     44.03
    ],
    "bear_win_rate": 56.2,
-   "bear_n": 15019,
+   "bear_n": 15017,
    "edge": -6.4,
    "rel_weight": 0.269
   },
   {
    "indicator": "ElderForce",
-   "quality": 50.1,
-   "n": 64934,
+   "quality": 50.0,
+   "n": 64861,
    "bull_win_rate": 43.5,
    "bull_ci": [
     43.12,
     43.88
    ],
-   "bear_win_rate": 56.8,
-   "bear_n": 2484,
+   "bear_win_rate": 56.6,
+   "bear_n": 2474,
    "edge": -6.5,
    "rel_weight": 0.254
   },
   {
    "indicator": "KDJ(RSV)",
-   "quality": 49.6,
-   "n": 63476,
+   "quality": 49.5,
+   "n": 63403,
    "bull_win_rate": 43.5,
    "bull_ci": [
     43.11,
     43.89
    ],
-   "bear_win_rate": 55.7,
-   "bear_n": 3942,
+   "bear_win_rate": 55.6,
+   "bear_n": 3932,
    "edge": -6.5,
    "rel_weight": 0.254
   },
   {
    "indicator": "HullMA",
    "quality": 49.5,
-   "n": 56273,
+   "n": 56208,
    "bull_win_rate": 43.5,
    "bull_ci": [
     43.09,
     43.91
    ],
    "bear_win_rate": 55.5,
-   "bear_n": 11145,
+   "bear_n": 11127,
    "edge": -6.5,
    "rel_weight": 0.254
   },
   {
    "indicator": "RSI",
    "quality": 49.7,
-   "n": 13618,
+   "n": 13589,
    "bull_win_rate": 42.5,
    "bull_ci": [
     41.67,
     43.33
    ],
    "bear_win_rate": 56.9,
-   "bear_n": 21338,
+   "bear_n": 21328,
    "edge": -7.5,
    "rel_weight": 0.1
   }
  ],
  "market_advice": "avoid_first",
  "regime_balance": {
-  "bull_n": 64837,
+  "bull_n": 64754,
   "bear_n": 2283,
   "bear_share_pct": 3.4
  },
