@@ -1,7 +1,7 @@
 {
   "engines": {
     "decision": {
-      "age_hours": 0.4,
+      "age_hours": 0.3,
       "baseline": {
         "cards": 12,
         "market_regime": "bear",
@@ -17,8 +17,8 @@
         "dimensions": 9
       },
       "produced_by": "scripts/decision_engine.py",
-      "sha256": "537439a1d1e3a1f2f074a7e105f3530345a0edf892e5ac3dd092f463fc8b1af0",
-      "ts": "2026-12-26T06:56:49+08:00",
+      "sha256": "b7d384adc0ee478067f3c2bdc64f118755599e631d095c5cbc07511d4ea41e42",
+      "ts": "2026-12-26T11:49:04+08:00",
       "version": "decision v2"
     },
     "engine_fusion": {
@@ -42,8 +42,8 @@
         ]
       },
       "produced_by": "scripts/engine_fusion.py",
-      "sha256": "11e7146ff88d279bb38e030e374e4d65526a981e394309c64e36bbc155a5555f",
-      "ts": "2026-12-26T06:58:32",
+      "sha256": "029488586ccf16a563536c50a213e7457a9128f4ffdbb3c93818c114ae45be2a",
+      "ts": "2026-12-26T11:50:22",
       "version": "engine_fusion_v1"
     },
     "engine_spec": {
@@ -65,12 +65,12 @@
         "weight_policy": "{'file': 'data/engine_weights.json', 'wr"
       },
       "produced_by": "scripts/engine_spec.py",
-      "sha256": "7373eb050feefd68a621c5df60d2baeb14bb87a0f0e08bd6887fc3a2289b4c41",
+      "sha256": "6bf5cf1d48245b0708e13a248a90b44d812b34585d69d626c324b26e0bd4758e",
       "ts": "",
       "version": "3.3.0"
     },
     "market_phase": {
-      "age_hours": 1392.7,
+      "age_hours": 0.8,
       "baseline": {
         "n_daily": 0,
         "n_phases": 90
@@ -84,12 +84,12 @@
         "phase_labels": []
       },
       "produced_by": "scripts/phase_runner.py",
-      "sha256": "e85e55b5193bdd969be8f0cd7257af6b574ca692db58ae0da690a292335a2065",
-      "ts": "2026-10-29T06:37:01",
+      "sha256": "314604d94c3ebc1141ddc35624711e3a7e923ae7212cb09e660707f6afc38a35",
+      "ts": "2026-12-26T11:20:24",
       "version": "market_phase_v1"
     },
     "strategy_card": {
-      "age_hours": 1735.9,
+      "age_hours": 0.3,
       "baseline": {
         "alpha_pp": 6.7,
         "baseline_5d": 48.8,
@@ -105,17 +105,17 @@
         "strategy": "B规则(低位+温和量+涨0-5%)+5日持有"
       },
       "produced_by": "scripts/strategy_card.py",
-      "sha256": "a5069c2b6f6a6ae0cb1ba2e215da6e8dbdad5b94411db4f37a3707b9f4c81d15",
-      "ts": "2026-10-14T23:23:50",
+      "sha256": "5cdabb0a44035d92367a3a04d347df4d898cb57f591fb95cbc9e5aa24d701f5b",
+      "ts": "2026-12-26T11:50:20",
       "version": "strategy_card_v1"
     },
     "walkforward": {
-      "age_hours": 1739.5,
+      "age_hours": 0.3,
       "baseline": {
-        "mean_is_win": 47.2,
-        "mean_oos_win": 48.62,
-        "n_folds_valid": 45,
-        "oos_vs_is_decay": -1.42
+        "mean_is_win": 48.36,
+        "mean_oos_win": 48.54,
+        "n_folds_valid": 46,
+        "oos_vs_is_decay": -0.17
       },
       "consumers": [
         "SignalCalibration.kt"
@@ -123,7 +123,7 @@
       "file": "data/walkforward.json",
       "max_age_hours": 168,
       "params": {
-        "end": "2026-10-14",
+        "end": "2026-10-26",
         "horizon_days": 5,
         "start": "2023-11-20",
         "step_days": 20,
@@ -131,8 +131,8 @@
         "train_days": 120
       },
       "produced_by": "scripts/walkforward.py",
-      "sha256": "74be1af291abe437e4ddfffbea1ace3597471976012f431da2c835ba2434be51",
-      "ts": "2026-10-14T19:45:52",
+      "sha256": "fbd896080d388aac2bd43d216a984f13c5f6193a2db0eb67c39262774c627124",
+      "ts": "2026-12-26T11:52:27",
       "version": "walkforward_v1"
     },
     "weight_calibration": {
@@ -141,8 +141,8 @@
         "horizon_5": {
           "avg_ret_pct": 0.02,
           "bear_win_rate": 56.7,
-          "bull_win_rate": 43.9,
-          "n": 66418
+          "bull_win_rate": 43.8,
+          "n": 66435
         }
       },
       "consumers": [
@@ -162,9 +162,9 @@
           "Donchian20",
           "Choppiness",
           "UltimateOsc",
-          "CMO",
           "MA5/MA20",
           "MACD",
+          "CMO",
           "BOLL/Keltner",
           "SuperTrend",
           "VWMA",
@@ -180,12 +180,12 @@
         "preferred_horizon": 5
       },
       "produced_by": "scripts/weight_calibrator_v3.py",
-      "sha256": "9ea5d98a6491e93bfcc64b2fe4cf7ad17d1aae6f0ad91b539a0140efb72e0b1d",
-      "ts": "2026-12-26T07:16:36+08:00",
+      "sha256": "16b72c91b0b2f82c484f65ab300920d38f0acbb1ad509ecd9d0cb1a791acb9cc",
+      "ts": "2026-12-26T12:07:29+08:00",
       "version": "weight_calibrator_v3"
     }
   },
-  "generated_at": "2026-12-26T07:18:28+08:00",
+  "generated_at": "2026-12-26T12:08:34+08:00",
   "generator": "scripts/build_engine_manifest.py",
   "schema": 1
 }
