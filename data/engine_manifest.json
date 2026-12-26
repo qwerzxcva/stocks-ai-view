@@ -1,7 +1,7 @@
 {
   "engines": {
     "decision": {
-      "age_hours": 0.3,
+      "age_hours": 0.4,
       "baseline": {
         "cards": 12,
         "market_regime": "bear",
@@ -70,7 +70,7 @@
       "version": "3.3.0"
     },
     "market_phase": {
-      "age_hours": 0.9,
+      "age_hours": 1415.5,
       "baseline": {
         "n_daily": 0,
         "n_phases": 90
@@ -84,12 +84,12 @@
         "phase_labels": []
       },
       "produced_by": "scripts/phase_runner.py",
-      "sha256": "3171c7629b851bae766af4a4df4d0402a557c7bff0226689df5ebcc3d077c4b9",
-      "ts": "2026-12-27T05:13:35",
+      "sha256": "e85e55b5193bdd969be8f0cd7257af6b574ca692db58ae0da690a292335a2065",
+      "ts": "2026-10-29T06:37:01",
       "version": "market_phase_v1"
     },
     "strategy_card": {
-      "age_hours": 0.3,
+      "age_hours": 1758.8,
       "baseline": {
         "alpha_pp": 6.7,
         "baseline_5d": 48.8,
@@ -105,17 +105,17 @@
         "strategy": "B规则(低位+温和量+涨0-5%)+5日持有"
       },
       "produced_by": "scripts/strategy_card.py",
-      "sha256": "e9c8b70b9f7da1ac5a3391d280be2b15b7feeb97819ad40ca95ba340ebbc9a82",
-      "ts": "2026-12-27T05:49:21",
+      "sha256": "a5069c2b6f6a6ae0cb1ba2e215da6e8dbdad5b94411db4f37a3707b9f4c81d15",
+      "ts": "2026-10-14T23:23:50",
       "version": "strategy_card_v1"
     },
     "walkforward": {
-      "age_hours": 0.3,
+      "age_hours": 1762.4,
       "baseline": {
-        "mean_is_win": 48.36,
-        "mean_oos_win": 48.53,
-        "n_folds_valid": 46,
-        "oos_vs_is_decay": -0.17
+        "mean_is_win": 47.2,
+        "mean_oos_win": 48.62,
+        "n_folds_valid": 45,
+        "oos_vs_is_decay": -1.42
       },
       "consumers": [
         "SignalCalibration.kt"
@@ -123,7 +123,7 @@
       "file": "data/walkforward.json",
       "max_age_hours": 168,
       "params": {
-        "end": "2026-10-26",
+        "end": "2026-10-14",
         "horizon_days": 5,
         "start": "2023-11-20",
         "step_days": 20,
@@ -131,8 +131,8 @@
         "train_days": 120
       },
       "produced_by": "scripts/walkforward.py",
-      "sha256": "2a7540e648518ad9d49419ec926bc729a66dfe4b8c6411752a06c6585aeb11e6",
-      "ts": "2026-12-27T05:52:07",
+      "sha256": "74be1af291abe437e4ddfffbea1ace3597471976012f431da2c835ba2434be51",
+      "ts": "2026-10-14T19:45:52",
       "version": "walkforward_v1"
     },
     "weight_calibration": {
@@ -185,7 +185,7 @@
       "version": "weight_calibrator_v3"
     }
   },
-  "generated_at": "2026-12-27T06:08:31+08:00",
+  "generated_at": "2026-12-27T06:08:50+08:00",
   "generator": "scripts/build_engine_manifest.py",
   "schema": 1
 }
