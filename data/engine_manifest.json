@@ -1,7 +1,7 @@
 {
   "engines": {
     "decision": {
-      "age_hours": 0.3,
+      "age_hours": 0.4,
       "baseline": {
         "cards": 12,
         "market_regime": "bear",
@@ -17,8 +17,8 @@
         "dimensions": 9
       },
       "produced_by": "scripts/decision_engine.py",
-      "sha256": "68541e9bccce1136a1fe0de3b52af58644576620a72c44532d62d367f76e5e95",
-      "ts": "2026-12-27T17:19:51+08:00",
+      "sha256": "a219564bd0f52f79a973931c2eef7772f9b39bef3d180d74d2d8954b4f7bcbdb",
+      "ts": "2026-12-27T23:28:30+08:00",
       "version": "decision v2"
     },
     "engine_fusion": {
@@ -42,8 +42,8 @@
         ]
       },
       "produced_by": "scripts/engine_fusion.py",
-      "sha256": "5447623e2700c2d6c8566400c6f3254eeef91dde264e1d2754f4abb4e80e7ddb",
-      "ts": "2026-12-27T17:21:09",
+      "sha256": "01532d3a0d96abd546b36a059ccc17352b32a90ead29937ceade399e450313be",
+      "ts": "2026-12-27T23:30:07",
       "version": "engine_fusion_v1"
     },
     "engine_spec": {
@@ -65,12 +65,12 @@
         "weight_policy": "{'file': 'data/engine_weights.json', 'wr"
       },
       "produced_by": "scripts/engine_spec.py",
-      "sha256": "2b81b64567c2cccb86654394c0f3f1b95f587a2643c0dc9b89c5e54797fa10e0",
+      "sha256": "d8f71b44322dcb886859564a8254d20d35b19ca9a2bb1369e77cad7969062ab9",
       "ts": "",
       "version": "3.3.0"
     },
     "market_phase": {
-      "age_hours": 1427.1,
+      "age_hours": 0.9,
       "baseline": {
         "n_daily": 0,
         "n_phases": 90
@@ -84,12 +84,12 @@
         "phase_labels": []
       },
       "produced_by": "scripts/phase_runner.py",
-      "sha256": "e85e55b5193bdd969be8f0cd7257af6b574ca692db58ae0da690a292335a2065",
-      "ts": "2026-10-29T06:37:01",
+      "sha256": "2e1b8ba46a4592b99ea063838fc236ce9d3fbb20b1b189728c7c3b06477787a6",
+      "ts": "2026-12-27T22:53:41",
       "version": "market_phase_v1"
     },
     "strategy_card": {
-      "age_hours": 1770.3,
+      "age_hours": 0.3,
       "baseline": {
         "alpha_pp": 6.7,
         "baseline_5d": 48.8,
@@ -105,17 +105,17 @@
         "strategy": "B规则(低位+温和量+涨0-5%)+5日持有"
       },
       "produced_by": "scripts/strategy_card.py",
-      "sha256": "a5069c2b6f6a6ae0cb1ba2e215da6e8dbdad5b94411db4f37a3707b9f4c81d15",
-      "ts": "2026-10-14T23:23:50",
+      "sha256": "2367f8c5ee201eae9ed36b5d19552d188894ec1cfa1db0551e9b218e4e576dcc",
+      "ts": "2026-12-27T23:30:05",
       "version": "strategy_card_v1"
     },
     "walkforward": {
-      "age_hours": 1773.9,
+      "age_hours": 0.3,
       "baseline": {
-        "mean_is_win": 47.2,
-        "mean_oos_win": 48.62,
-        "n_folds_valid": 45,
-        "oos_vs_is_decay": -1.42
+        "mean_is_win": 48.36,
+        "mean_oos_win": 48.54,
+        "n_folds_valid": 46,
+        "oos_vs_is_decay": -0.17
       },
       "consumers": [
         "SignalCalibration.kt"
@@ -123,7 +123,7 @@
       "file": "data/walkforward.json",
       "max_age_hours": 168,
       "params": {
-        "end": "2026-10-14",
+        "end": "2026-10-26",
         "horizon_days": 5,
         "start": "2023-11-20",
         "step_days": 20,
@@ -131,18 +131,18 @@
         "train_days": 120
       },
       "produced_by": "scripts/walkforward.py",
-      "sha256": "74be1af291abe437e4ddfffbea1ace3597471976012f431da2c835ba2434be51",
-      "ts": "2026-10-14T19:45:52",
+      "sha256": "d0c3843dfa40a8f678583527a25e0a7c85f662104ba2ea83047b4149b8ed13fd",
+      "ts": "2026-12-27T23:32:53",
       "version": "walkforward_v1"
     },
     "weight_calibration": {
       "age_hours": 0.0,
       "baseline": {
         "horizon_5": {
-          "avg_ret_pct": 0.02,
+          "avg_ret_pct": 0.03,
           "bear_win_rate": 56.7,
-          "bull_win_rate": 43.8,
-          "n": 66439
+          "bull_win_rate": 43.9,
+          "n": 66408
         }
       },
       "consumers": [
@@ -162,9 +162,9 @@
           "Donchian20",
           "Choppiness",
           "UltimateOsc",
+          "CMO",
           "MA5/MA20",
           "MACD",
-          "CMO",
           "BOLL/Keltner",
           "SuperTrend",
           "VWMA",
@@ -180,12 +180,12 @@
         "preferred_horizon": 5
       },
       "produced_by": "scripts/weight_calibrator_v3.py",
-      "sha256": "0c3568fabee496ab6bb3be099a071e59b1b8824c2c585ad419409df9fad1b271",
-      "ts": "2026-12-27T17:38:20+08:00",
+      "sha256": "4b50bc20722239b3d9a9d46139d30f475811b818bce540585a542b52c3c2f4be",
+      "ts": "2026-12-27T23:47:56+08:00",
       "version": "weight_calibrator_v3"
     }
   },
-  "generated_at": "2026-12-27T17:40:09+08:00",
+  "generated_at": "2026-12-27T23:49:54+08:00",
   "generator": "scripts/build_engine_manifest.py",
   "schema": 1
 }
