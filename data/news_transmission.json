@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-28T16:01:17+08:00",
+ "ts": "2026-12-29T02:16:50+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
- "n_input": 359,
- "n_transmissions": 9,
+ "n_input": 362,
+ "n_transmissions": 16,
  "n_rules": 16,
  "rules": [
   {
@@ -79,10 +79,98 @@
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
  "transmissions": [
   {
-   "title": "美国策划打击古巴？美国会议员警告特朗普：别卷入又一场战争！",
+   "title": "既然病毒不能在体外生存，那么第一个病毒是怎么来的？",
+   "source": "知乎热榜",
+   "time": "2026-12-29T02:16:39+08:00",
+   "url": "https://www.zhihu.com/question/21233313",
+   "transmission_id": "epidemic",
+   "label": "疫情",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "医药",
+     "stocks": [
+      "688137",
+      "688278",
+      "688806",
+      "300633",
+      "002030",
+      "688253",
+      "300760",
+      "920344",
+      "603087",
+      "600713"
+     ]
+    },
+    {
+     "sector": "医疗器械",
+     "stocks": [
+      "603976"
+     ]
+    },
+    {
+     "sector": "疫苗",
+     "stocks": [
+      "920575",
+      "301207",
+      "688276",
+      "300142",
+      "300841",
+      "300122",
+      "002007",
+      "300601",
+      "688739",
+      "688185"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000888"
+     ]
+    },
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "603261"
+     ]
+    },
+    {
+     "sector": "餐饮",
+     "stocks": [
+      "000721",
+      "002186",
+      "605108",
+      "002306"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-28",
+    "event_date": "2026-12-29",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "特朗普下令突袭古巴！军事对抗65年来罕见升级 全球市场如何反应？",
    "source": "财联社热门",
-   "time": "2026-12-28T15:49:25+08:00",
-   "url": "https://www.cls.cn/detail/2573914",
+   "time": "2026-12-29T01:50:57+08:00",
+   "url": "https://www.cls.cn/detail/2574532",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
    "direct_bear": [],
@@ -114,7 +202,7 @@
     {
      "sector": "旅游",
      "stocks": [
-      "000610"
+      "000888"
      ]
     }
    ],
@@ -123,384 +211,47 @@
     "status": "insufficient",
     "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
     "trade_date": "2026-12-28",
-    "event_date": "2026-12-28",
+    "event_date": "2026-12-29",
     "matched_codes": []
    }
   },
   {
-   "title": "特朗普称已摧毁哈瓦那港的军事设施和海军造船厂。（新华社）",
-   "source": "华尔街见闻",
-   "time": "2026-12-28T16:00:54+08:00",
-   "url": "https://wallstreetcn.com/livenews/3221568",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "军工",
-     "stocks": [
-      "688776"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空",
-     "stocks": [
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945",
-      "600029",
-      "603885",
-      "600115",
-      "002928",
-      "603261"
-     ]
-    },
-    {
-     "sector": "旅游",
-     "stocks": [
-      "000610"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-28",
-    "event_date": "2026-12-28",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "古巴不希望但也不惧怕战争",
-   "source": "微博热搜",
-   "time": "2026-12-28T15:49:24+08:00",
-   "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E4%B8%8D%E5%B8%8C%E6%9C%9B%E4%BD%86%E4%B9%9F%E4%B8%8D%E6%83%A7%E6%80%95%E6%88%98%E4%BA%89%23&t=31&band_rank=18&Refer=top",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "军工",
-     "stocks": [
-      "688776"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空",
-     "stocks": [
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945",
-      "600029",
-      "603885",
-      "600115",
-      "002928",
-      "603261"
-     ]
-    },
-    {
-     "sector": "旅游",
-     "stocks": [
-      "000610"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-28",
-    "event_date": "2026-12-28",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "媒体称美军已对古巴发动军事打击",
-   "source": "B站热搜",
-   "time": "2026-12-28T15:49:23+08:00",
-   "url": "https://search.bilibili.com/all?keyword=%E5%AA%92%E4%BD%93%E7%A7%B0%E7%BE%8E%E5%86%9B%E5%B7%B2%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8F%91%E5%8A%A8%E5%86%9B%E4%BA%8B%E6%89%93%E5%87%BB",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "军工",
-     "stocks": [
-      "688776"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空",
-     "stocks": [
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945",
-      "600029",
-      "603885",
-      "600115",
-      "002928",
-      "603261"
-     ]
-    },
-    {
-     "sector": "旅游",
-     "stocks": [
-      "000610"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-28",
-    "event_date": "2026-12-28",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "古巴各界反对美国对古军事威胁",
-   "source": "抖音热点",
-   "time": "2026-12-28T15:40:24+08:00",
-   "url": "https://www.douyin.com/hot/2839161",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "军工",
-     "stocks": [
-      "688776"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空",
-     "stocks": [
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945",
-      "600029",
-      "603885",
-      "600115",
-      "002928",
-      "603261"
-     ]
-    },
-    {
-     "sector": "旅游",
-     "stocks": [
-      "000610"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-28",
-    "event_date": "2026-12-28",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "美军对古巴发动军事打击",
-   "source": "今日头条",
-   "time": "2026-12-28T15:47:35+08:00",
-   "url": "https://www.toutiao.com/trending/7724127984046899227/",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "军工",
-     "stocks": [
-      "688776"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空",
-     "stocks": [
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945",
-      "600029",
-      "603885",
-      "600115",
-      "002928",
-      "603261"
-     ]
-    },
-    {
-     "sector": "旅游",
-     "stocks": [
-      "000610"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-28",
-    "event_date": "2026-12-28",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "古巴国家主席：不寻求但也不怕战争",
-   "source": "今日头条",
-   "time": "2026-12-28T15:47:35+08:00",
-   "url": "https://www.toutiao.com/trending/7723660643894771731/",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "军工",
-     "stocks": [
-      "688776"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空",
-     "stocks": [
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945",
-      "600029",
-      "603885",
-      "600115",
-      "002928",
-      "603261"
-     ]
-    },
-    {
-     "sector": "旅游",
-     "stocks": [
-      "000610"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-28",
-    "event_date": "2026-12-28",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "特朗普称已摧毁哈瓦那港军事设施",
-   "source": "百度热搜",
-   "time": "2026-12-28T15:40:44+08:00",
-   "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%B7%B2%E6%91%A7%E6%AF%81%E5%93%88%E7%93%A6%E9%82%A3%E6%B8%AF%E5%86%9B%E4%BA%8B%E8%AE%BE%E6%96%BD",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "军工",
-     "stocks": [
-      "688776"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空",
-     "stocks": [
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945",
-      "600029",
-      "603885",
-      "600115",
-      "002928",
-      "603261"
-     ]
-    },
-    {
-     "sector": "旅游",
-     "stocks": [
-      "000610"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-28",
-    "event_date": "2026-12-28",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "财联社12月28日电，WTI原油期货价格涨1.11%，报81.830美元/桶；布伦特原油期货价格涨0.97%，报89.079美元/桶。",
+   "title": "美民主党称将传唤鲁比奥就对古巴军事行动作证",
    "source": "财联社电报",
-   "time": "2026-12-28T16:00:51+08:00",
-   "url": "https://www.cls.cn/detail/2574434",
-   "transmission_id": "oil_up",
-   "label": "油价上涨",
+   "time": "2026-12-29T02:01:06+08:00",
+   "url": "https://www.cls.cn/detail/2574990",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
    "direct_bear": [],
    "direct_bull": [
     {
-     "sector": "油服工程",
+     "sector": "军工",
      "stocks": [
-      "603727"
+      "688776"
      ]
     }
    ],
    "inverse_bull": [],
    "inverse_bear": [
     {
-     "sector": "航空机场",
+     "sector": "航空",
      "stocks": [
-      "600004",
-      "600009",
-      "600515",
-      "000089",
-      "600897",
       "601021",
       "000099",
       "600221",
       "601111",
-      "900945"
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "603261"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000888"
      ]
     }
    ],
@@ -509,7 +260,644 @@
     "status": "insufficient",
     "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
     "trade_date": "2026-12-28",
-    "event_date": "2026-12-28",
+    "event_date": "2026-12-29",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "特朗普称在军事打击古巴前已联系美国国会议员",
+   "source": "财联社电报",
+   "time": "2026-12-29T02:01:06+08:00",
+   "url": "https://www.cls.cn/detail/2574977",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "军工",
+     "stocks": [
+      "688776"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "603261"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000888"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-28",
+    "event_date": "2026-12-29",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "财联社12月28日电，美国副总统万斯据悉在其位于俄亥俄州的住所监控美军对古巴的军事打击行动，并计划于周一晚些时候前往海湖庄园。",
+   "source": "财联社电报",
+   "time": "2026-12-29T02:01:06+08:00",
+   "url": "https://www.cls.cn/detail/2574963",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "军工",
+     "stocks": [
+      "688776"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "603261"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000888"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-28",
+    "event_date": "2026-12-29",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "美国参谋长联席会议主席凯恩：美国已为任何后续军事突发事件做好准备",
+   "source": "财联社电报",
+   "time": "2026-12-29T02:01:06+08:00",
+   "url": "https://www.cls.cn/detail/2574950",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "军工",
+     "stocks": [
+      "688776"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "603261"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000888"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-28",
+    "event_date": "2026-12-29",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "美国参议院民主党领袖Schumer：要求立即向所有参议员通报古巴相关情况。\n\n将勒令国务卿鲁比奥、国防部长赫格塞思等人公开作证。\n\n民主党将立即提交战争权力决议案。",
+   "source": "华尔街见闻",
+   "time": "2026-12-29T01:58:53+08:00",
+   "url": "https://wallstreetcn.com/livenews/3221990",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "军工",
+     "stocks": [
+      "688776"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "603261"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000888"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-28",
+    "event_date": "2026-12-29",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "凯投宏观（Capital Economics）新兴市场首席经济学家William Jackson：无论采取何种形式，古巴政权更迭的宏观经济影响，除了对古巴自身经济外，可能仍然有限。",
+   "source": "华尔街见闻",
+   "time": "2026-12-29T01:58:53+08:00",
+   "url": "https://wallstreetcn.com/livenews/3221967",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "军工",
+     "stocks": [
+      "688776"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "603261"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000888"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-28",
+    "event_date": "2026-12-29",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "美国多名国会议员批评特朗普政府军事打击古巴",
+   "source": "华尔街见闻",
+   "time": "2026-12-29T01:58:53+08:00",
+   "url": "https://wallstreetcn.com/livenews/3221964",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "军工",
+     "stocks": [
+      "688776"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "603261"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000888"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-28",
+    "event_date": "2026-12-29",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "美国打击古巴，古巴宣布将予以军事回应，特朗普称或发动更多军事打击，以古巴的军事力量能撑多久？",
+   "source": "知乎热榜",
+   "time": "2026-12-29T02:16:39+08:00",
+   "url": "https://www.zhihu.com/question/2120904374054675917",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "军工",
+     "stocks": [
+      "688776"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "603261"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000888"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-28",
+    "event_date": "2026-12-29",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "古巴宣布将予以军事回应",
+   "source": "微博热搜",
+   "time": "2026-12-29T01:58:15+08:00",
+   "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E5%AE%A3%E5%B8%83%E5%B0%86%E4%BA%88%E4%BB%A5%E5%86%9B%E4%BA%8B%E5%9B%9E%E5%BA%94%23&t=31&band_rank=19&Refer=top",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "军工",
+     "stocks": [
+      "688776"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "603261"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000888"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-28",
+    "event_date": "2026-12-29",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "现场直击美对古巴军事打击",
+   "source": "B站热搜",
+   "time": "2026-12-29T02:16:41+08:00",
+   "url": "https://search.bilibili.com/all?keyword=%E7%8E%B0%E5%9C%BA%E7%9B%B4%E5%87%BB%E7%BE%8E%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%86%9B%E4%BA%8B%E6%89%93%E5%87%BB",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "军工",
+     "stocks": [
+      "688776"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "603261"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000888"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-28",
+    "event_date": "2026-12-29",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "古巴：将对美国予以军事回应",
+   "source": "抖音热点",
+   "time": "2026-12-29T01:57:21+08:00",
+   "url": "https://www.douyin.com/hot/2841419",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "军工",
+     "stocks": [
+      "688776"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "603261"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000888"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-28",
+    "event_date": "2026-12-29",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "古巴：将军事回应任何侵略",
+   "source": "百度热搜",
+   "time": "2026-12-29T02:16:43+08:00",
+   "url": "https://www.baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%EF%BC%9A%E5%B0%86%E5%86%9B%E4%BA%8B%E5%9B%9E%E5%BA%94%E4%BB%BB%E4%BD%95%E4%BE%B5%E7%95%A5",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "军工",
+     "stocks": [
+      "688776"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "603261"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000888"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-28",
+    "event_date": "2026-12-29",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "美国可能会对古巴进行更多军事打击",
+   "source": "百度热搜",
+   "time": "2026-12-29T02:16:43+08:00",
+   "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%8F%AF%E8%83%BD%E4%BC%9A%E5%AF%B9%E5%8F%A4%E5%B7%B4%E8%BF%9B%E8%A1%8C%E6%9B%B4%E5%A4%9A%E5%86%9B%E4%BA%8B%E6%89%93%E5%87%BB",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "军工",
+     "stocks": [
+      "688776"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "603261"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000888"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-28",
+    "event_date": "2026-12-29",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "解读｜美军对古巴发动所谓“精确打击”，会演变为全面冲突吗？",
+   "source": "澎湃新闻",
+   "time": "2026-12-29T02:16:44+08:00",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34802451",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "军工",
+     "stocks": [
+      "688776"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "603261"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000888"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-12-28",
+    "event_date": "2026-12-29",
     "matched_codes": []
    }
   }
