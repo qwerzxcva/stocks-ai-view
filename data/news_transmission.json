@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-30T06:43:29+08:00",
+ "ts": "2026-12-30T11:30:58+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
- "n_input": 363,
- "n_transmissions": 9,
+ "n_input": 364,
+ "n_transmissions": 5,
  "n_rules": 16,
  "rules": [
   {
@@ -79,22 +79,50 @@
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
  "transmissions": [
   {
-   "title": "胡塞武装称实施4次军事行动 打击沙特境内多个目标",
+   "title": "多国政府谴责美国对古巴发动军事行动 SpaceX申请建设月球通信网络Lunarlink | 环球市场",
+   "source": "财联社热门",
+   "time": "2026-12-30T11:08:02+08:00",
+   "url": "https://www.cls.cn/detail/2576318",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "000089"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
+    "trade_date": "2026-12-29",
+    "event_date": "2026-12-30",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "金正恩：将在政治和军事上继续全力支持俄罗斯",
    "source": "财联社电报",
-   "time": "2026-12-30T06:31:20+08:00",
-   "url": "https://www.cls.cn/detail/2576304",
+   "time": "2026-12-30T11:24:45+08:00",
+   "url": "https://www.cls.cn/detail/2576543",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
    "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "军工",
-     "stocks": [
-      "688132",
-      "688244"
-     ]
-    }
-   ],
+   "direct_bull": [],
    "inverse_bull": [],
    "inverse_bear": [
     {
@@ -109,13 +137,7 @@
       "603885",
       "600115",
       "002928",
-      "603261"
-     ]
-    },
-    {
-     "sector": "旅游",
-     "stocks": [
-      "600706"
+      "000089"
      ]
     }
    ],
@@ -129,172 +151,14 @@
    }
   },
   {
-   "title": "英法常驻联合国代表：不支持美国对古巴发动军事打击",
-   "source": "财联社电报",
-   "time": "2026-12-30T06:31:20+08:00",
-   "url": "https://www.cls.cn/detail/2576297",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "军工",
-     "stocks": [
-      "688132",
-      "688244"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空",
-     "stocks": [
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945",
-      "600029",
-      "603885",
-      "600115",
-      "002928",
-      "603261"
-     ]
-    },
-    {
-     "sector": "旅游",
-     "stocks": [
-      "600706"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
-    "trade_date": "2026-12-29",
-    "event_date": "2026-12-30",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "法国兴业银行新兴市场策略师Brendan McKenna：我们将美国的“精确打击”更多地视为一次地缘政治事件……同时也是拉美各地政治裂痕的加深。",
-   "source": "华尔街见闻",
-   "time": "2026-12-30T06:32:54+08:00",
-   "url": "https://wallstreetcn.com/livenews/3222839",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "军工",
-     "stocks": [
-      "688132",
-      "688244"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空",
-     "stocks": [
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945",
-      "600029",
-      "603885",
-      "600115",
-      "002928",
-      "603261"
-     ]
-    },
-    {
-     "sector": "旅游",
-     "stocks": [
-      "600706"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
-    "trade_date": "2026-12-29",
-    "event_date": "2026-12-30",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "胡塞武装称实施4次军事行动，打击沙特境内多个目标",
-   "source": "华尔街见闻",
-   "time": "2026-12-30T06:32:54+08:00",
-   "url": "https://wallstreetcn.com/livenews/3222835",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "军工",
-     "stocks": [
-      "688132",
-      "688244"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空",
-     "stocks": [
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945",
-      "600029",
-      "603885",
-      "600115",
-      "002928",
-      "603261"
-     ]
-    },
-    {
-     "sector": "旅游",
-     "stocks": [
-      "600706"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
-    "trade_date": "2026-12-29",
-    "event_date": "2026-12-30",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "清末又没报纸广播，鸦片甲午等战争败了为啥清廷不封锁消息？",
+   "title": "美军打击古巴并没有直接针对古巴领导层，为何选择有限军事打击？背后有哪些政治和战略考量？",
    "source": "知乎热榜",
-   "time": "2026-12-30T06:15:35+08:00",
-   "url": "https://www.zhihu.com/question/2118403658647978784",
+   "time": "2026-12-30T11:30:42+08:00",
+   "url": "https://www.zhihu.com/question/2121244743275509424",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
    "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "军工",
-     "stocks": [
-      "688132",
-      "688244"
-     ]
-    }
-   ],
+   "direct_bull": [],
    "inverse_bull": [],
    "inverse_bear": [
     {
@@ -309,163 +173,7 @@
       "603885",
       "600115",
       "002928",
-      "603261"
-     ]
-    },
-    {
-     "sector": "旅游",
-     "stocks": [
-      "600706"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
-    "trade_date": "2026-12-29",
-    "event_date": "2026-12-30",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "C罗呼吁各国领袖停止战争",
-   "source": "抖音热点",
-   "time": "2026-12-30T06:43:20+08:00",
-   "url": "https://www.douyin.com/hot/2842116",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "军工",
-     "stocks": [
-      "688132",
-      "688244"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空",
-     "stocks": [
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945",
-      "600029",
-      "603885",
-      "600115",
-      "002928",
-      "603261"
-     ]
-    },
-    {
-     "sector": "旅游",
-     "stocks": [
-      "600706"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
-    "trade_date": "2026-12-29",
-    "event_date": "2026-12-30",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "古巴现存军事力量规模曝光",
-   "source": "今日头条",
-   "time": "2026-12-30T06:15:50+08:00",
-   "url": "https://www.toutiao.com/trending/7724155712142114859/",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "军工",
-     "stocks": [
-      "688132",
-      "688244"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空",
-     "stocks": [
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945",
-      "600029",
-      "603885",
-      "600115",
-      "002928",
-      "603261"
-     ]
-    },
-    {
-     "sector": "旅游",
-     "stocks": [
-      "600706"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
-    "trade_date": "2026-12-29",
-    "event_date": "2026-12-30",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "中方：美方应立即停止对古巴军事行动",
-   "source": "今日头条",
-   "time": "2026-12-30T06:15:50+08:00",
-   "url": "https://www.toutiao.com/trending/7724634381142347290/",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "军工",
-     "stocks": [
-      "688132",
-      "688244"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空",
-     "stocks": [
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945",
-      "600029",
-      "603885",
-      "600115",
-      "002928",
-      "603261"
-     ]
-    },
-    {
-     "sector": "旅游",
-     "stocks": [
-      "600706"
+      "000089"
      ]
     }
    ],
@@ -481,20 +189,12 @@
   {
    "title": "外交部：美方应立即停止对古巴的军事行动，停止一切形式的胁迫施压",
    "source": "澎湃新闻",
-   "time": "2026-12-30T06:43:23+08:00",
+   "time": "2026-12-30T11:30:50+08:00",
    "url": "https://www.thepaper.cn/newsDetail_forward_34808505",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
    "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "军工",
-     "stocks": [
-      "688132",
-      "688244"
-     ]
-    }
-   ],
+   "direct_bull": [],
    "inverse_bull": [],
    "inverse_bear": [
     {
@@ -509,13 +209,43 @@
       "603885",
       "600115",
       "002928",
-      "603261"
+      "000089"
      ]
-    },
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,dc_stock_rank,em_index_flow,dc_board_flow",
+    "trade_date": "2026-12-29",
+    "event_date": "2026-12-30",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "金正恩“以最强烈的措辞”谴责美国对古巴军事行动",
+   "source": "凤凰网",
+   "time": "2026-12-30T11:08:01+08:00",
+   "url": "https://news.ifeng.com/c/8zGpR6FCmcR",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [],
+   "inverse_bull": [],
+   "inverse_bear": [
     {
-     "sector": "旅游",
+     "sector": "航空",
      "stocks": [
-      "600706"
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "000089"
      ]
     }
    ],
