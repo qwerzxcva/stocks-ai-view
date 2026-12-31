@@ -1,10 +1,10 @@
 {
-  "ts": "2027-01-01T06:33:43+08:00",
+  "ts": "2027-01-01T06:41:42+08:00",
   "engine": "numeric_validator v1",
   "n_files": 194,
-  "n_issues": 261,
+  "n_issues": 263,
   "by_severity": {
-    "critical": 196,
+    "critical": 198,
     "warning": 64,
     "info": 1
   },
@@ -32,6 +32,12 @@
       "field": "data.sector[61].chg_pct",
       "severity": "critical",
       "msg": "日涨跌幅越界 42.17 不在 [-35, 35]"
+    },
+    {
+      "file": "all_sources.json",
+      "field": "data.fund[235].field_sources.price",
+      "severity": "critical",
+      "msg": "非数值类型 str: 'jisilu_cb_list_new'"
     },
     {
       "file": "engine_spec.json",
@@ -362,6 +368,12 @@
       "field": "quotes[1].chg_pct",
       "severity": "critical",
       "msg": "日涨跌幅越界 148.823 不在 [-35, 35]"
+    },
+    {
+      "file": "shard_a.json",
+      "field": "data.fund[192].field_sources.price",
+      "severity": "critical",
+      "msg": "非数值类型 str: 'jisilu_cb_list_new'"
     },
     {
       "file": "shard_b.json",
