@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-31T06:46:49+08:00",
+ "ts": "2026-12-31T11:41:10+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
- "n_input": 367,
- "n_transmissions": 8,
+ "n_input": 366,
+ "n_transmissions": 5,
  "n_rules": 16,
  "rules": [
   {
@@ -79,109 +79,42 @@
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
  "transmissions": [
   {
-   "title": "美股三大指数集体收跌 热门科技股普跌",
-   "source": "财联社电报",
-   "time": "2026-12-31T06:38:44+08:00",
-   "url": "https://www.cls.cn/detail/2577815",
-   "transmission_id": "market_broad_down",
-   "label": "大盘普跌",
-   "direct_bear": [],
-   "direct_bull": [],
-   "inverse_bull": [
-    {
-     "sector": "银行",
-     "stocks": [
-      "601328",
-      "601398",
-      "601288",
-      "601988",
-      "601939",
-      "601658",
-      "601166",
-      "601916",
-      "600036",
-      "600000"
-     ]
-    },
-    {
-     "sector": "黄金",
-     "stocks": [
-      "000688"
-     ]
-    }
-   ],
-   "inverse_bear": [],
-   "hedge": [
-    {
-     "sector": "银行",
-     "stocks": [
-      "601328",
-      "601398",
-      "601288",
-      "601988",
-      "601939",
-      "601658",
-      "601166",
-      "601916",
-      "600036",
-      "600000"
-     ]
-    },
-    {
-     "sector": "黄金",
-     "stocks": [
-      "000688"
-     ]
-    }
-   ],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-30",
-    "event_date": "2026-12-31",
-    "matched_codes": []
-   },
-   "note": "普跌时资金流向低估值防御; 逆势活跃的板块 (如 PCB/白酒) 是当日主线"
-  },
-  {
-   "title": "财联社12月31日电，布伦特原油期货跌幅扩大至1%，报85.754美元/桶。",
-   "source": "财联社电报",
-   "time": "2026-12-31T06:38:44+08:00",
-   "url": "https://www.cls.cn/detail/2577829",
-   "transmission_id": "oil_up",
-   "label": "油价上涨",
+   "title": "特朗普称已就军事打击古巴致函美国会",
+   "source": "华尔街见闻",
+   "time": "2026-12-31T11:40:58+08:00",
+   "url": "https://wallstreetcn.com/livenews/3223899",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
    "direct_bear": [],
    "direct_bull": [
     {
-     "sector": "油服工程",
+     "sector": "军工",
      "stocks": [
-      "600339"
+      "688132"
      ]
     }
    ],
    "inverse_bull": [],
    "inverse_bear": [
     {
-     "sector": "航空机场",
+     "sector": "航空",
      "stocks": [
-      "600004",
-      "600009",
-      "600515",
-      "000089",
-      "600897",
       "601021",
       "000099",
       "600221",
       "601111",
-      "900945"
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "688237"
      ]
     },
     {
-     "sector": "化工",
+     "sector": "旅游",
      "stocks": [
-      "688353",
-      "603906",
-      "600579"
+      "000888"
      ]
     }
    ],
@@ -195,18 +128,18 @@
    }
   },
   {
-   "title": "俄国防部宣布新年期间特别军事行动全线临时停火",
-   "source": "财联社电报",
-   "time": "2026-12-31T06:38:44+08:00",
-   "url": "https://www.cls.cn/detail/2577817",
+   "title": "美国对古巴本土发起军事行动，传统避险货币日元反而大幅贬值，原因是啥？日本经济和产业结构发生了哪些变化？",
+   "source": "知乎热榜",
+   "time": "2026-12-31T11:23:00+08:00",
+   "url": "https://www.zhihu.com/question/2121588134894950310",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
    "direct_bear": [],
    "direct_bull": [
     {
-     "sector": "黄金",
+     "sector": "军工",
      "stocks": [
-      "000688"
+      "688132"
      ]
     }
    ],
@@ -224,18 +157,17 @@
       "603885",
       "600115",
       "002928",
-      "000089"
+      "688237"
      ]
-    }
-   ],
-   "hedge": [
+    },
     {
-     "sector": "黄金",
+     "sector": "旅游",
      "stocks": [
-      "000688"
+      "000888"
      ]
     }
    ],
+   "hedge": [],
    "flow_evidence": {
     "status": "insufficient",
     "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
@@ -247,16 +179,16 @@
   {
    "title": "2027俄乌战争将走向何方",
    "source": "B站热搜",
-   "time": "2026-12-31T06:22:55+08:00",
+   "time": "2026-12-31T11:17:21+08:00",
    "url": "https://search.bilibili.com/all?keyword=2027%E4%BF%84%E4%B9%8C%E6%88%98%E4%BA%89%E5%B0%86%E8%B5%B0%E5%90%91%E4%BD%95%E6%96%B9",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
    "direct_bear": [],
    "direct_bull": [
     {
-     "sector": "黄金",
+     "sector": "军工",
      "stocks": [
-      "000688"
+      "688132"
      ]
     }
    ],
@@ -274,18 +206,17 @@
       "603885",
       "600115",
       "002928",
-      "000089"
+      "688237"
      ]
-    }
-   ],
-   "hedge": [
+    },
     {
-     "sector": "黄金",
+     "sector": "旅游",
      "stocks": [
-      "000688"
+      "000888"
      ]
     }
    ],
+   "hedge": [],
    "flow_evidence": {
     "status": "insufficient",
     "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
@@ -295,18 +226,18 @@
    }
   },
   {
-   "title": "金正恩：将在政治军事上全力支持俄",
-   "source": "今日头条",
-   "time": "2026-12-31T06:31:57+08:00",
-   "url": "https://www.toutiao.com/trending/7725004936127368719/",
+   "title": "特朗普：强烈感受到普京希望结束冲突",
+   "source": "百度热搜",
+   "time": "2026-12-31T11:20:49+08:00",
+   "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E5%BC%BA%E7%83%88%E6%84%9F%E5%8F%97%E5%88%B0%E6%99%AE%E4%BA%AC%E5%B8%8C%E6%9C%9B%E7%BB%93%E6%9D%9F%E5%86%B2%E7%AA%81",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
    "direct_bear": [],
    "direct_bull": [
     {
-     "sector": "黄金",
+     "sector": "军工",
      "stocks": [
-      "000688"
+      "688132"
      ]
     }
    ],
@@ -324,18 +255,17 @@
       "603885",
       "600115",
       "002928",
-      "000089"
+      "688237"
      ]
-    }
-   ],
-   "hedge": [
+    },
     {
-     "sector": "黄金",
+     "sector": "旅游",
      "stocks": [
-      "000688"
+      "000888"
      ]
     }
    ],
+   "hedge": [],
    "flow_evidence": {
     "status": "insufficient",
     "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
@@ -345,68 +275,18 @@
    }
   },
   {
-   "title": "被忽视的战场2026｜一场被战争、贫困和谣言拖住的防疫战",
-   "source": "澎湃新闻",
-   "time": "2026-12-31T06:46:42+08:00",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34809273",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "黄金",
-     "stocks": [
-      "000688"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空",
-     "stocks": [
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945",
-      "600029",
-      "603885",
-      "600115",
-      "002928",
-      "000089"
-     ]
-    }
-   ],
-   "hedge": [
-    {
-     "sector": "黄金",
-     "stocks": [
-      "000688"
-     ]
-    }
-   ],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-30",
-    "event_date": "2026-12-31",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "特朗普：我与普京通电话，强烈感到他希望结束战争",
+   "title": "俄宣布新年期间特别军事行动全线临时停火",
    "source": "凤凰网",
-   "time": "2026-12-31T06:30:12+08:00",
-   "url": "https://news.ifeng.com/c/8zHmEYVWLZJ",
+   "time": "2026-12-31T11:28:58+08:00",
+   "url": "https://news.ifeng.com/c/8zIQzPul1VI",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
    "direct_bear": [],
    "direct_bull": [
     {
-     "sector": "黄金",
+     "sector": "军工",
      "stocks": [
-      "000688"
+      "688132"
      ]
     }
    ],
@@ -424,68 +304,17 @@
       "603885",
       "600115",
       "002928",
-      "000089"
+      "688237"
      ]
-    }
-   ],
-   "hedge": [
+    },
     {
-     "sector": "黄金",
+     "sector": "旅游",
      "stocks": [
-      "000688"
+      "000888"
      ]
     }
    ],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-12-30",
-    "event_date": "2026-12-31",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "航母未动，战争开打",
-   "source": "凤凰网",
-   "time": "2026-12-31T06:30:12+08:00",
-   "url": "https://news.ifeng.com/c/8zHYeNIcMpf",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "黄金",
-     "stocks": [
-      "000688"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空",
-     "stocks": [
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945",
-      "600029",
-      "603885",
-      "600115",
-      "002928",
-      "000089"
-     ]
-    }
-   ],
-   "hedge": [
-    {
-     "sector": "黄金",
-     "stocks": [
-      "000688"
-     ]
-    }
-   ],
+   "hedge": [],
    "flow_evidence": {
     "status": "insufficient",
     "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
