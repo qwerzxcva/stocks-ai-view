@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-31T16:40:47+08:00",
+ "ts": "2026-12-31T17:58:36+08:00",
  "engine": "overseas_linkage v1 (相关/贝塔/滞后/隔夜)",
  "n_targets": 5,
  "n_drivers": 9,
@@ -15,28 +15,6 @@
  "caveat": "相关不等于因果; 高 beta 意味着下跌时也被放大。Research reference only.",
  "pairs": [
   {
-   "target": "sh000001",
-   "target_name": "上证指数",
-   "driver": "hkHSTECH",
-   "driver_name": "恒生科技",
-   "level": "强",
-   "note": "明显联动: 用对方做择时信号有效",
-   "n": 486,
-   "corr": 0.634,
-   "beta": 0.29,
-   "r2": 0.402,
-   "best_lag": 0,
-   "lag_corr": 0.634,
-   "lag_rows": {
-    "lag-2": -0.09,
-    "lag-1": -0.083,
-    "lag1": 0.019,
-    "lag2": -0.103
-   },
-   "overnight_corr": 0.019,
-   "overnight_beta": 0.009
-  },
-  {
    "target": "sh000300",
    "target_name": "沪深300",
    "driver": "hkHSTECH",
@@ -46,7 +24,7 @@
    "n": 486,
    "corr": 0.634,
    "beta": 0.336,
-   "r2": 0.403,
+   "r2": 0.402,
    "best_lag": 0,
    "lag_corr": 0.634,
    "lag_rows": {
@@ -57,6 +35,28 @@
    },
    "overnight_corr": 0.007,
    "overnight_beta": 0.004
+  },
+  {
+   "target": "sh000001",
+   "target_name": "上证指数",
+   "driver": "hkHSTECH",
+   "driver_name": "恒生科技",
+   "level": "强",
+   "note": "明显联动: 用对方做择时信号有效",
+   "n": 486,
+   "corr": 0.633,
+   "beta": 0.29,
+   "r2": 0.401,
+   "best_lag": 0,
+   "lag_corr": 0.633,
+   "lag_rows": {
+    "lag-2": -0.09,
+    "lag-1": -0.083,
+    "lag1": 0.02,
+    "lag2": -0.103
+   },
+   "overnight_corr": 0.02,
+   "overnight_beta": 0.009
   },
   {
    "target": "sz399001",
@@ -90,17 +90,17 @@
    "n": 486,
    "corr": 0.615,
    "beta": 0.419,
-   "r2": 0.379,
+   "r2": 0.378,
    "best_lag": 0,
    "lag_corr": 0.615,
    "lag_rows": {
     "lag-2": -0.051,
     "lag-1": -0.051,
-    "lag1": 0.008,
+    "lag1": 0.009,
     "lag2": -0.117
    },
-   "overnight_corr": 0.008,
-   "overnight_beta": 0.005
+   "overnight_corr": 0.009,
+   "overnight_beta": 0.006
   },
   {
    "target": "sh000300",
@@ -110,18 +110,18 @@
    "level": "强",
    "note": "明显联动: 用对方做择时信号有效",
    "n": 486,
-   "corr": 0.595,
-   "beta": 0.468,
-   "r2": 0.354,
+   "corr": 0.594,
+   "beta": 0.469,
+   "r2": 0.353,
    "best_lag": 0,
-   "lag_corr": 0.595,
+   "lag_corr": 0.594,
    "lag_rows": {
     "lag-2": -0.039,
     "lag-1": -0.084,
-    "lag1": 0.001,
+    "lag1": 0.002,
     "lag2": -0.102
    },
-   "overnight_corr": 0.001,
+   "overnight_corr": 0.002,
    "overnight_beta": 0.001
   },
   {
@@ -132,18 +132,18 @@
    "level": "强",
    "note": "明显联动: 用对方做择时信号有效",
    "n": 486,
-   "corr": 0.59,
-   "beta": 0.379,
-   "r2": 0.348,
+   "corr": 0.589,
+   "beta": 0.38,
+   "r2": 0.347,
    "best_lag": 0,
-   "lag_corr": 0.59,
+   "lag_corr": 0.589,
    "lag_rows": {
     "lag-2": -0.061,
     "lag-1": -0.058,
-    "lag1": 0.009,
+    "lag1": 0.01,
     "lag2": -0.111
    },
-   "overnight_corr": 0.009,
+   "overnight_corr": 0.01,
    "overnight_beta": 0.006
   },
   {
@@ -154,19 +154,19 @@
    "level": "强",
    "note": "明显联动: 用对方做择时信号有效",
    "n": 486,
-   "corr": 0.588,
+   "corr": 0.587,
    "beta": 0.637,
    "r2": 0.345,
    "best_lag": 0,
-   "lag_corr": 0.588,
+   "lag_corr": 0.587,
    "lag_rows": {
     "lag-2": -0.067,
     "lag-1": -0.109,
     "lag1": 0.001,
-    "lag2": -0.035
+    "lag2": -0.034
    },
    "overnight_corr": 0.001,
-   "overnight_beta": 0.001
+   "overnight_beta": 0.002
   },
   {
    "target": "sh000300",
@@ -184,11 +184,11 @@
    "lag_rows": {
     "lag-2": -0.047,
     "lag-1": -0.089,
-    "lag1": 0.005,
-    "lag2": -0.103
+    "lag1": 0.006,
+    "lag2": -0.102
    },
-   "overnight_corr": 0.005,
-   "overnight_beta": 0.004
+   "overnight_corr": 0.006,
+   "overnight_beta": 0.005
   },
   {
    "target": "sz399001",
@@ -198,19 +198,19 @@
    "level": "强",
    "note": "明显联动: 用对方做择时信号有效",
    "n": 486,
-   "corr": 0.529,
+   "corr": 0.528,
    "beta": 0.617,
    "r2": 0.279,
    "best_lag": 0,
-   "lag_corr": 0.529,
+   "lag_corr": 0.528,
    "lag_rows": {
     "lag-2": -0.033,
     "lag-1": -0.081,
-    "lag1": 0.023,
-    "lag2": -0.065
+    "lag1": 0.024,
+    "lag2": -0.064
    },
-   "overnight_corr": 0.023,
-   "overnight_beta": 0.026
+   "overnight_corr": 0.024,
+   "overnight_beta": 0.027
   },
   {
    "target": "sz399001",
@@ -232,7 +232,7 @@
     "lag2": -0.064
    },
    "overnight_corr": 0.027,
-   "overnight_beta": 0.029
+   "overnight_beta": 0.03
   },
   {
    "target": "sh000688",
@@ -264,19 +264,19 @@
    "level": "中",
    "note": "有联动但自有逻辑更强",
    "n": 486,
-   "corr": 0.479,
+   "corr": 0.478,
    "beta": 0.772,
    "r2": 0.229,
    "best_lag": 0,
-   "lag_corr": 0.479,
+   "lag_corr": 0.478,
    "lag_rows": {
     "lag-2": -0.026,
     "lag-1": -0.089,
-    "lag1": 0.001,
+    "lag1": 0.002,
     "lag2": -0.042
    },
-   "overnight_corr": 0.001,
-   "overnight_beta": 0.002
+   "overnight_corr": 0.002,
+   "overnight_beta": 0.003
   },
   {
    "target": "sh000001",
@@ -338,11 +338,11 @@
    "lag_rows": {
     "lag-2": -0.037,
     "lag-1": -0.093,
-    "lag1": 0.007,
+    "lag1": 0.008,
     "lag2": -0.044
    },
-   "overnight_corr": 0.007,
-   "overnight_beta": 0.011
+   "overnight_corr": 0.008,
+   "overnight_beta": 0.012
   },
   {
    "target": "sz399001",
@@ -352,11 +352,11 @@
    "level": "中",
    "note": "有联动但自有逻辑更强",
    "n": 486,
-   "corr": 0.439,
-   "beta": 0.226,
+   "corr": 0.438,
+   "beta": 0.225,
    "r2": 0.192,
    "best_lag": 0,
-   "lag_corr": 0.439,
+   "lag_corr": 0.438,
    "lag_rows": {
     "lag-2": -0.004,
     "lag-1": -0.05,
@@ -383,10 +383,10 @@
     "lag-2": -0.025,
     "lag-1": -0.094,
     "lag1": 0.011,
-    "lag2": -0.084
+    "lag2": -0.085
    },
    "overnight_corr": 0.011,
-   "overnight_beta": 0.005
+   "overnight_beta": 0.006
   },
   {
    "target": "sz399006",
@@ -396,11 +396,11 @@
    "level": "中",
    "note": "有联动但自有逻辑更强",
    "n": 486,
-   "corr": 0.42,
+   "corr": 0.419,
    "beta": 0.298,
    "r2": 0.176,
    "best_lag": 0,
-   "lag_corr": 0.42,
+   "lag_corr": 0.419,
    "lag_rows": {
     "lag-2": 0.008,
     "lag-1": -0.049,
@@ -418,18 +418,18 @@
    "level": "中",
    "note": "有联动但自有逻辑更强",
    "n": 486,
-   "corr": 0.417,
+   "corr": 0.416,
    "beta": 0.179,
-   "r2": 0.174,
+   "r2": 0.173,
    "best_lag": 0,
-   "lag_corr": 0.417,
+   "lag_corr": 0.416,
    "lag_rows": {
     "lag-2": -0.032,
     "lag-1": -0.054,
-    "lag1": 0.016,
+    "lag1": 0.017,
     "lag2": -0.073
    },
-   "overnight_corr": 0.016,
+   "overnight_corr": 0.017,
    "overnight_beta": 0.007
   },
   {
@@ -440,19 +440,19 @@
    "level": "中",
    "note": "有联动但自有逻辑更强",
    "n": 486,
-   "corr": 0.395,
+   "corr": 0.394,
    "beta": 0.291,
-   "r2": 0.156,
+   "r2": 0.155,
    "best_lag": 0,
-   "lag_corr": 0.395,
+   "lag_corr": 0.394,
    "lag_rows": {
     "lag-2": -0.017,
     "lag-1": -0.108,
-    "lag1": 0.036,
+    "lag1": 0.037,
     "lag2": -0.061
    },
-   "overnight_corr": 0.036,
-   "overnight_beta": 0.026
+   "overnight_corr": 0.037,
+   "overnight_beta": 0.027
   },
   {
    "target": "sz399006",
@@ -463,18 +463,18 @@
    "note": "有联动但自有逻辑更强",
    "n": 486,
    "corr": 0.375,
-   "beta": 0.383,
-   "r2": 0.141,
+   "beta": 0.382,
+   "r2": 0.14,
    "best_lag": 0,
    "lag_corr": 0.375,
    "lag_rows": {
     "lag-2": -0.021,
     "lag-1": -0.107,
-    "lag1": 0.02,
+    "lag1": 0.021,
     "lag2": -0.051
    },
-   "overnight_corr": 0.02,
-   "overnight_beta": 0.02
+   "overnight_corr": 0.021,
+   "overnight_beta": 0.021
   },
   {
    "target": "sh000688",
@@ -485,18 +485,18 @@
    "note": "有联动但自有逻辑更强",
    "n": 486,
    "corr": 0.34,
-   "beta": 0.63,
+   "beta": 0.631,
    "r2": 0.115,
    "best_lag": 0,
    "lag_corr": 0.34,
    "lag_rows": {
     "lag-2": -0.033,
     "lag-1": -0.058,
-    "lag1": 0.024,
+    "lag1": 0.025,
     "lag2": -0.11
    },
-   "overnight_corr": 0.024,
-   "overnight_beta": 0.044
+   "overnight_corr": 0.025,
+   "overnight_beta": 0.046
   },
   {
    "target": "sh000688",
@@ -536,11 +536,11 @@
    "lag_rows": {
     "lag-2": -0.039,
     "lag-1": -0.063,
-    "lag1": 0.033,
-    "lag2": -0.112
+    "lag1": 0.034,
+    "lag2": -0.111
    },
-   "overnight_corr": 0.033,
-   "overnight_beta": 0.058
+   "overnight_corr": 0.034,
+   "overnight_beta": 0.059
   },
   {
    "target": "sh000688",
@@ -550,19 +550,19 @@
    "level": "弱",
    "note": "基本独立, 偶发共振",
    "n": 486,
-   "corr": 0.262,
+   "corr": 0.261,
    "beta": 0.307,
    "r2": 0.068,
    "best_lag": 0,
-   "lag_corr": 0.262,
+   "lag_corr": 0.261,
    "lag_rows": {
     "lag-2": -0.07,
     "lag-1": -0.115,
-    "lag1": 0.055,
+    "lag1": 0.056,
     "lag2": -0.081
    },
-   "overnight_corr": 0.055,
-   "overnight_beta": 0.064
+   "overnight_corr": 0.056,
+   "overnight_beta": 0.065
   },
   {
    "target": "sz399006",
@@ -576,14 +576,14 @@
    "beta": 0.096,
    "r2": 0.021,
    "best_lag": 1,
-   "lag_corr": 0.148,
+   "lag_corr": 0.147,
    "lag_rows": {
     "lag-2": -0.05,
     "lag-1": 0.019,
-    "lag1": 0.148,
+    "lag1": 0.147,
     "lag2": -0.046
    },
-   "overnight_corr": 0.148,
+   "overnight_corr": 0.147,
    "overnight_beta": 0.094
   },
   {
@@ -602,10 +602,10 @@
    "lag_rows": {
     "lag-2": -0.047,
     "lag-1": -0.001,
-    "lag1": 0.136,
-    "lag2": -0.044
+    "lag1": 0.135,
+    "lag2": -0.045
    },
-   "overnight_corr": 0.136,
+   "overnight_corr": 0.135,
    "overnight_beta": 0.063
   },
   {
@@ -646,11 +646,11 @@
    "lag_rows": {
     "lag-2": -0.003,
     "lag-1": -0.005,
-    "lag1": 0.079,
-    "lag2": -0.058
+    "lag1": 0.078,
+    "lag2": -0.059
    },
-   "overnight_corr": 0.079,
-   "overnight_beta": 0.058
+   "overnight_corr": 0.078,
+   "overnight_beta": 0.057
   },
   {
    "target": "sz399006",
@@ -694,7 +694,7 @@
     "lag2": -0.006
    },
    "overnight_corr": 0.114,
-   "overnight_beta": 0.048
+   "overnight_beta": 0.049
   },
   {
    "target": "sh000300",
@@ -716,7 +716,7 @@
     "lag2": -0.016
    },
    "overnight_corr": 0.119,
-   "overnight_beta": 0.034
+   "overnight_beta": 0.035
   },
   {
    "target": "sh000001",
@@ -752,14 +752,14 @@
    "beta": 0.031,
    "r2": 0.01,
    "best_lag": 1,
-   "lag_corr": 0.164,
+   "lag_corr": 0.163,
    "lag_rows": {
     "lag-2": -0.06,
     "lag-1": 0.041,
-    "lag1": 0.164,
+    "lag1": 0.163,
     "lag2": -0.067
    },
-   "overnight_corr": 0.164,
+   "overnight_corr": 0.163,
    "overnight_beta": 0.052
   },
   {
@@ -774,14 +774,14 @@
    "beta": 0.025,
    "r2": 0.008,
    "best_lag": 1,
-   "lag_corr": 0.174,
+   "lag_corr": 0.173,
    "lag_rows": {
     "lag-2": -0.092,
     "lag-1": 0.025,
-    "lag1": 0.174,
-    "lag2": -0.072
+    "lag1": 0.173,
+    "lag2": -0.073
    },
-   "overnight_corr": 0.174,
+   "overnight_corr": 0.173,
    "overnight_beta": 0.047
   },
   {
@@ -800,11 +800,11 @@
    "lag_rows": {
     "lag-2": -0.039,
     "lag-1": 0.057,
-    "lag1": 0.025,
+    "lag1": 0.024,
     "lag2": -0.028
    },
-   "overnight_corr": 0.025,
-   "overnight_beta": 0.033
+   "overnight_corr": 0.024,
+   "overnight_beta": 0.032
   },
   {
    "target": "sz399006",
@@ -826,7 +826,7 @@
     "lag2": -0.026
    },
    "overnight_corr": 0.091,
-   "overnight_beta": 0.108
+   "overnight_beta": 0.107
   },
   {
    "target": "sh000688",
@@ -976,11 +976,11 @@
    "lag_rows": {
     "lag-2": -0.094,
     "lag-1": 0.132,
-    "lag1": 0.116,
+    "lag1": 0.115,
     "lag2": -0.014
    },
-   "overnight_corr": 0.116,
-   "overnight_beta": 0.068
+   "overnight_corr": 0.115,
+   "overnight_beta": 0.067
   },
   {
    "target": "sz399006",
