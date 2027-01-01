@@ -1,10 +1,10 @@
 {
- "ts": "2027-01-01T18:33:29+08:00",
+ "ts": "2027-01-02T01:15:23+08:00",
  "engine": "weight_calibrator_v3 (分层 + 相对权重 + 市况适配)",
  "min_n": 5000,
  "horizons": {
   "1": {
-   "n": 68610,
+   "n": 68752,
    "bull_win_rate": 44.8,
    "bull_ci": [
     44.42,
@@ -19,7 +19,7 @@
    "raw_win_rate": 44.6
   },
   "3": {
-   "n": 68131,
+   "n": 68252,
    "bull_win_rate": 44.5,
    "bull_ci": [
     44.12,
@@ -30,11 +30,11 @@
     54.06,
     58.12
    ],
-   "avg_ret_pct": -0.01,
+   "avg_ret_pct": -0.02,
    "raw_win_rate": 44.3
   },
   "5": {
-   "n": 67121,
+   "n": 67198,
    "bull_win_rate": 43.8,
    "bull_ci": [
     43.42,
@@ -45,15 +45,15 @@
     54.65,
     58.72
    ],
-   "avg_ret_pct": 0.0,
-   "raw_win_rate": 43.7
+   "avg_ret_pct": -0.01,
+   "raw_win_rate": 43.6
   },
   "10": {
-   "n": 65842,
-   "bull_win_rate": 43.7,
+   "n": 65867,
+   "bull_win_rate": 43.8,
    "bull_ci": [
-    43.31,
-    44.09
+    43.41,
+    44.19
    ],
    "bear_win_rate": 56.2,
    "bear_ci": [
@@ -61,56 +61,56 @@
     58.23
    ],
    "avg_ret_pct": 0.28,
-   "raw_win_rate": 43.6
+   "raw_win_rate": 43.7
   }
  },
  "indicators": [
   {
    "indicator": "Donchian20",
-   "quality": 49.8,
+   "quality": 49.9,
    "n": 20586,
    "bull_win_rate": 45.1,
    "bull_ci": [
     44.42,
     45.78
    ],
-   "bear_win_rate": 54.5,
-   "bear_n": 4871,
+   "bear_win_rate": 54.7,
+   "bear_n": 4944,
    "edge": -4.9,
    "rel_weight": 0.5
   },
   {
    "indicator": "Choppiness",
    "quality": 42.8,
-   "n": 24606,
-   "bull_win_rate": 44.3,
+   "n": 24629,
+   "bull_win_rate": 44.2,
    "bull_ci": [
-    43.68,
-    44.92
+    43.58,
+    44.82
    ],
    "bear_win_rate": 41.4,
    "bear_n": 601,
-   "edge": -5.7,
-   "rel_weight": 0.367
-  },
-  {
-   "indicator": "UltimateOsc",
-   "quality": 51.2,
-   "n": 56957,
-   "bull_win_rate": 44.2,
-   "bull_ci": [
-    43.79,
-    44.61
-   ],
-   "bear_win_rate": 58.3,
-   "bear_n": 5953,
    "edge": -5.8,
    "rel_weight": 0.35
   },
   {
+   "indicator": "UltimateOsc",
+   "quality": 51.2,
+   "n": 57092,
+   "bull_win_rate": 44.1,
+   "bull_ci": [
+    43.69,
+    44.51
+   ],
+   "bear_win_rate": 58.3,
+   "bear_n": 5955,
+   "edge": -5.9,
+   "rel_weight": 0.333
+  },
+  {
    "indicator": "CMO",
    "quality": 48.5,
-   "n": 58565,
+   "n": 58700,
    "bull_win_rate": 44.1,
    "bull_ci": [
     43.7,
@@ -122,23 +122,9 @@
    "rel_weight": 0.333
   },
   {
-   "indicator": "BOLL/Keltner",
-   "quality": 47.0,
-   "n": 60617,
-   "bull_win_rate": 44.1,
-   "bull_ci": [
-    43.71,
-    44.5
-   ],
-   "bear_win_rate": 50.0,
-   "bear_n": 1169,
-   "edge": -5.9,
-   "rel_weight": 0.333
-  },
-  {
    "indicator": "MA5/MA20",
    "quality": 51.2,
-   "n": 63737,
+   "n": 63879,
    "bull_win_rate": 44.0,
    "bull_ci": [
     43.62,
@@ -152,35 +138,49 @@
   {
    "indicator": "MACD",
    "quality": 51.0,
-   "n": 62395,
+   "n": 62519,
    "bull_win_rate": 44.0,
    "bull_ci": [
     43.61,
     44.39
    ],
    "bear_win_rate": 58.0,
-   "bear_n": 6215,
+   "bear_n": 6233,
    "edge": -6.0,
    "rel_weight": 0.317
   },
   {
    "indicator": "Pivot",
    "quality": 50.1,
-   "n": 53474,
+   "n": 53609,
    "bull_win_rate": 44.0,
    "bull_ci": [
     43.58,
     44.42
    ],
    "bear_win_rate": 56.2,
-   "bear_n": 15136,
+   "bear_n": 15143,
+   "edge": -6.0,
+   "rel_weight": 0.317
+  },
+  {
+   "indicator": "BOLL/Keltner",
+   "quality": 47.0,
+   "n": 60756,
+   "bull_win_rate": 44.0,
+   "bull_ci": [
+    43.61,
+    44.4
+   ],
+   "bear_win_rate": 50.0,
+   "bear_n": 1169,
    "edge": -6.0,
    "rel_weight": 0.317
   },
   {
    "indicator": "SuperTrend",
    "quality": 50.8,
-   "n": 64425,
+   "n": 64567,
    "bull_win_rate": 43.9,
    "bull_ci": [
     43.52,
@@ -194,7 +194,7 @@
   {
    "indicator": "VWMA",
    "quality": 50.8,
-   "n": 65184,
+   "n": 65326,
    "bull_win_rate": 43.9,
    "bull_ci": [
     43.52,
@@ -208,7 +208,7 @@
   {
    "indicator": "Vortex",
    "quality": 50.7,
-   "n": 64775,
+   "n": 64917,
    "bull_win_rate": 43.9,
    "bull_ci": [
     43.52,
@@ -220,37 +220,9 @@
    "rel_weight": 0.3
   },
   {
-   "indicator": "A/D Line",
-   "quality": 50.0,
-   "n": 60069,
-   "bull_win_rate": 43.9,
-   "bull_ci": [
-    43.5,
-    44.3
-   ],
-   "bear_win_rate": 56.0,
-   "bear_n": 8541,
-   "edge": -6.1,
-   "rel_weight": 0.3
-  },
-  {
-   "indicator": "HullMA",
-   "quality": 49.6,
-   "n": 57242,
-   "bull_win_rate": 43.9,
-   "bull_ci": [
-    43.49,
-    44.31
-   ],
-   "bear_win_rate": 55.4,
-   "bear_n": 11368,
-   "edge": -6.1,
-   "rel_weight": 0.3
-  },
-  {
    "indicator": "ElderForce",
    "quality": 50.2,
-   "n": 66136,
+   "n": 66278,
    "bull_win_rate": 43.8,
    "bull_ci": [
     43.42,
@@ -262,9 +234,23 @@
    "rel_weight": 0.283
   },
   {
+   "indicator": "A/D Line",
+   "quality": 49.8,
+   "n": 60184,
+   "bull_win_rate": 43.8,
+   "bull_ci": [
+    43.4,
+    44.2
+   ],
+   "bear_win_rate": 55.9,
+   "bear_n": 8568,
+   "edge": -6.2,
+   "rel_weight": 0.283
+  },
+  {
    "indicator": "KDJ(RSV)",
    "quality": 49.7,
-   "n": 64646,
+   "n": 64788,
    "bull_win_rate": 43.8,
    "bull_ci": [
     43.42,
@@ -276,23 +262,37 @@
    "rel_weight": 0.283
   },
   {
+   "indicator": "HullMA",
+   "quality": 49.6,
+   "n": 57376,
+   "bull_win_rate": 43.8,
+   "bull_ci": [
+    43.39,
+    44.21
+   ],
+   "bear_win_rate": 55.4,
+   "bear_n": 11376,
+   "edge": -6.2,
+   "rel_weight": 0.283
+  },
+  {
    "indicator": "RSI",
    "quality": 49.7,
-   "n": 13749,
+   "n": 13771,
    "bull_win_rate": 42.7,
    "bull_ci": [
     41.88,
     43.53
    ],
-   "bear_win_rate": 56.7,
-   "bear_n": 21779,
+   "bear_win_rate": 56.6,
+   "bear_n": 21824,
    "edge": -7.3,
    "rel_weight": 0.1
   }
  ],
  "market_advice": "avoid_first",
  "regime_balance": {
-  "bull_n": 66029,
+  "bull_n": 66171,
   "bear_n": 2283,
   "bear_share_pct": 3.3
  },
