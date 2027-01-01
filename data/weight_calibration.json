@@ -1,10 +1,10 @@
 {
- "ts": "2027-01-01T17:12:22+08:00",
+ "ts": "2027-01-01T18:33:29+08:00",
  "engine": "weight_calibrator_v3 (分层 + 相对权重 + 市况适配)",
  "min_n": 5000,
  "horizons": {
   "1": {
-   "n": 68813,
+   "n": 68610,
    "bull_win_rate": 44.8,
    "bull_ci": [
     44.42,
@@ -19,7 +19,7 @@
    "raw_win_rate": 44.6
   },
   "3": {
-   "n": 68300,
+   "n": 68131,
    "bull_win_rate": 44.5,
    "bull_ci": [
     44.12,
@@ -30,11 +30,11 @@
     54.06,
     58.12
    ],
-   "avg_ret_pct": -0.02,
+   "avg_ret_pct": -0.01,
    "raw_win_rate": 44.3
   },
   "5": {
-   "n": 67233,
+   "n": 67121,
    "bull_win_rate": 43.8,
    "bull_ci": [
     43.42,
@@ -45,15 +45,15 @@
     54.65,
     58.72
    ],
-   "avg_ret_pct": -0.01,
-   "raw_win_rate": 43.6
+   "avg_ret_pct": 0.0,
+   "raw_win_rate": 43.7
   },
   "10": {
-   "n": 65928,
-   "bull_win_rate": 43.8,
+   "n": 65842,
+   "bull_win_rate": 43.7,
    "bull_ci": [
-    43.41,
-    44.19
+    43.31,
+    44.09
    ],
    "bear_win_rate": 56.2,
    "bear_ci": [
@@ -61,56 +61,56 @@
     58.23
    ],
    "avg_ret_pct": 0.28,
-   "raw_win_rate": 43.7
+   "raw_win_rate": 43.6
   }
  },
  "indicators": [
   {
    "indicator": "Donchian20",
-   "quality": 49.9,
+   "quality": 49.8,
    "n": 20586,
    "bull_win_rate": 45.1,
    "bull_ci": [
     44.42,
     45.78
    ],
-   "bear_win_rate": 54.7,
-   "bear_n": 4960,
+   "bear_win_rate": 54.5,
+   "bear_n": 4871,
    "edge": -4.9,
    "rel_weight": 0.5
   },
   {
    "indicator": "Choppiness",
    "quality": 42.8,
-   "n": 24631,
-   "bull_win_rate": 44.2,
+   "n": 24606,
+   "bull_win_rate": 44.3,
    "bull_ci": [
-    43.58,
-    44.82
+    43.68,
+    44.92
    ],
    "bear_win_rate": 41.4,
    "bear_n": 601,
-   "edge": -5.8,
-   "rel_weight": 0.356
+   "edge": -5.7,
+   "rel_weight": 0.367
   },
   {
    "indicator": "UltimateOsc",
    "quality": 51.2,
-   "n": 57145,
-   "bull_win_rate": 44.1,
+   "n": 56957,
+   "bull_win_rate": 44.2,
    "bull_ci": [
-    43.69,
-    44.51
+    43.79,
+    44.61
    ],
    "bear_win_rate": 58.3,
-   "bear_n": 5958,
-   "edge": -5.9,
-   "rel_weight": 0.34
+   "bear_n": 5953,
+   "edge": -5.8,
+   "rel_weight": 0.35
   },
   {
    "indicator": "CMO",
    "quality": 48.5,
-   "n": 58756,
+   "n": 58565,
    "bull_win_rate": 44.1,
    "bull_ci": [
     43.7,
@@ -119,12 +119,26 @@
    "bear_win_rate": 53.0,
    "bear_n": 1301,
    "edge": -5.9,
-   "rel_weight": 0.34
+   "rel_weight": 0.333
+  },
+  {
+   "indicator": "BOLL/Keltner",
+   "quality": 47.0,
+   "n": 60617,
+   "bull_win_rate": 44.1,
+   "bull_ci": [
+    43.71,
+    44.5
+   ],
+   "bear_win_rate": 50.0,
+   "bear_n": 1169,
+   "edge": -5.9,
+   "rel_weight": 0.333
   },
   {
    "indicator": "MA5/MA20",
    "quality": 51.2,
-   "n": 63940,
+   "n": 63737,
    "bull_win_rate": 44.0,
    "bull_ci": [
     43.62,
@@ -133,68 +147,54 @@
    "bear_win_rate": 58.4,
    "bear_n": 3554,
    "edge": -6.0,
-   "rel_weight": 0.324
+   "rel_weight": 0.317
   },
   {
    "indicator": "MACD",
    "quality": 51.0,
-   "n": 62580,
+   "n": 62395,
    "bull_win_rate": 44.0,
    "bull_ci": [
     43.61,
     44.39
    ],
    "bear_win_rate": 58.0,
-   "bear_n": 6233,
+   "bear_n": 6215,
    "edge": -6.0,
-   "rel_weight": 0.324
+   "rel_weight": 0.317
   },
   {
    "indicator": "Pivot",
    "quality": 50.1,
-   "n": 53668,
+   "n": 53474,
    "bull_win_rate": 44.0,
    "bull_ci": [
     43.58,
     44.42
    ],
    "bear_win_rate": 56.2,
-   "bear_n": 15145,
+   "bear_n": 15136,
    "edge": -6.0,
-   "rel_weight": 0.324
-  },
-  {
-   "indicator": "BOLL/Keltner",
-   "quality": 47.0,
-   "n": 60800,
-   "bull_win_rate": 44.0,
-   "bull_ci": [
-    43.61,
-    44.39
-   ],
-   "bear_win_rate": 50.0,
-   "bear_n": 1169,
-   "edge": -6.0,
-   "rel_weight": 0.324
+   "rel_weight": 0.317
   },
   {
    "indicator": "SuperTrend",
-   "quality": 51.0,
-   "n": 64611,
+   "quality": 50.8,
+   "n": 64425,
    "bull_win_rate": 43.9,
    "bull_ci": [
     43.52,
     44.28
    ],
-   "bear_win_rate": 58.0,
-   "bear_n": 4202,
+   "bear_win_rate": 57.8,
+   "bear_n": 4185,
    "edge": -6.1,
-   "rel_weight": 0.308
+   "rel_weight": 0.3
   },
   {
    "indicator": "VWMA",
    "quality": 50.8,
-   "n": 65387,
+   "n": 65184,
    "bull_win_rate": 43.9,
    "bull_ci": [
     43.52,
@@ -203,12 +203,12 @@
    "bear_win_rate": 57.8,
    "bear_n": 3426,
    "edge": -6.1,
-   "rel_weight": 0.308
+   "rel_weight": 0.3
   },
   {
    "indicator": "Vortex",
    "quality": 50.7,
-   "n": 64978,
+   "n": 64775,
    "bull_win_rate": 43.9,
    "bull_ci": [
     43.52,
@@ -217,87 +217,87 @@
    "bear_win_rate": 57.5,
    "bear_n": 3835,
    "edge": -6.1,
-   "rel_weight": 0.308
-  },
-  {
-   "indicator": "ElderForce",
-   "quality": 50.3,
-   "n": 66329,
-   "bull_win_rate": 43.8,
-   "bull_ci": [
-    43.42,
-    44.18
-   ],
-   "bear_win_rate": 56.8,
-   "bear_n": 2484,
-   "edge": -6.2,
-   "rel_weight": 0.292
+   "rel_weight": 0.3
   },
   {
    "indicator": "A/D Line",
-   "quality": 49.8,
-   "n": 60235,
-   "bull_win_rate": 43.8,
+   "quality": 50.0,
+   "n": 60069,
+   "bull_win_rate": 43.9,
    "bull_ci": [
-    43.4,
-    44.2
+    43.5,
+    44.3
    ],
-   "bear_win_rate": 55.9,
-   "bear_n": 8578,
-   "edge": -6.2,
-   "rel_weight": 0.292
-  },
-  {
-   "indicator": "KDJ(RSV)",
-   "quality": 49.8,
-   "n": 64839,
-   "bull_win_rate": 43.8,
-   "bull_ci": [
-    43.42,
-    44.18
-   ],
-   "bear_win_rate": 55.7,
-   "bear_n": 3974,
-   "edge": -6.2,
-   "rel_weight": 0.292
+   "bear_win_rate": 56.0,
+   "bear_n": 8541,
+   "edge": -6.1,
+   "rel_weight": 0.3
   },
   {
    "indicator": "HullMA",
    "quality": 49.6,
-   "n": 57425,
+   "n": 57242,
+   "bull_win_rate": 43.9,
+   "bull_ci": [
+    43.49,
+    44.31
+   ],
+   "bear_win_rate": 55.4,
+   "bear_n": 11368,
+   "edge": -6.1,
+   "rel_weight": 0.3
+  },
+  {
+   "indicator": "ElderForce",
+   "quality": 50.2,
+   "n": 66136,
    "bull_win_rate": 43.8,
    "bull_ci": [
-    43.39,
-    44.21
+    43.42,
+    44.18
    ],
-   "bear_win_rate": 55.5,
-   "bear_n": 11388,
+   "bear_win_rate": 56.6,
+   "bear_n": 2474,
    "edge": -6.2,
-   "rel_weight": 0.292
+   "rel_weight": 0.283
+  },
+  {
+   "indicator": "KDJ(RSV)",
+   "quality": 49.7,
+   "n": 64646,
+   "bull_win_rate": 43.8,
+   "bull_ci": [
+    43.42,
+    44.18
+   ],
+   "bear_win_rate": 55.6,
+   "bear_n": 3964,
+   "edge": -6.2,
+   "rel_weight": 0.283
   },
   {
    "indicator": "RSI",
-   "quality": 49.6,
-   "n": 13793,
-   "bull_win_rate": 42.6,
+   "quality": 49.7,
+   "n": 13749,
+   "bull_win_rate": 42.7,
    "bull_ci": [
-    41.78,
-    43.43
+    41.88,
+    43.53
    ],
-   "bear_win_rate": 56.6,
-   "bear_n": 21829,
-   "edge": -7.4,
+   "bear_win_rate": 56.7,
+   "bear_n": 21779,
+   "edge": -7.3,
    "rel_weight": 0.1
   }
  ],
  "market_advice": "avoid_first",
  "regime_balance": {
-  "bull_n": 66232,
+  "bull_n": 66029,
   "bear_n": 2283,
   "bear_share_pct": 3.3
  },
  "findings": [
-  "1 日持有期下, 看多胜率最高的指标是 Donchian20 (45.1%, n=20586), 最低是 RSI (42.6%) — 差距 2.5 个百分点",
+  "1 日持有期下, 看多胜率最高的指标是 Donchian20 (45.1%, n=20586), 最低是 RSI (42.7%) — 差距 2.4 个百分点",
   "看空胜率 55.7% vs 看多 44.8% (差 +10.9pp) → 市况适配建议: 回避优先, 买入信号需降权",
   "注意: bear 样本仅占 3.3% (n=2283), 看空胜率 55.7% 的置信区间宽, 不宜作为强结论"
  ],
