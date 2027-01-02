@@ -1,5 +1,5 @@
 {
- "ts": "2027-01-02T16:50:24+08:00",
+ "ts": "2027-01-02T18:10:52+08:00",
  "engine": "bull_bear_debate.py",
  "origin": "架构借鉴 guangxiangdebizi/TradingAgents-MCPmode (MIT): 多智能体分工 + 看涨/看跌辩论 + 三层风控; 裁剪为 3 角色最小闭环 (token 成本约束)",
  "n_debated": 15,
@@ -157,7 +157,7 @@
      "bars": 178,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2027-01-02T11:22:34+08:00",
+     "source_ts": "2027-01-02T15:42:55+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
@@ -320,7 +320,7 @@
      "bars": 178,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2027-01-02T11:22:34+08:00",
+     "source_ts": "2027-01-02T15:42:55+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
@@ -491,7 +491,7 @@
      "bars": 727,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2027-01-02T11:22:34+08:00",
+     "source_ts": "2027-01-02T15:42:55+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
@@ -654,7 +654,7 @@
      "bars": 178,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2027-01-02T11:22:34+08:00",
+     "source_ts": "2027-01-02T15:42:55+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
@@ -825,7 +825,7 @@
      "bars": 859,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2027-01-02T11:22:34+08:00",
+     "source_ts": "2027-01-02T15:42:55+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
@@ -1003,7 +1003,7 @@
      "bars": 187,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2027-01-02T11:22:34+08:00",
+     "source_ts": "2027-01-02T15:42:55+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
@@ -1031,17 +1031,17 @@
      "seal_strength": 1.019,
      "vol_ratio": 3.76,
      "prior_gain_5d": 19.45,
-     "p_zt_next": 20.23,
+     "p_zt_next": 20.24,
      "p_zhaban_next": 8.51,
      "exp_ret_next": 1.19,
-     "base_p": 33.72,
-     "n_samples": 17205,
+     "base_p": 33.73,
+     "n_samples": 17203,
      "adj_factor": 0.6,
      "verdict": "观察",
      "score": 15.1,
      "reasons": [
-      "2连板基准次日涨停率 33.72% (n=17205)",
-      "因子调整: seal_strength=一字/满封(zt_next=17.41%,n=173733), vol_ratio=3-6(zt_next=14.98%,n=31466), prior_gain=10-25%(zt_next=13.48%,n=84358) → ×0.60",
+      "2连板基准次日涨停率 33.73% (n=17203)",
+      "因子调整: seal_strength=一字/满封(zt_next=17.41%,n=173720), vol_ratio=3-6(zt_next=14.98%,n=31465), prior_gain=10-25%(zt_next=13.48%,n=84354) → ×0.60",
       "封板强度 1.02, 量比 3.8, 近5日涨幅 +19.4%"
      ],
      "factor_delta": {
@@ -1051,28 +1051,28 @@
         "factor": "seal_strength",
         "bucket": "一字/满封",
         "layer_rate": 17.41,
-        "layer_n": 173733,
+        "layer_n": 173720,
         "ratio_to_base": 0.516,
-        "delta_to_base_pct": -16.31,
-        "delta_pct_of_total": 120.9
+        "delta_to_base_pct": -16.32,
+        "delta_pct_of_total": 121.0
        },
        {
         "factor": "vol_ratio",
         "bucket": "3-6",
         "layer_rate": 14.98,
-        "layer_n": 31466,
+        "layer_n": 31465,
         "ratio_to_base": 0.444,
-        "delta_to_base_pct": -18.74,
-        "delta_pct_of_total": 138.9
+        "delta_to_base_pct": -18.75,
+        "delta_pct_of_total": 139.0
        },
        {
         "factor": "prior_gain",
         "bucket": "10-25%",
         "layer_rate": 13.48,
-        "layer_n": 84358,
+        "layer_n": 84354,
         "ratio_to_base": 0.4,
-        "delta_to_base_pct": -20.24,
-        "delta_pct_of_total": 150.0
+        "delta_to_base_pct": -20.25,
+        "delta_pct_of_total": 150.1
        }
       ],
       "note": "各因子 delta = base_p*(ratio-1); 几何平均近似, 高阶交叉未拆分"
@@ -1223,7 +1223,7 @@
      "bars": 859,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2027-01-02T11:22:34+08:00",
+     "source_ts": "2027-01-02T15:42:55+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
@@ -1386,7 +1386,7 @@
      "bars": 727,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2027-01-02T11:22:34+08:00",
+     "source_ts": "2027-01-02T15:42:55+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
@@ -1557,7 +1557,7 @@
      "bars": 727,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2027-01-02T11:22:34+08:00",
+     "source_ts": "2027-01-02T15:42:55+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
@@ -1720,7 +1720,7 @@
      "bars": 859,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2027-01-02T11:22:34+08:00",
+     "source_ts": "2027-01-02T15:42:55+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
@@ -1883,7 +1883,7 @@
      "bars": 860,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2027-01-02T11:22:34+08:00",
+     "source_ts": "2027-01-02T15:42:55+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
@@ -2046,7 +2046,7 @@
      "bars": 727,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2027-01-02T11:22:34+08:00",
+     "source_ts": "2027-01-02T15:42:55+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
@@ -2209,7 +2209,7 @@
      "bars": 727,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2027-01-02T11:22:34+08:00",
+     "source_ts": "2027-01-02T15:42:55+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
@@ -2372,7 +2372,7 @@
      "bars": 178,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2027-01-02T11:22:34+08:00",
+     "source_ts": "2027-01-02T15:42:55+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
@@ -2535,7 +2535,7 @@
      "bars": 178,
      "data_age_days": 0,
      "data_fresh": true,
-     "source_ts": "2027-01-02T11:22:34+08:00",
+     "source_ts": "2027-01-02T15:42:55+08:00",
      "data_provenance": {
       "technical": "indicators_ext (17 指标)",
       "external": "collect_all_sources/all_sources.json",
